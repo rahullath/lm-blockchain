@@ -1,0 +1,2747 @@
+[Auto-generated transcript. Edits may have been applied for clarity.]
+So guys can believe you made it this far. And most of you are still showing up.
+
+I'm particularly glad you got to see that.
+
+Uh, now, luckily. This lecture and the lecture next week are going to be our final lecture.
+
+I know I'm sad as you are. Uh, even more than, uh, even more so.
+
+I mean, there is nothing, uh, better for me than spending time with my lovely students, uh, in, uh, class talking about digital loss of crypto.
+
+I mean, I can't go, I can't have, like, uh, 75 weeks of this module.
+
+Uh, but unfortunately, you will tell me the time is months.
+
+And therefore we will have to for you as well. I can be healed, and therefore we will try to what we're going to try to do over the next week.
+
+Um, so this week or next week is giving you a little bit of an idea of the entire space.
+
+So now that you do have a very good grasp and understanding of the entire blockchain sphere,
+
+because we have gone through great lengths in explaining not just the cryptography behind.
+
+So the technology, the technological layer. So then we'll look at the two main, uh, uh, blockchain ecosystem, namely Bitcoin and Ethereum.
+
+We started to expand. That view.
+
+Adding stablecoin. Adding decentralized finance.
+
+Adding central bank. Digital currency. Well, that's a lot already to cover.
+
+And today we are going to go a little bit deeper in terms of uh.
+
+Uh, like one third tech and two third finance.
+
+So don't worry about it. Just the first few bits will be a bit more technical, not even the technical from a computer science perspective.
+
+More from a econ game theory perspective.
+
+So it's going to be like one third game theory, two thirds finance, because then we're going to look at digital assets.
+
+I'll show you a lot of examples. So don't worry it's going to be entertaining and also will be exactly like last week.
+
+I gave you a little bit of, uh, guidance on the group assignment this today.
+
+I will give you some guidance on the individual assignment. Okay.
+
+So you can ask me any question about if you have any doubts, you can quickly, uh, we can quickly address that a day towards the end of the lecture.
+
+Finally. Very good. Uh, update. Good news for you.
+
+Uh, so we have three, not one, not two, three different, um.
+
+Um. Guest lecturers. In, uh, three weeks time.
+
+So, uh, in week nine and obviously one is going to be Google,
+
+the other one is going to be those guys from the startup that unfortunately have been accepted in the well.
+
+Luckily for them, unfortunately for us, I've been accepted into the FCA sandbox, which is a very the you know, what the FCA is,
+
+is the Financial Conduct Authority sandbox, which means that they are now experience what they are now within the regulator.
+
+Uh, we are talking constantly with the regulator to make their products, their payment products,
+
+the payment solution that was presented to you in, uh, uh, on day one, uh, regulated by the British authorities.
+
+So unfortunately, they have been very much, uh, focusing on that for good reasons.
+
+But they will come, they will come. And finally, I also received confirmation from Chainlink.
+
+So Chainlink Labs will be coming here.
+
+We will have, uh, the community manager for Chainlink in the UK coming to, to talk to you.
+
+And also one of the senior technical guys who is a software developer and spend 3 or 4 years at JP Morgan and uh,
+
+he has been uh, uh, working for changing clubs for about a year.
+
+Okay. So we will have, uh, so you will have, you will have the opportunity to talk to big tech Google, a very small startup.
+
+UK based and then Chain Link, which is a very important blockchain player, um, in, uh, in the decentralized space.
+
+So it's very much different from Google. Um, I think is is brilliant.
+
+I really look forward to to have all of them in class and having them to to network and talk to you.
+
+We will also have, uh, 30, 40 minutes towards the end where we'll be where will have been, we will be having a web carriers in Web3 with them.
+
+So what do you need in order to get higher in this space?
+
+And I think that's also very helpful for you. So stick around.
+
+Don't go away after Google is no go away off to the size of a one okay.
+
+So stay here for the all the three hours and most importantly show up.
+
+I will obviously make sure that you receive a reminder.
+
+And one of these is a very important day.
+
+In three weeks uh, we have three different guest lecture.
+
+So we need to rise for the occasion as well.
+
+So make sure you ask relevant questions. You make sure you show up and make sure you smile.
+
+Smile as much as possible. So we show that we are not just, uh, uh, grumpy as the weather in Birmingham.
+
+All right. Questions. Good.
+
+Happy that you took the time to go over the survey as well.
+
+That's important. From from the university.
+
+And now we can start. So we'll firstly look at.
+
+The crypto economic side of, uh. Uh, blockchain system particularly, we will focus on consensus.
+
+So far, we have seen just two, two types of consensus.
+
+Uh, proof of work and proof of stake. But there are many more. And you will be required to analyze that part in the individual assignment somehow.
+
+Not into the nitty gritty, not as that first we are going to go through today.
+
+But even idea good understanding is a very important part.
+
+Then we are looking at digital assets. So tokenization digital assets.
+
+Everyone is talking about it. We will understand.
+
+We will try to understand who, when, how how big is a space.
+
+Is this something that can be a career for you? Yes. Tokenomics and valuation.
+
+Finally, finally, as I promised to you, we will look at ways techniques in which you can buy with digital assets being what you see,
+
+if you have a representation of a traditional assets on an asset or blockchain is going to be the same.
+
+But when it comes to cryptocurrency, that is obviously new and therefore we will look at different valuations that we can as well,
+
+finally providing you the guidance for the individual assignment.
+
+Okay. Let's start. First and foremost, remember where we started.
+
+With the. Philosophical reasons why cryptocurrencies emerge in the first place.
+
+This is a, um, survey that was conducted, I believe, in 2024, 23 to 2024, 2025, very recent.
+
+And they were asking, well, just like try to understand the satisfaction from, uh, from different type of demographics of Gen Z,
+
+millennials, Gen X and boomers about dissatisfaction with the current financial system.
+
+And guess what? Uh, less than 10% of Gen Z and millennials are actually satisfied with the current financial system.
+
+Uh, if why? Because they have and they are, generally speaking, a very bad perception of the financial system overall.
+
+They think is is basically not working for them.
+
+Uh, for you, I mean, Gen, Gen Z and millennials are here, but.
+
+Well, they were very well represented. Uh, so you tell me if if, uh, if you would be, if you will be leaning towards the same replies that your,
+
+your, your same you got people from your same age quarter uh, responded on these uh, on this survey or not.
+
+Uh, you know, whether or not you feel the financial system is designed to benefit corporations rather than you.
+
+Would you agree or not? Yes. Yes.
+
+Whether or not the financial system is run by people who are in touch with, whether they're in touch with most Americans.
+
+Yes, some of someone has a very bad experience with Americans.
+
+Maybe, I don't know, financial system work better for all the generation than younger generation.
+
+I mean, who knows? But the main focus of the story is certainly the fact that there is a general sense of dissatisfaction.
+
+There is a general sense of hopelessness, particularly when you are talking to banks.
+
+You talk to banks, and he feels like you're talking to a very non intelligent robot rather than
+
+an actual person on the other side that you are trying to solve a problem,
+
+and they are replying by saying policy A, policy B I cannot tell you this, I can tell you that, right?
+
+Or we can not. Do we all know that this is a recorded message and blah blah blah makes absolutely no sense to to to a Gen Z Applebee's person.
+
+And on one end. On the other hand, you have the little guy every time he or she is trying to do anything.
+
+There are all sorts of roles and issues that and frictions that that person needs to go through.
+
+While big corporations know their way around.
+
+So there is the sense that the perception of the banks are really there for millionaires and corporations,
+
+rather than for trying to be a tool or an engine for growth, particularly for younger generation.
+
+And that's why the war of blockchains, uh, emerged.
+
+You know, the current financial system is not fit for purpose.
+
+And therefore, what do we do? Well, we come up with our own financial system, which is not dependent on the current one,
+
+which plays on a completely different rules and is also, uh, um, over time, as developed into multiple directions.
+
+We know that we started with Bitcoin only later in 2009.
+
+But then over the years, particularly from the 20 1520, 2015 onward, we have received theme.
+
+And with Ethereum, we are ready.
+
+Well, after understanding Ethereum, we know that through Ethereum and through systems like Ethereum that are smart and smart contract based,
+
+then you can branch out into stablecoins.
+
+And we have seen tether, we have seen Dai. We know those things now.
+
+And DeFi we know who what is this unicorn.
+
+What is this Uniswap. Very good. And then those are other two, uh, DeFi protocols that that focus on other pieces of financial, uh,
+
+the traditional financial systems that, uh, transform into a DeFi, uh, protocol DeFi project.
+
+Well, we'll look at NFTs as well in the next, uh, next week,
+
+although NFC are doing less well than in the past and certainly but the idea is it's not because of NFT.
+
+I mean, I was I was presenting NFTs in 2017 were nobody knew what the CryptoKitties.
+
+I remember that those uh, for me, it's more like a way for you and why stablecoins are billions and billions of dollars of market cap.
+
+For me, what I really want to, I want you to understand is this is an entire universe.
+
+And you can do a lot of different things. Some projects are more focused on making money.
+
+Some focus on some projects are more focused on facilitating transactions.
+
+Some focus on more focus on art. So there are different ways in which in which you can think about those.
+
+But it's very important to understand that on different planets you can do different things.
+
+And that is the, the, the main, the main premise for developing a blockchain system.
+
+What is what is that? What is shared among all blockchain systems.
+
+So the goal is to achieve a system which is which provides integrity without.
+
+Intervention without central authority. And therefore that's why we need a P2P network.
+
+That's why we need rewards.
+
+That's why we need ways to punish, uh, or like to disincentivize, uh, um, uh, behaviors that are not in the best interest of the environment.
+
+And uh, therefore, uh, we need to ask ourself a few questions.
+
+So when you will start to think about okay, can I launch my, um, what can I launch my own project on blockchain?
+
+What type of project would I like to launch? Well, you have to ask.
+
+Well, if, like, you know this, you are really a very, very, very ambitious. You can launch your own blockchain.
+
+I mean, not just a project on, say, on Ethereum or whatnot,
+
+but then you have to ask a question exactly like the same question that we ask when I, when I introduce Chainlink to you.
+
+Right. So who is buying? What is creating the, uh what is creating the demand?
+
+What is creating the supply? What is creating the economic logic behind it and what type of problem I am?
+
+I actually, uh, addressing so I user willing to adopt the platform.
+
+Do users contribute their acquire resources to the community?
+
+Do users participate in the governance? Those type of things are all, uh, summarized in one word, which is the crypto economic side of the project.
+
+And crypto economics is very important because crypto economy, crypto economics studies, uh, incentives, uh,
+
+the incentives and the mechanisms behind the different, uh, blockchain protocols of the blockchain network.
+
+And, uh, this is, uh, very much, again, an interdisciplinary, uh, field.
+
+We have monetary economics, uh, cryptography, game theory, all layer stacked on top of each other.
+
+And, uh, obviously, uh, the one of the key, uh, aspect of it is how we reach a consensus.
+
+Our distribution network of this class reaches a consensus over a bunch of
+
+transactions that are coming in without needing a centralized authority to tell them,
+
+yes, this is the correct version of this.
+
+So all can that process can happen every single second, every single minute, depending on how many blocks you create along the line.
+
+For Bitcoin is about one every ten minutes from Ethereum is one every few seconds every 12 to 15 seconds.
+
+So it needs to be quick. It needs to be fast. Its need to be reliable is to be consistent.
+
+In order to make it uh, like that, you need to link different disciplines that are deep rooted, deeply rooted in economics.
+
+One is contract theory, which means all economic actors construct arrangement under asymmetric symmetric information.
+
+What are the asymmetric information here? I have no idea who my other peers are.
+
+Could be anyone. Could be a good guy.
+
+Could be a bad guy. I have no idea. I'm going to.
+
+And I have to find a way to. Uh, be in agreement with them.
+
+Uh, market design. So I'll do how to design. Well, um, well-functioning markets.
+
+And we have proposed already. We have seen one of those, um, examples last week with Uniswap.
+
+You remember how do you create a market? How do you structure the market?
+
+How can you how can you create a balance in your liquidity pools using different types of automated models or major market making, uh, algorithms?
+
+Economic information so all information asymmetries affect markets.
+
+Monitor economy, so how the insurance is regulated and structure.
+
+What is the monetary economics of Bitcoin. Remember guys.
+
+You should remember. Can I create Bitcoin somehow?
+
+And Will was the only way for me to earn honestly my bitcoin.
+
+You need to buy it unless you are paid in bitcoins already been mined in the past.
+
+And, uh, you know, uh, my, my uncle gave me one bitcoin.
+
+I pay one of you one bitcoin because you have done it consulting for me okay.
+
+But eventually if you track back that Bitcoin from you to me, from me to my uncle, from my uncle to someone else,
+
+from that someone else at the end, at the end of the line there will be a minor very very good, very very good.
+
+This is a very important point. While is there, if you have the same.
+
+No, very, very different. How many?
+
+Uh, how can you how can you, uh, anything to eat?
+
+Heathrow. So it's okay to be staking well, before staking, it used to be proof of work as well.
+
+So before staking you, you, uh, you need to. Mining now is staking, but is there, uh, where did people receive eath or ethers out of in a.
+
+Yes. Who does this? The founders.
+
+The founders and those who are paid for crowdsourcing.
+
+How many eath were issued in on in, uh in, uh, were included in the Genesis block.
+
+70. Three. I think it's 32 million and something like that.
+
+Okay, so that's the monetary monitor economics. How much money are you going to issue?
+
+How much money? How are you going to regulate the insurance where the money comes from?
+
+Is that a Bernoulli mechanism? If you introduce a burning mechanism, uh, why what how is the burning mechanism linked to the rest?
+
+So on and so forth. And then finally social choice. Social choice is another kind of a game theory of a day.
+
+Oh. Oh. How I was a positive.
+
+Aviation. Yeah. Asian.
+
+Asian. Lead. It's not a it's a it's a link to is a is a discipline which is linked to games here.
+
+Okay. How AI system can reach optimal quality decisions.
+
+So in this case is a subgroup is a subset of um of contract theory in the sense that is how a system can reach optimal collective decisions.
+
+So looking at how groups reach decision, that's why it's called social choice.
+
+So socially together as a group we come to certain conclusions.
+
+So analysis of group decision making common individual preference and eternal genius interests.
+
+What does ethical genius interest mean? Here is important.
+
+Before, you know. Yes.
+
+And why? Why that? Is that why that that that that method. That methods.
+
+So they're all. So it doesn't matter.
+
+What's your gender? As long as your agenda is not adversarial.
+
+So it's not going against the system. You should be able to reach a socially optimum collective decision.
+
+And that is very important because typically when we think about social decisions, we think about, I don't know, a political party or a company,
+
+but, you know, you all know that, you know, in a political party there is more or less not much difference in interests.
+
+You know, uh, all in all, even within a company, there's probably just one once common denominator or common factor here.
+
+They don't care if you're right, left up or down black y.
+
+They don't really care if you have a genius interest. They don't even know who you are.
+
+So they are completely blind. And there you may have different interests.
+
+Legitimately or not. But that's not the point. The point is we need to make sure we reach an optimal collective decision.
+
+And how do you do that? Well, we do have different. We have.
+
+We have look, uh, different components of blockchain systems.
+
+Crypto economics is, I'm betting basically almost all of them.
+
+Uh, we're going to focus on the consensus layer here.
+
+But you have many, many others. Obviously we already know the network layer, which is the protocol P2P and the communication mechanism.
+
+So how nodes speak to each other, then we are going to look at the consensus layer.
+
+The consensus layer is the um information security layer.
+
+So how the different methodologies or how you create blocks and how blocks are added on the on to the chain.
+
+So that is the consensus layer. Then you also have, if you think about that, is the incentive layer which is typically linked to.
+
+Tokens so linked to the cryptocurrency. Mhm.
+
+Uh, then there is a contract layer from a, particularly from Ethereum onward.
+
+We also included a contract layer where there is a scripted smart contract whereby we
+
+can embed some logic into it and that contract can have can be of different types.
+
+We have look at different standards. Next week we are going to look at uh, in particular how you can build a smart contract.
+
+Now that we already have everything. So I'll tell you okay.
+
+You already have some of the, uh, you already have some of the, uh.
+
+Tools. You know what is MetaMask?
+
+That will be the base. If you want to build a smart contract, and then you will see that from MetaMask, that you will see that the developer stack.
+
+So what else do you need in order to assemble? And if you use one of the standardized contracts it's not that difficult.
+
+And that's why standard contract standards are there.
+
+And you know what is 20? What is EMC 20?
+
+Is a sandal related to what type of tokens? All right.
+
+Okay. First of all, tokens. Yes. That's correct.
+
+So what is a fund? What is a fungible token? Sorry.
+
+Well, I know you can change them. Yes. Every token is identical and every single token is identical to the other.
+
+So one token is equal, one is equal to the two, the other.
+
+What's the difference between the FC 7 to 1?
+
+He has decided to. 7 to 1 is the standard contract for.
+
+If you have 20 vulnerable tokens CFC come on nonfungible nonfungible tokens.
+
+And what's the difference? Not only is this not that, it is trade.
+
+You can trade it, but you you can be uh, uh, is is is a unique token is a token with a clear, clear identifier.
+
+And therefore, you know exactly that that token is that particular gift or that token is that particular NFT number 1123657.
+
+And therefore that token is different from the other one, which is obviously still within the same smart contract.
+
+So those you can have 1 million Erc20 that are all the same.
+
+It's like dollars, $1 million, $1, $1 USD 72, 7 to 1.
+
+You have 1 million different, uh, collectibles.
+
+So you have a 1 million different, uh, figurines or whatever it is.
+
+And they are all different. The old within one smart contract.
+
+And you will be. And that smart contract will track. What?
+
+We're track. Ownership.
+
+Ownership. Yes. So we will have 100 figurines, 100 ERC 72 one tokens, number 1 to 100.
+
+And we know that number five belongs to him. Number seven belongs to me.
+
+Number ten belongs to head. And it is like whatever.
+
+Pokemon one. Pokemon two, Pokemon three. I don't know, right?
+
+And each Pokemon is different from the others. So hey guys, it's 7 to 1.
+
+They give you exactly the same, uh, reasoning.
+
+What in the 20 is like dollars or pounds of old or whatever it is one equal one.
+
+There is no difference. Contract layer is this one.
+
+So that allows the creation of digital assets.
+
+That's why I'm focusing so much on it, because we're talking about digital as digital assets is not about what the [INAUDIBLE] are digital assets.
+
+Well most of them come from that. Then you also have the crypto normal, the you know, the incentive layer, native tokens.
+
+In Ethereum, you have the resilience of ERC 20, ERC 70 to 1, so on and so forth.
+
+But you only have one native token. Which one is the native token of UTF eight or either?
+
+Yes, there's a set. So you understand now why we have this one here is very important to you.
+
+You do have FTC Erc20 smart contracts deployed on the Ethereum platform.
+
+Each crypto bank or each Pokemon bank, whatever is like 100 of them.
+
+And these. And then they live within they need within that smart contract.
+
+And the smart contract does at least one thing which is tracking who owns what.
+
+So which account in between? You know, ecosystem owns crypto.
+
+Crypto fund number one. Number two. Number five. Number two.
+
+Okay. Great. The same with the apes, you know.
+
+And then you have, uh. And then you have many others.
+
+For instance. Uh uh. Stablecoins, uh, such as, uh, feather the dice on and so forth, but also Uniswap with a token unique.
+
+Okeydokey. So we have that, uh. So let's focus on the consensus.
+
+So what is the consensus is is what guarantees our security in decentralized systems.
+
+So it's good for the record keeping. It needs to be also uh fast enough to serve the purpose.
+
+So now here we can start. We can start thinking, why do we have multiple types of consensus mechanisms?
+
+Don't we just need one? Right.
+
+If the one in Bitcoin works. What is the point of changing it?
+
+Can, you know? Can you give me a reason why? Changing.
+
+Mm. Okay. More efficient, I like that.
+
+Give me an example of someone who switched away in 2011.
+
+Try to make it more efficient. We started it.
+
+Recover right after Bitcoin will happen.
+
+That's the down low, though. There's a big.
+
+Well, before the big scam. An engineer from Google.
+
+What happened? Uh.
+
+The context. No, Bitcoin cash is a fork of Bitcoin.
+
+But yes, that's not bad. That's not a bad. Attend.
+
+Come on after bitcoin. What do you have. We started in the in the.
+
+You have one of the uh in 20 1820 2011 2012.
+
+It is is the bitcoin. Is Bitcoin code open source?
+
+Can you copy paste it? Yes. Okay. So what did a certain Google engineer do?
+
+He copy and paste. He created what? He created a token cool like Litecoin.
+
+And what was the difference between Litecoin and Bitcoin? You remember?
+
+No. You add the number of, uh, blocks, create the number of new points created for this short time.
+
+There you go. Yeah. So basically, the ninth column is exactly the same as Bitcoin.
+
+But instead of having, uh, blocks every ten minutes, you have the blocks in much less time.
+
+And that's why it's called light coin. Very simple.
+
+That's a very easy way to memorize it. So it's a lighter version of Bitcoin so you can effectively process more transactions.
+
+So you see there are certain no in this case it's not really a massive change.
+
+There's no change in consensus algorithm.
+
+But it's important for you to sign the sending a different blockchains are optimized for different use cases.
+
+That's why we have different blockchains exist.
+
+Some auctions are very fast. But will not be a good.
+
+But they may have a very, uh, an inflationary monetary economics but mechanism,
+
+which means that they will probably not retain value in the medium long run.
+
+Other will not. They are not best positions to do that.
+
+Other types of systems such as Bitcoin, they have a fixed supply and they have a relatively longer period between blocks.
+
+And therefore you don't really can you can not fit many, many transactions on the Bitcoin blockchain.
+
+But the Bitcoin blockchain has another positive feature which is decentralization.
+
+And why is decentralized.
+
+Well, because the blocks are not that big and why Bitcoin Cash wanted to at some point part of the way because they wanted to create.
+
+Bigger blocks, not three, four, five megabytes, about 200, 300 and 128MB per block.
+
+But what was the problem with that? If you increase the size of the blocks, you can fit more transactions.
+
+That's good. What is the downside? You must have a way in which you cannot have many, many nodes.
+
+Data storage purpose. So they are both free. Now both are pointing at the real problem here which is decentralization.
+
+If you have larger, if you have, uh, heavier blocks, it means that the chain will expand on this and a faster pace.
+
+If you have a very fast expansion, means that you will have very soon a very heavy chain.
+
+And very heavy chain means that you will need. So you will start.
+
+You will start having problems of storing your storing the full history of the blockchain on a normal laptop or commercial laptop.
+
+You will have to start to rely on, uh, build the custom build equipment.
+
+Ah, you don't want that because you want as many nodes as you can get.
+
+So you see, is all about incentives. It's all about, uh, the, the how those incentives are distributed within the network and the different consensus,
+
+uh, algorithms, which again, optimized for different things.
+
+There are six major, um, consensus mechanism algorithms.
+
+Don't don't. Don't worry. Well, we'll see all of them, but don't worry. I know these various bits.
+
+They go into the nitty gritty and you will see them.
+
+I'm just introducing them to you because you will probably see them in your individual assignment.
+
+If you pick one project or another. And I don't want to and I don't want to, uh,
+
+I don't want I don't want you to go into the individual assignment and thinking about, oh, this is not proof of work.
+
+This is not proof of stake. What the [INAUDIBLE] is this? There are a bunch of others.
+
+So these are just six, but there are many more. And there are variants between those.
+
+I'll just cover, uh, I level, uh, a little bit of the most, uh, prominent one.
+
+And then so you have a better understanding.
+
+So first, obviously I'm not going to spend much time on this Bitcoin and light con and Ethereum proof of work before they switch to proof of stake.
+
+They were all, uh, running on proof of work, which involves the computationally expensive puzzle.
+
+You guessed the nodes by brute force. You are you get, you get the nonce, you attach it to the block.
+
+Show that to the network. The networks very easily verify that you're known to cook down the word.
+
+It just gets beaten to violence of of times.
+
+Uh, a certain number. That number is based on the capability of view hashing.
+
+So that's why the hash rate is so important within block, within miners,
+
+within the mining industry that the more hashes per minute you can or per second you can compute, the faster you will get to the nonce.
+
+Although the nonsense adjusts every two weeks for the for the amount of ash rates that the system receives, so it is intelligently adaptive.
+
+Not so the wave after within a couple of weeks.
+
+And uh, what is the incentive here? What is the first?
+
+How is the first transaction? On a block called, um.
+
+Yet with a seat. What is the name of one of the most important interchanges?
+
+Coinbase. Coinbase transaction. Coinbase transaction is where.
+
+The miner receives its reward. You do that.
+
+You do the work. You receive the reward in the form of newly mined clients.
+
+All right, there you go. So, um.
+
+And that is the proof of work. Proof of stake is very different.
+
+Well, the downside of proof of work is that he consumes a lot of electricity.
+
+I want to say a lot. We look at a lot like country level.
+
+Proof of stake is done by is used by a number of, uh.
+
+Um, uh. Blockchains including Ethereum, Polkadot, Solana and, uh, you know, those are like.
+
+You know, you have users, so there's no proof of stake because users start to have a stake, uh, have a stake in the,
+
+um, in the system by locking some of their funds and say, okay, I have locked a number of eath in the system.
+
+So, uh, and if I'm selected, I will verify that everything is in order.
+
+Uh, what is the incentive for me to lock my own, uh, ETH holdings?
+
+You. You earn an interest. There you. Then, uh, dividends or receive so you can.
+
+Yes. You receive an interest on top of transaction fees.
+
+And this is the proof of stake. Um, what is the advantage of the proof of stake over the proof of work?
+
+Mhm. Much less energy talking about.
+
+Like 1%. Even less. Ethereum was able to cut its.
+
+Its environmental footprint. By how much? 99%.
+
+So we're talking about in. To a to an extent that is difficult to comprehend the difference in the jump in requirements of energy.
+
+But what is the downside? What is the downside?
+
+First and foremost. Do miners need any bitcoin holdings to do what they do?
+
+No, there is only the all you need equipment, your TV equipment.
+
+That's the nonsense. And cheap electricity.
+
+Do you need? Do you need the native token to do proof of stake?
+
+Now you need a lot of it. If you. That's that's why.
+
+Can they can be more centralised and more unequal, particularly when you reach token holders that also by staking increase their token ownership.
+
+So let me let me understand. Here the reach check.
+
+That the. I understand the concept, but I'm thinking about like a student.
+
+I understand the concept, the reach of a big incentive to keep that token, uh, price as high as possible so they will check properly the transactions.
+
+But in the same way, I'm a small token author.
+
+I don't get 4 to 8% per year, but they each do.
+
+Now, there are ways in which you can mitigate that. For instance, with the, uh, liquid staking remote.
+
+So. Sorry. Yes.
+
+Remember when you have, uh, staking services such as I, um, uh, you don't have enough money to create your own, uh, to run your own validator.
+
+You can we can just collectively come together, reach to reach that minimum amount.
+
+I will manage on your behalf. And then I share the 4.48% per year.
+
+So still better, more democratic that the current system that finance the normal financial system.
+
+But still it's very much, uh, at risk because if you happen to have 51% of all the old things, you can basically do whatever you like.
+
+Now we have, uh, delegated proof of stake, which is very similar to proof of stake.
+
+The only difference is that the, uh, there is sort of like, uh.
+
+Uh. There is a democratic election of certain notes.
+
+So. Uh, those who lock the stake for a select set, the nodes do not call delegates or witnesses to validate blocks.
+
+So it's kind of a parliamentary. Uh, uh, it's similar to the parliamentary democracy.
+
+Right. So you vote for someone, you assume that that someone will not misbehave.
+
+Unfortunately, in our parliamentary systems, uh, uh, that happens quite often.
+
+But if what happens as well is that if you if you are not honest or efficient, you are voted out very similarly.
+
+The you don't wait until the next elections. And, uh, and the same, you know, it works in a group.
+
+In a group, uh, way. So the rewards are collected by the delegates and shared with their respective electors.
+
+Okay. So if you you elect one person, the person that redistributes that 4 to 8%, whatever per year among its electors.
+
+So it's like, trust me, I'll do the same. Obviously, this makes the this makes the system even more efficient or less efficient.
+
+Why? Yes. That's correct. Right. How many validators are need here.
+
+If you just have an election within those, who else will stake their funds?
+
+The number of validators will be even smaller.
+
+If you have a smaller amount of validators than you can be.
+
+Faster. You can process more transactions, you can process more blocks, you can process more transactions between, uh, within blocks.
+
+So you see, guys, we already know that by seeing those three, three very different models.
+
+3D models that are optimized for different purposes.
+
+So if you need a chain which need to be very fast, performant, uh, micropayments for instance,
+
+there, then a delegated proof of stake could work better than proof of work.
+
+If you have a very large, slow moving, very open source, very decentralized system,
+
+you probably want to go for something like proof of work where you absolutely do not trust anyone within the system, no matter what.
+
+And then you have, uh, one which is very much, uh,
+
+based on that theory and starts from one simple question what happens if you know that some of your nodes or some of your validators will cheat?
+
+So that is the that is the pre, uh.
+
+This is a the introduction, the opening of this, of these, uh, uh, contents.
+
+So assume because we know that the world is a strange place.
+
+Therefore assume there are some some nodes that are not good because these honest.
+
+Can we still run a system? Can we still make the system robust if one third of those nodes are, uh, dishonest?
+
+Well we'll see. Let's see what happens. So these game theory problems are it's called Byzantium fault tolerance.
+
+It's called Byzantine fault tolerance because it's derived from the Byzantine generals problem, which is a problem developed in 82,
+
+which is basically, say, in a network where no one can verify the identity of others, how can they collectively agree on something?
+
+So, uh, the problem goes this way.
+
+So you have generals. In this case, you have three generals. And so you have a number of generals and a number of, um, uh, lieutenants.
+
+Okay. So the idea is that generals communicate via messengers and,
+
+and then those messages may provide different, uh, messages because they some of them are traitors.
+
+Some of them are not. It depends. Right. So here this is, um, the Byzantine general problem.
+
+Assuming that one third of the nodes are dishonest.
+
+So what happens is that, as you can see, we have one general here, which is the loyal one, lieutenant, which is lawyer.
+
+And then we have one of the loose ends, which is a traitor. So we have, uh, this is a coordination to attack a city.
+
+So the lawyer, the general, and the lieutenant says attack, attack, attack, attack.
+
+But then the traitor gives a retreat to one of the other lieutenants.
+
+And therefore, there is a conflicting message. So now, um, I'm in a situation whereby one is telling me to retreat.
+
+The other one is telling me to attack. Right?
+
+So the new talent.
+
+One receives conflicting messages and he decides he can not decide what to do because he has one message that says attack another message,
+
+just say retreat. So the right in this case.
+
+We have the same, but with the traitor being the general. Okay, so in this case, we cannot.
+
+We cannot. We cannot do anything. But if less than one third of the notes are dishonest.
+
+In this case, we have four actors. Three are loyal and one is a traitor.
+
+Then in this case, we can we can say, okay, I received one message, which is retreat and two messages that says, go ahead and attack.
+
+What would I do? I will go ahead and attack.
+
+Therefore, this is the premise of the Byzantine general problem.
+
+And the idea here is to find a way whereby even if up to one third of the nodes,
+
+or if less than one third of nodes are dishonest, you can still find agreement in a system.
+
+Why do you why do we go to such straightness of long lengths in order to make it sound and stable?
+
+What is the main purpose of having this general, uh, Byzantine general problem?
+
+Do you know who are those validators?
+
+Do you know how they look like? Do you know where they are from?
+
+Could they be dishonest? Yes.
+
+So even if you need to find a way in which if you want to replace the central authority or the in other words, the person who checks your ID,
+
+then you have to take into account a situation whereby random people will come in and some of them will be dishonest.
+
+And that is what this is the difference between a centralized system and protecting a decentralized system.
+
+So the decentralized system needs to take into account that may be dishonest, the, uh, nodes within the system.
+
+What is funny is that there are many dishonest nodes and actors within centralized systems too.
+
+But they are, you know, undercover one. So this is basically nobody died.
+
+Uh, and this is, uh, and this is what the proxy called Byzantine fault tolerance.
+
+So the proof of authority, it consider that you have, uh uh uh, this is how it looks like in practice.
+
+So for instance, uh, example, some of you can still link to report on the ripple is a company XRP is the ledger or stellar.
+
+They work based on federated Byzantine fault tolerance.
+
+So um how how does it work. So these you have a bunch of nodes.
+
+Or validators. You have a bunch of validators, then somebody dangerous?
+
+Unknown. Some are not known. So you.
+
+There are. So you you have some sort of, like, uh, subgroups whereby certain validators only trusted the main validators.
+
+Okay, so the and the what happens here is that, uh,
+
+you have a circle of trust whereby say this one is trusted by this one and this one and this one, but not one.
+
+Not this one. Okay. So what happened here is that nodes choose other nodes that they trust for information.
+
+So if that transaction A is approved by node so transaction one is approved by node D then I am a link to to B.
+
+And therefore I trust the other known. If that node has accepted it I will accept it two.
+
+So you see that here consensus is reached by voting first inside the certain quorum, which is these those, these little sub subgroups.
+
+And then the final, uh, the final consensus is reached.
+
+One, when you are the overlap of all the quorums that have been that have been, uh, already deliberated at the lower and the lower base.
+
+So, you see, you have in this case, how many quorums do we have A, B, C, D, and E.
+
+So we have five quorums then voted on.
+
+Transactions. If all of them. Uh, the overlap between quorums is necessary to achieve global consensus.
+
+Meaning that.
+
+If those five quorums do not overlap, or not even on one node, there is no consensus, but because typically there is because there are main nodes.
+
+Let me say that. Let's say that there are like ten, 20, 15 principal nodes that are all run by different institutions and whatnot that are
+
+very different from very different the way where there is a difference in location,
+
+where they are located. There is a difference in what they do.
+
+One is a university wise and museum wise. And another thing.
+
+And therefore, if all if everyone in the subgroup in the quorum agrees with them,
+
+and they are also like connected in a quorum of quorums, then of, then the transaction is accepted.
+
+As you can imagine, this is also another very fast way of, uh, of reaching consensus because you go small and, um.
+
+Right. And again, this is the reason why stellar results are very fast compared to Ethereum or Bitcoin.
+
+And that's why XRP. A ripple and a sell.
+
+Are they are they always positioned themselves? For what? For financial transactions.
+
+Something quick, something fast or something easy to show high, high throughput blockchains.
+
+This is a summary table of everything that we discussed.
+
+So we have the proof of work. Proof of stake. Uh, Byzantine fault tolerance.
+
+Um, failure to be the default tolerance. So this is another table. Summary table, which is just the focuses on Bitcoin, Ethereum and Solana.
+
+Solana as a proof of stake with a special twist called proof of history.
+
+But the what I wanted to highlight here is the difference in differences in that, uh, transaction per second TPS.
+
+Look at the difference in transaction per second here. How many transactions per second on Bitcoin.
+
+Around five transaction per seconds. In Ethereum, 15 in Solana is four times.
+
+So you see that there is a massive difference between those.
+
+Okay. Although you can very much to scale that helium transaction.
+
+With what? With layer twos with the with the z k.
+
+Blah blah blah blah blah.
+
+We have discussed, uh, we have touched upon that during the Etherium lecture, final thing, last two slides and then I'll give you a break.
+
+Well-deserved. And this is the heaviest part of the lecture, guys.
+
+Don't worry when once you're back is all going to be much nicer, much more, uh, examples and whatnot and data from market.
+
+So don't worry about it. Don't. Don't run on man cry.
+
+It's fine. It's all. It's all gone. Uh, the direct acyclic graph is something that I would like to, uh, show you.
+
+This is, again, it's not super used, and it's not even a blockchain, but is typically included in the digital asset, the segment.
+
+Uh, this is used by there are Oscar for. So so we have two of the systems that they use it.
+
+So how does it work. So we have we have a look at systems where, uh, miners need to prove work,
+
+systems where rich wealth, wealthy um, token holders lock in their holdings in proof of stake.
+
+We have seen federated well, federated or Byzantine fault tolerance based system whereby you can either have up to
+
+one third of the nodes that are malicious and you still are able to achieve consensus.
+
+And also. If you typically work in quorums, sort in subgroups, and then you have the leading validators that are kind of,
+
+uh, trusted by the by the entire network, and you create a consensus that way.
+
+Now, directed acyclic graph, it works in a completely different way.
+
+There are no blocks there. That's why it's not the blockchain.
+
+There are no blocks. Uh, instead, they use tangles.
+
+Which are those lines over here? Uh, you don't have any validators.
+
+And warping is typically is is called gossip of gossip system.
+
+So it's a system whereby if you have a transaction, say transaction J is only being approved by itself, so you approve your own transaction.
+
+Then if that transaction is then approved by. Uh.
+
+But others so say g. They still you know or like three.
+
+So GE and H is still unapproved.
+
+But then over time the more approvals you get, there is a threshold upon which you are at some point if you if a transaction,
+
+uh, say in this case transaction A has been approved by C by D by E by GM by J.
+
+So how many approvals do you we have in total.
+
+So J and then also by f by h by I and by k and by m.
+
+So you see so this is a transaction a transaction A has been approved by who C by D by E by G by J by L paid by I by F by h and by K.
+
+Does that make sense. So this is this one is called tangle.
+
+So it's a kind of a net. Those who are able to foster the more nodes.
+
+If you if you received just two approvals here from B and C, so A receive effectively only approval from the and C,
+
+but because the and C already have received many other approvals, everyone is basically giving this one the power to approve that.
+
+And that is that again is is it worse with cumulated number of approvals is very different from everything else.
+
+And again, I'm just showing that to you. I'm not going to go into the nitty gritty.
+
+But in case you pick are there which is top 20 or top 30 in the coin in the CoinMarketCap ranking or Iota, at least you know that.
+
+And you, you don't see any block. You don't panic okay.
+
+It's obviously not. And finally to summing up everything that we said so far.
+
+What we discussed earlier basically also called the blockchain trilemma.
+
+A blockchain trilemma is that you can only have two out of those three.
+
+You can have a very decentralized network which is very secure, such as Bitcoin, but it's going to be fast.
+
+It's not going to be fast. It's going to be very slow, like Bitcoin.
+
+Or on the other hand, you can have a very secure and very fast system, but it's not going to be very decentralized.
+
+And that is what for instance XRP please.
+
+Okay. They only have a handful of like main node main sorry main validators.
+
+And that's why we are very fast because we have less validators.
+
+It is all you can have a very fast and decentralized system, but more likely than not it's not going to be secure or secure.
+
+Okay. If you are able to find if able to develop, uh, open system, permissionless public blockchain, which is decentralized, scalable and secure.
+
+Come to me first. Okay? Come to me first, please.
+
+I will invest in you. And what will be your innovation. Okay.
+
+And with that in mind, with that beautiful billionaire picture of mind, take your break.
+
+You know, not agree about this. Yeah, yeah.
+
+Like everyone's like. Okay, guys, let's go back.
+
+And say hi. To these people.
+
+Now, with a more pleasant part of the lecture, let's go ahead with the more pleasant part of the lecture for digital assets.
+
+Because at the end of the day, all the everything that we talked about ultimately comes down to like, oh, thank you guys.
+
+I know, I know, it's hard. I know outside is, uh, not the best day, but we are here.
+
+We'll make it work and we'll be having a great time.
+
+Look, so many figures. Come on, so many figures.
+
+It's fine. So many colors. So can you tell me straight away why?
+
+What is the. The most important?
+
+Uh, what are the most important characteristics of trading on blockchain compared to trading on on my.
+
+It's. 24 seven.
+
+Yes. You can trade 24 seven. You cannot trade 24 seven on markets.
+
+Right. In fact what happened during the weekend.
+
+Yeah. Huh. And what happened during this weekend over the weekend?
+
+Yes or no? Over the next weekend in the Middle East? Um, you get to the USA, obviously.
+
+And, um. You know, so quick, quick, uh, just when you run with the tax plan.
+
+So when, when, when one money.
+
+Know as you like when were the first planning to plan to start. I mean they started with on Friday night.
+
+Yeah. Why. Because it's going to come on the weekend.
+
+Why? Why. Because of the wall. It's crazy. I feel this is, uh.
+
+I'm not want. I don't want to go into the politics of it. I just want to take this as a as a way for comparing this to digital assets, okay?
+
+There's nothing to do with politics. Not that I'm not happy to discuss that with you.
+
+I'm happy to do something with you. But I went with a talk started on Friday night.
+
+Why on Friday night? To avoid panic.
+
+So to avoid problems on the on on the market as well because markets closed on Friday and therefore they had two days.
+
+And what happened over those two days only prices.
+
+So on Friday Iran had a supreme leader.
+
+Within 20 within 48 hours, however, the Iranian government has been completely 66, 61, 41, 41.
+
+What officials for the one Iranian officials were.
+
+Assassinated by the facts. Which means which means the situation every day.
+
+So I'm assuming that a lot of the reason I say this honestly,
+
+when I was asking those type of question like last year and we have like a couple of Iranians national in the court,
+
+there was less faction that I see today. Now, in the course of which is always one.
+
+Uh, but but the point is, they were they were planning during the week to avoid panic set in in order to avoid shocks in the market.
+
+Well, you don't have this problem in blockchain. 24 seven those 24 seven continuous training trading which is may be good, maybe bad.
+
+It depends on how you see that. Yes. But are we sure that that's why we had on Friday?
+
+I mean, why would they care about the market's interest anyway? Prolonging this me it will happen regardless.
+
+So I mean I don't know. Because number one you you you give the markets time.
+
+So in order to adjust the to, to uh, to digest the news.
+
+That's why then I ask what happened in the next 48 hours, because the idea was to attack fast,
+
+to immediately show strain, show that Israel and the US were capable of, uh, you know.
+
+Of ours to completely devastated. Destroy the leadership of a country or a country that you know they had problems with and blah, blah, blah.
+
+Of course I'm out again. I'm not entering the politics of it.
+
+I'm not interested in that for the for the sake of this.
+
+The idea is we don't want we want to limit the shock on the market.
+
+So we're going to strike where markets are closed.
+
+And then doing something real quick is not something like that.
+
+We're going to leave and we're going to go kill, decapitate the regime and see what's out,
+
+and then see whether or not people will, you know, take off or whatever.
+
+But the point is, we give 24, go 24 to 48 hours, uh, in order to show the market that, look, we got these under control.
+
+We're not going in and we don't know what we're doing.
+
+We go in and we already decapitated all the leaderships in the country, so it's kind of a strong signal of strength.
+
+From their perspective, I'm not justifying their actions, by the way.
+
+I'm just trying to provide a rationale to to pair this with that.
+
+Okay, then if we want to go into the nitty gritty of politics.
+
+Oh my God, that's a that's a minefield, Lisa. It's not something for for me to say.
+
+Uh, you know my position.
+
+My position is. Well, no, it's not unusual.
+
+It's unusual. There is. No no no no no, it's unusual.
+
+Is for peace and never for war. This is my position. Both sides, though I oppose both sides.
+
+I understand it is very difficult to be peaceful.
+
+If you are. If you are when you are the demonic power on planet Earth.
+
+Fair enough. Which is a us. So if you want to be the police of the world, you need to be violent sometimes.
+
+But they tend to do it. Uh, not just sometimes.
+
+More likely every times, but anyway. And that's it.
+
+That's all I'm going to say. Uh. Uh, having said that, what I wanted to show you is, uh,
+
+do you remember when I show you the The Times Magazine front page and was interesting because it was at the top,
+
+dine out with £5, which clearly has not aged really well.
+
+And then you have the, uh, bailouts of banks, and then you have Israel attacks, bombs, cigars, and more.
+
+So the idea is centralization control and inflation.
+
+Okay. Uh, three plagues that unfortunately we have to live with.
+
+And hopefully. A much better generation will come up that will not have the same sort of problems.
+
+The offering will not put in charge a theocratic cleric.
+
+Okay. Which, believe me, coming from Italy and I mean the pope for reigning over, uh, the country for 1000 years is not as my choice.
+
+Okay, okay, we go to the trumpets and whatnot.
+
+This is great stuff. But, you know, it's, uh, it's not a smart move to have, uh, uh, uh, high priest,
+
+uh, as a supreme leader is not a good idea to intervene in countries either.
+
+You know, the or I go and pick some of the, some of the leaders from the countries that they don't like for whatever reason.
+
+Again, crypto this is not politics. This is the crypto anarchist hat.
+
+So we don't trust any centralized authority, much less.
+
+A theocratic regime, much less a strongly centralized, non-democratic region.
+
+That's how a crypto, uh, a crypto enthusiasts would see all this.
+
+Doesn't matter. Left, right. Uh, mu Muslim. Christian.
+
+Uh, Buddhist, whatever. Uh, whatever you have the very strong, very, very strong centralization.
+
+You typically have fanaticism. And finally, these are so strong.
+
+Such a strong centralization always leads to unstable systems for many, many reasons.
+
+Okay, good.
+
+Now that we have done the politics side of it, I, uh, I should have not makes a whopping the weekend, but no, no, I think it's important to relate.
+
+So that's my one is you have the, um, blockchain enabled.
+
+So this now if you look at the, um, what are the beginning?
+
+We have seen the reaction to blockchain being, uh.
+
+How can I put it? Uh, not being very well accepted by the traditional finance finance, uh, uh, sphere.
+
+I remember, you know, uh, the famous quotes from, uh, Jamie Diamond and the CEO of Blackrock say Bitcoin is, uh.
+
+Is a scam or Bitcoin is a proxy for an index for money laundering.
+
+And then the same Blackrock guys that we are launching from Bitcoin.
+
+The future, the first step of the future of finance just a few years later.
+
+This is also something that when I started my PhD in 2018, it would have been unthinkable.
+
+This is a survey, uh, of 141 large asset managers and service providers, and 90%,
+
+over 90% of asset managers expect to launch tokenized products within the next few years.
+
+This was done in Q3 2022. So basically by now, 90% it is true.
+
+And most of them they did. In fact, we do have a let me show you something straight away here.
+
+Uh, and in fact, we do have large financial institutions embracing crypto.
+
+Uh, you picked though this is from, uh, visit, uh, I believe from, uh, so a few months ago, a couple of months ago.
+
+So we have circle going public, uh, visa launching the visa tokenized, uh, tokenized as a platform and stablecoin linked cards.
+
+JP Morgan enabling crypto purchase by credit card.
+
+And let me let me remind you what Jamie Dimon, the CEO of JP Morgan, said on Bloomberg.
+
+I personally think that Bitcoin is worthless. Although JP Morgan announces a partnership with Coinbase enabling crypto purchase via credit cards.
+
+Apparently it's not worthless after all, right?
+
+Uh, Morgan Stanley, Mastercard, fidelity, as well as being, uh, we talked already about Blackrock.
+
+Fidelity has been, uh, very active in this space.
+
+Uh, uh, from the very beginning. Swipe. Swipe is, uh, is the company.
+
+Uh, that is the young who is the CEO?
+
+You remember the CEO of Twitter? That weird guy with a beard and no hair and tattoos.
+
+Jack Dorsey. Yes. Jack Dorsey is that CEO.
+
+So it's not blog. Sorry. Apologies if I please.
+
+Uh, this, I think, is good. I'm having a lot of.
+
+Sorry, guys, I want to give you the correct. Is a block of square or just all those shapes Jack Dorsey, these guys call square.
+
+So square and here and here and here.
+
+Yes, here. But this is an old picture. Now it's like this.
+
+This is before crypto and this is crypto.
+
+So you see the situation here. So this is before crypto.
+
+This is a Twitter wannabe and this is crypto.
+
+Clearly the guy is losing his mind and you could too.
+
+Look at him. Never look better. Fabulous.
+
+So. You see?
+
+What? Can you imagine how good looking I was before starting this?
+
+Uh. Good. So this is what what's happening in the space.
+
+So I guess I convinced you that a lot of institutions are paying attention.
+
+And probably if they're paying attention, they are investing all this money.
+
+Oh, maybe you should too. Talking about money invested.
+
+I believe I have a slides a slide on it. Yes.
+
+So this is the number of deals that fortune, fortune and companies have, uh, uh, made across uh, uh, different crypto blockchain startups since 2017.
+
+So it's about six years. And guess what?
+
+We have Citibank, Google, Goldman Sachs, Microsoft, JP Morgan, IBM, you name them.
+
+All those massive companies have made a m collectively have made and pump more than $8 billion into those deals with a lot of money.
+
+So why do they benefit from the current institution anyway?
+
+Uh huh. That's a very good question. And we will try to understand what is the case.
+
+Well, you can already think about. You can only think about one thing.
+
+JP Morgan Jamie Diamond. I personally think Bitcoin is worthless if you think that a certain asset is worthless.
+
+Why would you still go into it? But what does it mean going into it?
+
+What is JP Morgan profiting here?
+
+It's diversification, but it's also just one. Um, it translates well.
+
+I don't think that they take chances on the fact that they are wrong.
+
+How? How can they be wrong and still?
+
+Or how can they be correct and make money and wrong and make money?
+
+Ten. And so if they're right, because the first thing is that they have it in the wrong, they're already registered until they.
+
+Come again. So either way, because they're already in a traditional sort of a financial system.
+
+So if they write that it is worthless, they already have. But how how they make it money.
+
+Yeah. Sorry. Translation. They didn't say that.
+
+They're going to allocate massive amounts of money in Bitcoin.
+
+They are going to they'll they will be allowing their clients.
+
+Two approaches. Crypto.
+
+My credit cards are one of which means that your credit card that you probably show and you profit from will increase your clients,
+
+which is a massive base. We'll probably start buying through you and instead of buying from someone else and you won't start accumulating.
+
+Fixed fees, fees.
+
+And they can make fees.
+
+If the market goes down, if the market goes up, if Bitcoin goes to 100 K of Bitcoin goes to one K, they make money on transactions.
+
+The most transactions up, they make money. Of course this is a little bit of a cynical view but it is certainly true.
+
+This is one of the main drivers. So transactions where the US wants actions that are fees.
+
+It is a new space. So they want to there also.
+
+I mean all those companies what do they have in common. They are very much driven by innovation.
+
+That's why Google is there and Microsoft is there. They don't tend to go into, uh, spaces that are not innovation driven.
+
+So when there is innovation, typically there is also little bit of money that you can make out of it.
+
+So this is another another reason. So uh, now that we have clarified that very good question for our next slide.
+
+So how big is this space and how big is forecast to be this to become.
+
+So this is uh, uh, this was published a couple of months ago.
+
+So it's again, very, very new in 2025. This is an estimated growth in tokenization.
+
+Uh uh uh, per asset for asset class.
+
+So as you can see, number one we have. The prediction is over the next to 7 to 8 as we go from 600 billion.
+
+To $18.9 trillion, with the optimistic scenario at 23 trillion and the conservative scenario at 12.5.
+
+So let's keep it. Let's keep it at 18 kind of point in between.
+
+$18 trillion is a lot of money. And those are tokenized assets.
+
+So assets that we already know. Right.
+
+Funds. Fixed income equity. Real estate deposits.
+
+Stable coin credit. Liquidity derivatives.
+
+And one note on chain instead of instead of on normal markets.
+
+And this generates a non-trivial amount of fees not just for the transaction fees, but also structuring fees.
+
+Settlement fees send everything that is a bit comes around.
+
+Then, if there is a way in which you can allow more people to come in than before, didn't have access to advanced derivatives,
+
+for instance, or for other types of financial products, then you are making the say that the entire market more liquid.
+
+If you make the market more liquid, you have. More fees, more transactions, more coins.
+
+You see. You see why these people think about?
+
+How do they think about this space? They don't think about, oh, I like Bitcoin or not.
+
+They think about, you know, from a structure and from an infrastructure standpoint.
+
+And if you two start to think about from an infrastructure standpoint,
+
+you can come up with ideas that can be translated into business and can be translated into profits.
+
+And the startup that we receive here is exactly that.
+
+They are developing a payment system whereby allows you to pay with your digital wallet for buying snacks, for buying, uh, beverage and whatnot.
+
+And they are trying to use the payment system and make it, uh, attach it to the, to the, to the position.
+
+Evo and brands, the brands spend a lot of money to try and place their products in your hands.
+
+If you can find a way, a smart way, a more modern way to place their products in your hands,
+
+perhaps via the incentive via those digital wallets, it will be much more.
+
+It would be a win win win for you, win for them. But again, they have nothing to do with the crypto wallet itself.
+
+They are very much of the infrastructure that they provide the means for you to enter the space.
+
+And this is a further breakdown.
+
+This is from McKinsey. Uh, in terms of the, uh, adoption driver.
+
+So you see the a number of good spaces in which you have, uh, tokenization passion that falls in mutual funds, loans, uh, precious metal derivatives.
+
+And then you have all these examples of the use cases driving the adoption.
+
+Right? So collateral in decentralized finance for precious metal.
+
+Have we seen that? Precious metal.
+
+What's the name? We have seen two different.
+
+Companies that are doing precious metal backed stablecoin.
+
+What are they? Fox gold and unfettered gold.
+
+All right. So those are two of the examples.
+
+They're not really they are not truly decentralized. But because you still have to kind of trust that they have the certificates backing the gold.
+
+But the, the those are, uh, they are not decentralized in the sense that they are not.
+
+To my understanding, you can not see their reserves in real time, but you they have that clearly.
+
+They are audited every 30 days by one of the big four.
+
+Okay. And this is when tokenization also starts to match with traditional banks.
+
+Last week we have seen Pax gold and in the theater gold trying to enter the space.
+
+But then at some point HSBC felt like, you know what guys?
+
+We have a lot of gold. Why don't we enter the space in a more meaningful way with our own platform?
+
+People don't really understand what's the difference between box of all dimensions b c gold anyway, and they will trust us more than possible.
+
+Who the [INAUDIBLE] knows possible. All right. Baba, there've been a lot of people who knows know us.
+
+And, uh. Uh, I not many people that you know that.
+
+I think at some point, uh, HSBC was, uh, I may be wrong, but I if I remember correctly at some point that they,
+
+they found some of the Nazi Golden Gloves belonging which was missing something that was perpetually missing.
+
+But anyway, I please don't sue me. Uh, I like you, actually, I use issues with you, so I'm fine.
+
+Uh, I'm fine with the gold from the Nazis. Let me buy some gold.
+
+So this is. No. But this is an important tokenization project.
+
+And the the guys behind it, HSBC, are actually really good.
+
+Uh, because they were pioneering this space in this space in the sense that they started to see a strong demand coming from,
+
+uh, particularly from clients, from customers for digital, uh, for digital assets.
+
+I was hoping that in November 2023, they launch their tokenized ownership of physical gold at the London vaults using their own,
+
+uh, uh, their own DLT platform, which is a permissioned, uh, platform.
+
+So it's not like a public blockchain. And, uh, um, yes, it's called evolve platform.
+
+So it's the HSBC owned platform.
+
+And the goals are authenticated and verifiable in real time and more efficient and cost effective way of tracking ownership.
+
+So they open up this product, HSBC gold token, uh, in Hong Kong in uh, March 2024.
+
+So since March 2024, you can access your choose to see uh, digital bank, uh, online banking mobile app and you can buy gold.
+
+Then you can buy HSBC gold. So the way for these all in Hong Kong, not in other jurisdictions to my understanding.
+
+And then they also piloted the first quantum secure technology for buying and selling tokenized physical gold, which is super cool.
+
+So kudos to HSBC. Uh, so as you can see, you know, it really takes off with using blockchain to modernize London on the gold market.
+
+So we have seen more and more. Traditional financial, uh.
+
+Uh, institutions that are moving into the tokenized space.
+
+Not in the same exact way, but in a very similar fashion.
+
+And this is how you do tokenize an asset in a five simple step.
+
+You first of all, you have to I.D. that asset. You have to verify that that asset exists.
+
+Your you issued a token. The token on the on the particular, uh, on the particular platform.
+
+Again, it could be a public blockchain by could also be your own platform that you own.
+
+And you decide who comes on and who does not can be only open to your clients.
+
+And one is your an institution, right?
+
+And then you look after the custodian, the management that if you are in a public blockchain, the custodian, the management is.
+
+Who does the in the management for use in public blockchains.
+
+You ask yourself if you have if you happen to have what type of wallet and non-custodial wallet was?
+
+Possibly. If you don't like to be the custodian of your own assets, that you can do what?
+
+You can have. Instead of a non-custodial wallet, you have a custodial one.
+
+Give me an example of a custodial wallet. Coinbase.
+
+All. Finance. Okay. Well, any any crypto exchange.
+
+Give me an example of a non-custodial wallet. Very good.
+
+Okey dokey. So this is now once we have established that tokenization is real.
+
+And can be scary sometimes when it comes to the level of growth.
+
+Uh, let's look at what we have, particularly when it comes to forecasts.
+
+While forecasting is in the trillions and trillions of dollars.
+
+Let's see what we have so far in terms of real world, real world assets that are currently already traded on chain.
+
+And this is the, uh, so we around 30 or 30 billion at the moment, although I have to say for those commodities here that this this pretty small.
+
+But anyway, most of it is by the credit. And then I can also show you, uh, here the, uh, top blockchains for real world assets or RWA.
+
+Guess what? Who is number one again? Ethereum.
+
+Surprise, surprise. But you do have other ones. You know XRP, XRP, yellow, stellar, Solana, BNB chain.
+
+So there are other avalanche. And this is those are the top uh uh real world asset issuer.
+
+And guess who is here. Our friends at Paxos.
+
+I mean, I don't know anyone bucks. It's probably one of the few companies I know.
+
+I don't know directly. Uh, and then our other friends from Twitter that we know who they are.
+
+Okay. Good. And by the way, our number one friends from Blackrock are clearly number one because they are always number one.
+
+They always will be. They will always be number one.
+
+And now the coolest of the coolest or the coolest and most importantly, Bitcoin is an index is an index for money laundering for.
+
+And then three years later you are the number one be sure or real world asset on chain.
+
+Good. So question. And we already cover some of this.
+
+But what are the actual advantages of tokenization.
+
+So why would I want why would HSBC want to tokenize their own gold.
+
+And why not? Why not so many financial institutions are interested in.
+
+Well, there are a few reasons. We already touched upon the, uh, ways that the efficiency.
+
+The efficiency. Right.
+
+So when it comes to trade finance and collateral, liquidity management and trade finance, the treasury and cash management, management.
+
+So those are all saving billions and billions and billions of savings that can be,
+
+uh, accumulated simply by making the entire process more streamlined.
+
+So you streamline the process. You all traumatize a lot of different, uh.
+
+Uh uh uh, a lot of different mechanisms in order to make those products available.
+
+And that's pretty much it. So the efficiency gains are real and on and on.
+
+But there are also other ones. For instance, uh, uh, what was it when they were like, uh, yeah.
+
+Investment grade bonds or annually by intermediation or.
+
+Yeah. Intermediaries issue and settlement. Uh, if you can also monetize things with smart contracts, this is how you get real traction.
+
+Guys. Have you ever, have you ever try and buy real estate property here in the UK?
+
+Don't. Just don't. Unless the people from blockchain and the blockchain crowd will come in.
+
+I remember we UCL we the we the.
+
+Uh, so they did, uh, a pilot with the, uh, with the Land Registry, the UK Land Registry,
+
+the official Her Majesty, the, uh, Land Registry on uh, uh, comparing these was 2018, 2019.
+
+So we're talking about six, seven years ago, comparing how long does it take and how much does it cost to exchange a property, a title deed?
+
+Okay. Uh, a property in the UK.
+
+Normally it takes probably six, seven months if everything goes smooth.
+
+Why? Six month. Six months. Uh, in, uh, we did the with the blockchain, doing the same process, but enabled by blockchain.
+
+It takes, uh, less than a week. So we go from a few days.
+
+Versus, well, we don't. We go from six but six month plus to a few days.
+
+The gain in efficiency. It's a little.
+
+This is more than a little bit noticeable.
+
+And also will cost less. So we'll cost less and we'll slash weeks and weeks.
+
+So wait. Uh. But obviously. It was just a pilot and state a pilot.
+
+Because for whatever reason, I didn't pick up.
+
+Now it's coming back. I don't know if you heard about Dubai.
+
+Uh, Dubai? Yes. Exchange the first.
+
+The first few property. Uh, property deals via real estate deals on blockchain.
+
+And that was done on, uh, second example I think on on the, on the ripple exchange.
+
+That was very interesting to see. And they've done it. I mean they've done it for real.
+
+There's not it's not like uh a project. So you see there are many things that you can do.
+
+But I have to say because otherwise I look like a salesman for tokenization assets, tokenized assets, access assets.
+
+I'm still an academic. And therefore, I have to warn you that there are many limits.
+
+Um, potential risk. Exactly like I've done last week with DeFi.
+
+There are from the very basic and from the very beginning.
+
+There are certain while in certain markets opening up is great because creates more liquidity.
+
+If you don't have a ecosystem which is mature enough, you may face the opposite due to a lack of liquid, your absence or liquidity if you are,
+
+if you only tokenize one, or if you only tokenize one one piece of real estate, then you want to create a market for it.
+
+You only have one building with ten flats. It's not going to be the right.
+
+Um, then. We have, uh.
+
+Uh, we have, uh, whether or not this is, uh, sorry, then we have number three.
+
+We need the payment rails integrated with DLT. So a central bank, digital currency going to mature.
+
+Going. Well, in a sense, the stablecoins can help.
+
+But if you really want to settle, say, large purchases such as real estate, you really you really can't rely on.
+
+Um or in civil conversations, you need be mommy ownership and fear.
+
+My own chain is digital central central bank digital currency.
+
+But if you don't have your currency, how can you create the seconds if you don't have the first one?
+
+So you need to have the maturity of the first in order to enable the second.
+
+Otherwise doesn't work. Another very big problem is a T plus a zero.
+
+So, uh, immediate settlement you need a settlement is something great because this way you don't have to wait two three days to receive money or not.
+
+But at the same time, having instant settlement may not effectively be desirable in every single case.
+
+Think about frauds. If the money is transferred straight away, that's it.
+
+There is no way there is no mechanism that you can, uh, use in order to reverse that payment.
+
+Now, it is true that you may have insurance, but then insurance as well.
+
+You have to go and say, then say, okay, if that was a fraud, you have to prove it.
+
+This is said if you have a few days in which you can actually figure things out and eventually call back that particular transfer if it's made up,
+
+if think about an error, cannot can also also be fraud can just be an error.
+
+Uh, a mistake. Uh. Not everyone will be as nice as you.
+
+So, for instance, you open up your digital, your, your, your wallet, and you see $1 million coming in.
+
+Next thing you do. You book a ticket to Fiji.
+
+And bye bye. Bye bye to everyone. Bye. I'm sure you will do that.
+
+Uh. Then you will think on your way to each airport.
+
+You will think about me and say we need to have responsibly responsible business.
+
+And then you will come back and say, report to the authorities. Sorry, guys.
+
+Uh, here is 900 the the $998,000 because the two K for the my business class ticket to Fiji.
+
+I'm not going to give it back to you. It's too late. So, uh, so I'm sure you would do something like this, but.
+
+Yeah. So it needs to be. It needs to be, uh, checked then.
+
+Lack of maturity of limited range of digital asset related services and custodian.
+
+This is because this is also super important. Again, not something that many people think about.
+
+But every time you build a market, you need to build their services around you.
+
+If you have. In particular, if you want to set up a particular market, then when you have a very large amounts of going in and out,
+
+you don't want to have that in on your, on your, uh, on your USB or hardware wallet.
+
+Right. You don't want to have the title deed of your house on your MetaMask hot wallet full of, um, 24 seven linked to the internet,
+
+I hope, because otherwise you have to take this module again next year and perhaps you will get it.
+
+So you need reliable custodians.
+
+And by the way, there are now some very reliable non-Christian, uh, non-custodial, well,
+
+kind of non-custodial wallets in the sense that what happens is that there are certain people who have like,
+
+uh, uh, um, bunkers in the Swiss Alps on one, not inside of some military grade bunkers.
+
+Then they have your they store your Azure wallet, their.
+
+So and then you want you want to make a transaction. There are some security things in place and say, yes, I want to make this transaction.
+
+They bring file that is actually use or send the order.
+
+They go down the the banker, they press the buttons that you when you tell when you tell them to press.
+
+This very is quite a James Bond.
+
+The kind of the oh seven type of stuff.
+
+Why it happens. It's up topics. But I think that for those not very large, you know, think about that.
+
+You are very large a crypto owner from Argentina. You don't want to have your your wallet in your house, right?
+
+You don't want to have your wallet linked to the internet.
+
+You don't want to have your your 24 words in your pocket all the time because you can very easily be kidnapped.
+
+The one one better have a system in place, uh, in a in a military grade, uh, bunker defense bunker in in Switzerland.
+
+Okay, so choice of the LTE network architecture is also important.
+
+Why? Because we just mentioned it here some.
+
+Which one you want? Directed acyclic graph. Further is representing fault tolerance.
+
+Are we going for a proof of stake?
+
+For full proof of work? Proof of work. All right.
+
+My favorite is there is a very famous a crypto cigar network called Proof of Smoke.
+
+Jeff Brady. And so you can prove that you smoke a cigar.
+
+Then you can act as something other than us. Uh, so.
+
+Okay, that's also not important for lack of identification, solution and absence of industry standardization.
+
+Industry standards are super important. Exactly like there are very important, uh, standards are very important for, for the crypto market.
+
+So to develop an open market, you need standards. And that's why when we talk about standard CRC 27 to 1, those are the standards of the market.
+
+In the same vein, I don't know, for those of you who are working in finance,
+
+if you want to trade anything from a bond to share one or every single product as what?
+
+How can you identify a particular bomb? Particular bond.
+
+Sorry, I had to go or I think I referenced.
+
+What is it? Yeah. The thing I it's it's okay, but what is it?
+
+The exact name. Those are those of you who have worked in finance.
+
+When you want to trade and incent, submit the trade and submit that order for trading by me.
+
+Yes, you put the ticket or whatever, but what is the unique identifier of that particular product?
+
+It's called. Those who has worked in finance.
+
+Uh, now, you don't want to raise your hands, huh? I remember that for the first.
+
+Oh, yeah. I worked in finance, and, uh. And I like to watch WWE, and, uh.
+
+Uh, what was. I was the other thing. I was traveling with my cousin because she or they paid.
+
+Come on, guys. Have you ever. You heard about this?
+
+I'm. I seen international security issues.
+
+Identification number. Really?
+
+You never. You never heard about that? I don't think I'm gonna share to harm.
+
+So when you are referring to a particular of financial products, how do you call it?
+
+I mean, typically this is what you what you need in order to say, okay.
+
+You don't say like, oh, buy me a JP Morgan bomb.
+
+Eat. Yeah. You said buy me these.
+
+Fond of buying me these one which has these eyes.
+
+Good. Well, now you know what? And I see them, um. Okay.
+
+So exactly like you need identification in normal finance and in normal finance is busy.
+
+Let me introduce that to you. Okay. It's, uh.
+
+According to investors, Investopedia is a 12 digital format equal that a uniquely identifies a specific security.
+
+So next time you go walking to a bank and the bank proposes you approaches your parents or grandparents, your uncle, your auntie, your cousin.
+
+Those are the rich cousins. Always ask, can you give me the ice?
+
+You know any product because otherwise it's like one thing is to buy a base model of a Volvo and other for a Mercedes.
+
+One thing is okay by me, Mercedes is fine. I'm talking about series A, B, chemistry class A, class B or C, class S G-wagon.
+
+Yes. G-wagon please. Now those like, you know, those are cool cars.
+
+Not all Mercedes are born equal. Okay, a you need that identifier.
+
+Good. Okey dokey.
+
+Uh, ba ba ba ba ba ba ba ba ba. What are we?
+
+Yes. Uh. Yes. Different than the legal issues.
+
+Those is the number eight, which is the most obvious. One is crypto property.
+
+If not so we is an asset is a is equal to a bond is equal to a share it.
+
+What is it from a legal standpoint? Right.
+
+And this has nothing to do with crypto per se, but is the interpretation that each different, uh, judiciary system has of.
+
+Virtual assets or digital assets, and these changes depending on the country.
+
+That's why we cover a little bit of regulation, but very, very much high level because number one, they are changing all the time.
+
+Number two, the very different different countries.
+
+So it's very difficult to while the cryptography is the same probably why the digital signature algorithms are the same.
+
+The legal systems obviously is different. Okie dokie.
+
+Uh, yes. So we have seen that cryptocurrencies.
+
+Now we have two separate niche within digital assets.
+
+You may have many different types of books to offer many different type of assets itself.
+
+So number one is we need to separate. Tokenize asset tokenization.
+
+So you already have money markets or commodities that already exist.
+
+You just create the digital token which represents those real assets in the in the crypto world.
+
+As an alternative. So you have like, you know, virtual assets, physical assets.
+
+They can be mapped into different tokens, but not all tokens are linked to reality.
+
+Meaning Bitcoin is native digital token which is native to Bitcoin.
+
+Blockchain doesn't exist in reality. So we have to separate those two.
+
+And we do have a difference in terms of market in terms of a market fluctuation and uh, Gaussian distribution of returns,
+
+meaning that it goes without saying that it stable coin is much less volatile than eath of Bitcoin.
+
+Right. And same with a token which is backed by gold.
+
+Uh, so that is the a little bit of a difference that needs to be taken into account.
+
+But here I like these these two figure because it shows you a crypto assets can be divided into native tokens, non-native tokens.
+
+And then you have fungible and nonfungible. Okay.
+
+So the non-fungible side,
+
+the CryptoKitties and whatnot can be so commodities because each token is related to or is linked to what is linked to a very clear.
+
+A bottle of gold which is stamped and numbered.
+
+That's a unique asset, a unique pot of gold.
+
+I like it when I talk about bars of gold. You kind of. You go back from whatever you were doing there.
+
+But what I, what I. What is the gold? Okay.
+
+There is no gold here. But we are talking about gold is always good. Okeydokey.
+
+So this is. We already talked about this. Uh, we already talked about this.
+
+But, you know, this is another legendary investor, Warren Buffet.
+
+I don't own Bitcoin. I don't own any cryptocurrency, I never will.
+
+Bitcoin is a complete waste of energy.
+
+And then on the other side you have there could be nothing better than Bitcoin in terms of ESG and these these guys which is another billionaire.
+
+I like the idea of investing in something that is reliable, consistent, honest and not even uncertain.
+
+So you do have a very different, uh, polarizing opinions.
+
+And and again, along with the potential limits, I also have to remind you of the barriers to crypto and blockchain.
+
+So obviously there is a lack of obvious return on investment.
+
+We don't really have a very long track record of pricing when it comes to those assets.
+
+Yes, Bitcoin to a certain extent, but many tokens have been launched in the past five years.
+
+In fact, I would argue that 90% of the tokens have been launched between 2015 and 2020 are not anymore.
+
+And even when it comes to the very big ones. Many are not here anymore.
+
+So this is an important point. Concerned about regulation? Uh, consumer.
+
+Consumer. Uh, protection. Um, lack of understanding, lack of trust, balance with the right skills.
+
+That's why we are forging new talent. Uh, we there are with the right skills that can be trusted.
+
+So. Or cannot be trusted. Can you? Can you be trusted?
+
+Okay, good. Good. I like that. I like that you want to be trusted.
+
+Uh, lack of understanding of technology and. You clearly have a good grasp of this regard.
+
+You by now. Uncertainty on how to get started.
+
+This is for you. Something like come on, you don't really.
+
+You don't have your MetaMask yet. Get out.
+
+Uh, and this is showing you where we are now in terms of the crypto market above 3 trillion.
+
+Now question for you. How how big do you think is, uh, Bitcoin compared to the rest of the crypto market?
+
+It has a percentage. 50.
+
+About 5,060%. Well, you're right, is 58.
+
+This is as of this morning action. So your very first item, this is 58.3%.
+
+The team is about 10% effective. They're about seven eight and by nine six up.
+
+Solana uses it. So question for you.
+
+Do you think this is concentrated? It's quite concentrated but very concerned, very skewed towards Bitcoin.
+
+Now a question for you. Do you think global financial markets are has concentrated less concentrated then than crypto markets in terms of nation.
+
+So think about more and more concentrated.
+
+So you think that the US that the US stock market represent more than 50% of the global market.
+
+So maybe less. But the. Come on, give me numbers.
+
+Numbers? I don't want your opinions. And I know that we have a very strong anti-American stance.
+
+I'm upset after the weekend. I get it. I get that.
+
+But again, this is not about politics. It's about. Give me.
+
+Give me numbers. What do you think. The European globalisation.
+
+So the total UK plus Europe is in terms of the global share of stock of the capital markets of China, 30% say 30%.
+
+After all, the EU is almost one third of the global economy, right?
+
+So is about 25 to 30% of the global economies.
+
+The EU about the same a little bit more now, the US, the U.S. about say 35 and then China 2020 something and the rest.
+
+So what will be the Chinese markets?
+
+So China is 20%. EU is 30% and then US 70%, US the rest.
+
+75% us. Well, guys, I think you have you have to I mean, typically in the past.
+
+People were much less bullish than us. You were. Yeah. Yes.
+
+And probably no more than 30. In fact, the US is less than 50% of the global market capital markets.
+
+Global equity for. You can go in terms of global equity or market cap.
+
+They do this for the EU plus the UK, despite being one representing almost one third of the GDP.
+
+They only account for 11% of the market cap in terms of equity market cap and China.
+
+Again 2020 something percent of the GDP.
+
+Uh, global GDP 14%. What is insane is that all the others combined do not even reach 20%.
+
+So one. Very soon we will start talking about the US, China, Japan markets rather than the rest because it makes so it makes no sense what happens.
+
+What happens in the rest of the countries. So make a difference.
+
+And very soon just the US. But yes you're right it's as concentrated.
+
+So when people if it's concentrated, if not more concentrated,
+
+that's why when people say oh well before but you crypto market just bitcoin I mean there's no point of mentioning anybody else.
+
+Well then I don't think you will discard everything else in the world by the US when it comes to financial markets.
+
+Okey dokey. And is the bitcoin price.
+
+Uh bitcoin price behaviour. Uh this is a bit dated because now with gold we are starting to get into the valuation bit.
+
+But think about it in this way. Assume the market cap for Bitcoin is still premium, which I think is equal to now is 1.7.
+
+I don't know some of this money something of that. Let's say it's two three okay.
+
+And let's say that the global global market cap for gold is 20 trillion,
+
+although it's probably 3030 something by now because of gold is ultimately probably and then war is going to increase it even more.
+
+But let's say it's 2010.
+
+It means that if you believe that Bitcoin is the digital version of gold, which is a one narrative that is being pushed over and over again,
+
+you are effectively looking at an asset which is currently priced at 2 trillion, which should be.
+
+Ten times as big or 15 times as big.
+
+I'm not saying we'll go ten x or 15 x. I'm just saying that if you if you buy into the narrative, then you may have that as a benchmark.
+
+Then the two should go and you know, and do they go any nine.
+
+So how many bonds of gold does one big coin buys?
+
+As you can see, we've been doing a lot of catch up with with gold.
+
+You could see that more and more you can buy more and more bars of gold with one bitcoin over time.
+
+This up to 2025 I be uh another is what is called Bitcoin dominance.
+
+The Bitcoin dominance is uh. What is the, uh.
+
+I think he's going to say, uh, dominance of significantly.
+
+Okay, ratio between the market cap of Bitcoin to the total market cap of the entire crypto market.
+
+I think this is a bit difficult because he is just above 50% that we know that today's.
+
+But yeah yeah yeah. The 5858.
+
+Yeah yeah. So it's consistent. So Bitcoin dominance today is about 58% of the total.
+
+And then you can see this is what is this Ethereum.
+
+What is this is the T. And then the Binance.
+
+Solana is you can see the one that has been expanding the most is probably Solana uh recently over the past two, three, four years.
+
+That is that is one of the biggest, uh, ecosystems that have been emerging.
+
+But again, those are relatively small compared to the rest.
+
+Now I'm showing you just what happened to Bitcoin dominance during when other type of crypto assets tend to run.
+
+So so you see here the B the Bitcoin dominance goes down one.
+
+When alternative tokens or altcoins they tend to come up.
+
+And when there is a crypto bear market whereby all the Solana Polkadot and whatnot tends to go down, then Bitcoin is Bitcoin.
+
+Bitcoin dominance goes up because it's a little bit of a refuge.
+
+That's why it's a little bit of gold. Exactly.
+
+Like when things are uncertain in global markets.
+
+And people typically prefer flight for flight to cover to cover themself by buying gold,
+
+because they know that gold will go up in periods of uncertainty or geopolitical turmoil,
+
+or risk exactly the same way when in the crypto markets there is fear.
+
+Fear on the street, people tend to go back to Bitcoin.
+
+And that's why Bitcoin has been steadily increasing over the past few years.
+
+Uh uh. Finally, this is the.
+
+Well, we'll get to the fair price of of crypto.
+
+This is the last slide. Okay. Okay.
+
+We need to. We need to go fast. So this is the last slide for this segment.
+
+Two segments is much shorter. But I want to show you this because this is the one that I promised to you.
+
+So this is the Bitcoin price cycle which shows you something very meaningful.
+
+Every time there is an increase in the Bitcoin price, which is a several times the times.
+
+So 104 x 20. Any event in the last one that is followed by a drop or the bitcoin price which is severe.
+
+And when I say severe I'm talking about price. Price going down 60, 70, 80%.
+
+It's not for the faint hearted. Let me tell you that, uh, every time I hear, oh, yeah, but Bitcoin is over because, you know, down 80%, it's over.
+
+Everything. It's over. And I was like. And I'm always like, I'm always do like this with my head.
+
+Yes you're right. And then a few months later it's 100 x up.
+
+And these people are the ones who say, I'm buying Bitcoin.
+
+I'm always like this, we going have and then again down 75%.
+
+And these people come back to me and say, you have to find another job or something, you know.
+
+Stop, stop even teaching this stuff. Nobody cares anymore.
+
+And I've always like this like you're like a patient monk, you know, like the Buddhist monk.
+
+Uh, the yes, yes number and so on and so forth.
+
+And I've seen these already enough times, and I can show that to you graphically to think that if, you know,
+
+when Bitcoin peaked early, uh, early this year or last year at what, what was that, 120 k dollars USD and now is what, 70.
+
+It's less than 40% down. There is still way to go.
+
+Believe me. Um, so I would expect I would expect Bitcoin to continue to go down and perhaps then up again by a factor of 510.
+
+Who knows? And this is, this is this is very much it guys.
+
+So for this part now as usual. I think you have to face a stark choice.
+
+Once I have five minutes to break, or you want me to finish a little early.
+
+I finish here because we are having so much fun. Who cares about bricks, right?
+
+Yes, yes, I can see some of you with a very difficult smile.
+
+Yes. All right. Okay.
+
+Okey dokey. So I promise it is. It's not, it's not.
+
+It's just the. And plus we have to discuss the individual assignments.
+
+So we have how many? Yeah. Less than ten, ten minutes.
+
+It should be fine because those are just the, uh.
+
+So the tokenomics. I'll show you a number of valuation methods.
+
+Let me tell you. Most of them do not work. Okay.
+
+I'm just. I have to say, I have to show that to you.
+
+Not because I want to waste your time, but because most of them are the classical ways in which you can compute valuation.
+
+And some of them can be applied. Some of them can not be applied. Most of them are not very reliable.
+
+And we are still figuring that out. And then I'll I'll provide you with also what the CFA has been giving.
+
+So the the best way to evaluate asset in 2026.
+
+And you have uh, two CFA reports also to dive deep into this topic during the summer.
+
+Okay. So first of all, what is a tick tock, tick tock tokenomics.
+
+The tokenomics is, uh, basically the aggregation of all the incentives behind holding a token.
+
+Remember, like link, why should the why should you hold the token link?
+
+What can you do with it? Who is a fine link to do what.
+
+Right. So, uh, is a token, is a is the tokens roll how to redeem the reward?
+
+What is the function of the token? And this is a very important aspect that you will have to analyze in your individual assignment.
+
+And if you individual assignment, you will not be able to figure out what the tokenomics of a certain crypto project is not.
+
+No bueno. Not really good guys. Not really good.
+
+Uh, we will talk about Web2 and Web3 at length next week, but obviously those are very different, uh, different models.
+
+What is important for you to understand is that, again, Web3, Web3, uh,
+
+apps are very much focused on creating should be focused on creating value for their holders and make sure that the network is secure.
+
+Those two things more likely.
+
+More often than not, they're just trying to secure their own founders to become wealthy first and then trying to create some sort of,
+
+uh, uh, utility attached to it. So distinguish those two.
+
+Who are the founders, how much are they benefiting?
+
+Are they benefiting if the network goes up or down in terms of, uh, in terms of the.
+
+Uh, uh, the revenue that the network is generating and so on and so forth.
+
+So now what are the functions and the features of the digital tokens?
+
+We have to think about is this a token just used for transactions.
+
+Right. So like Bitcoin transaction tokens provide a form of payment.
+
+Right. Very very easy. Number two we see utility tokens.
+
+So you do tokens for easy transaction and sometimes means the ability to use the platform itself.
+
+Can you give me an example of a utility token that we have. So.
+
+This? Yes. Yeah. In a sense, yes, you're right.
+
+But there is one which is even even even clear.
+
+What type of is utility? Is anything that gives you some rights?
+
+I have. We have cover. So make you unique.
+
+What can you do with uni? Well, speak. And you can also vote.
+
+On what? All of the functionalities.
+
+Governance? Yes. So if you are going to get any token that will give you voting rights for Dao,
+
+for instance, is a utility, you can actually it's useful to you because you can decide,
+
+uh, how much transaction fees, what are the liquidity pools that you can add on and blah blah, blah, blah, blah, blah.
+
+So all governance tokens, right.
+
+So operations uh,
+
+token is the determinant of important decisions related to operations in the ecosystem of these is again governance utilities similar.
+
+Um, oh, operation could also be in a sense like gas.
+
+Remember gas and you think of you. Although that is not a dedicated token but it gives you an idea.
+
+Profits are token holders,
+
+gets a portion of revenues or profit like shares of a company in some in some sense uni unit or Uni token holders or like liquidity providers,
+
+they get back money because from the pool, from the from the pool of fees that are paid to the liquidity pool.
+
+All right. So again, nothing that we have we have not seen.
+
+We're just categorizing them.
+
+Uh, asset backed, asset backed tokens are linked to a real world or virtual assets such as gold, fiat currency or property.
+
+This is we have seen so many of them gold, so on and so forth.
+
+In terms of the features, what are they doing? Are they facilitating, facilitating the ecosystem?
+
+Do they have potential growth? Uh, the uh what is their monetary economics?
+
+Are they inflationary? Deflationary. What is what is their stance?
+
+The key elements are token purpose supply and demand distribution.
+
+How is the token distributed? We have short we I show you inequality for Bitcoin.
+
+Uh show you inequality in a Ethereum is always a good thing to go and check who owns the tokens.
+
+And most of the tokens are transparent about it. So you know exactly how many tokens are detained by the founders.
+
+So there are also, or at least you may not be able to link the founders to the certain addresses,
+
+but you know, how many addresses, uh, own or, or have control over the share a certain share of the supply.
+
+Supply and demand. Link. Right. Purpose. Link from chain.
+
+Link. Excellent. As your colleague was pointing it up. Now let's go and try to understand the token valuation system.
+
+The first one that I'm going to propose to you is the store of value or also called benchmarking.
+
+This, I believe, to a certain extent, can work.
+
+Now let's have a let's have a an example.
+
+I mentioned earlier to you how? Let's, uh.
+
+Uh. The moment you create a narrative in your head that you can see that the narrative plays out in your life.
+
+Then the way in which you can think about token valuation is when you're trying to create that pairing,
+
+that link you establish that link has nothing to do with chain link this time, just that link between that particular asset and the real world assets.
+
+So in in to give you an idea, we have of you have proposed an example of the global gold value and the total number of Bitcoin.
+
+So assume that let's say the total value of gold is 18 trillion.
+
+Today is about 3025. There are only so many bitcoins out there.
+
+19.8 well up to.
+
+2021 is meant to be the cop. And when are we reaching 21,000,021 million 2020 2140?
+
+So there is time. So let's say that the current global market go about, uh, market cap for gold is ¥83.
+
+And today we have a 19.8 million Bitcoin.
+
+Then the Bitcoin. And you believe that Bitcoin is actually the gold of the internet.
+
+So the digital uh the digital gold then one Bitcoin should be valued at $900,000.
+
+Now don't go and buy bitcoin because I can see already some of you going like
+
+that buy buy bitcoin because it's going to go to ten X because today 60 K.
+
+It should be actually one because it should be 3535 probably let's say the double that.
+
+So we should be actually $1.6 million.
+
+So based on that particular correspondence, as of today Bitcoin should be valued at $1.6 million.
+
+Now another the the comparison gold Bitcoin is something that you have heard.
+
+Let's go a little bit deeper and see what else can we compare it with.
+
+So we can look at say eath.
+
+And we know that eath is can be seen as the.
+
+And this is my counterpart platform and can be is is effectively a the the internet computer.
+
+Um, perhaps you believe that in a sense, you a way can be compared by go to Google.
+
+Because do Google is what enables us to experience the web in a way that without Google will be very different.
+
+But let's say he's not exactly like Google. Let's say it's more like about 50% of Google.
+
+So you go and take 50% of the market capitalization of Google multiplied by the number of shares.
+
+And you do the math. And then you see that probably I don't know, what is the market cap for Google today.
+
+It's probably going to be double this for 22.5.
+
+So it means that it should be priced at say nine K.
+
+Ain't gay. Don't Go and Buy is based on these. But you see, you get the point.
+
+You get the idea. There are more technical ways in which you can, um, uh, evaluate, uh, digital assets.
+
+One is based on torque and velocity. So this is, uh, based on the fundamental, uh, macro equation, which is the total market cap of an asset,
+
+which is capital M multiplied by its velocity equals to the price multiplied by Q, which is a value transfer across the network.
+
+So you basically look at the total market cap. You look at the uh, uh, you look at the the value transfer across the network.
+
+You divide that by the, um, the, the number of coins in circulation and multiply that by its velocity.
+
+And because and this is rearranging the characters.
+
+So every single one of them uh, here. So and B is the number of coins, lt is the likelihood of a coin being transacted.
+
+So she's velocity. So how many how many transactions you have on the network.
+
+So you have number of coins circulating, number of transactions that happen multiplied by the velocity of the coin being spent.
+
+And this is all a component that because it's in the, in the in the domino is in the denominator.
+
+When the the component increases, the price will decrease.
+
+So the number of coins circulating in uh and for instance, if the number of coins circulating uh goes up,
+
+the denominator increases and therefore you will have a lower price.
+
+Okay. So this is a way to control the price, to predict the price based on three main components, which is the supply, the number of tokens,
+
+how uh how how much the and then the L and V, which are effectively a proxy for how the the how how often is the network used?
+
+Okay. Then you have an actual value to transaction ratio, which is the network volume divided by the daily transaction volume.
+
+Right. So I uh net value.
+
+So net net network value to transaction ratio suggests that the cryptocurrency may be overvalued.
+
+Because there is not much. There is one section supporting for it.
+
+Then we have the meeting the coffee ratio. This is typically use uh.
+
+Uh in uh to do like any sort of evaluation for networks in general.
+
+So this is the value of a network is proportional to the square of number of connected users of the system.
+
+Okay. So this is in this case the value of the digital currency network is used by market cap over daily active addresses a square.
+
+All right. Therefore, the more they have to address this.
+
+The higher the market, the lower the market cap, the higher the market addresses, the lower will be the Covid ratio.
+
+May. So growth of a network is due on the function of its daily users.
+
+And then there is number five the stock to flow. Now the stock to flow guys.
+
+And so the stock to fall I'll show you the graph here. While all these are all legitimate, those are methodologies.
+
+None of them could work. All of them could be suitable for different purposes.
+
+You just do the math and you pick the one that you believe is most suitable.
+
+The stop to flow is actually one of the formulas that, when applied to Bitcoin,
+
+is the only one that has been able to predict the price of Bitcoin closest.
+
+And I'll show that in a second. This is the this is a soccer model. Okay.
+
+I just want to show you, uh, how it is defined and whatnot.
+
+So the soccer flow can only be applied to Bitcoin and few others.
+
+Crypto because this is based on, uh, you need to have, uh.
+
+Stock to floor needs assumes scarcity. So we know that Bitcoin will only reach at 21 million.
+
+And you know exactly how many Bitcoin will be mined from now until 2140.
+
+So based on that you can defy the stock.
+
+The stock to flow ratio is the ratio of the current stock of the commodity and the flow of the new production.
+
+So today we have certain a certain amount.
+
+We know how much Bitcoin we will get in the future.
+
+And that's why this kind of works.
+
+Because you know that if you have the Bitcoin, the block rewards is half in every four years or every 200,000, 210,000 blocks.
+
+And and this is actually when you apply that the stock to flow to the Bitcoin price.
+
+This is how it looks like. This is the Bitcoin price.
+
+Okay. And this. So, yeah, this is, uh, this is this.
+
+Yeah. The line is a softer flow. Sorry. This one. The line here is a stop to flow.
+
+Okay. Um, this one is the actual Bitcoin price.
+
+So if you see. It, it was able to capture it pretty well.
+
+Now. This is as of this morning.
+
+So I updated this this morning because I want to get the last few months with a correction and whatnot.
+
+Uh. I would say yes. There is a little bit of a late rebuy here up in the same year.
+
+Up in the same. Overall it was. It works.
+
+Look guys, works much better than all the rest combined. So this is the best that we've got so far.
+
+Now you can hear you also have a five step fair value framework from the CFA Research and Policy Center, which I believe is is worth mentioning,
+
+uh, which is uh, uh, applying basically traditional fair value principles that you probably are aware of, but apply that to the token.
+
+Well, again, nothing, nothing controversial here.
+
+Nothing. Nothing that we haven't seen before, probably particularly for those of you who have a background in finance,
+
+identify the token, clearly determine the principal market, identify the exit price, access applicable discounts.
+
+So whether that delay the transfer restriction or lockups justified discount and quantify marketability discount.
+
+So that's that's pretty much it. But it's very much normal I think the most interesting of all uh.
+
+The token velocity one is a is an interesting one. The store value.
+
+If you are able to build a narrative or a story that makes sense, but although is not really easy and can take time.
+
+You see the Bitcoin Bitcoin price still lagging behind the price of gold.
+
+Although all the time you are seeing that.
+
+Catching up. And finally the stock to flow is really good.
+
+The voice is. Honestly I don't think you can get better than that.
+
+Then you also have some other models, but it's not just in my valuation. Just to give you an idea, what can you do?
+
+This is, you know, the total addressable market as the service addressable market.
+
+And one, this is something you probably heard already or are different are different other famous.
+
+So this is one of the the this is a fair value framework.
+
+You have the four E's, the three C's, the six DS and seven W.
+
+I mean come up with your own acronym. You can send me something like the three F or whatever.
+
+Uh, you can all, you know, you can all apply. You can all pick and choose based on whether or not they make sense to you.
+
+They may not apply to all they actually they for under percent.
+
+They do not all apply to all crypto systems, but they do apply to some.
+
+All right. So you can pick and choose I'm just showing that to you because they can be useful for your valuations.
+
+They can be useful for your individual assignments. And I.
+
+I presented to you all of them. You pick and choose the one you want.
+
+And it can be helpful for you in the future. Not just now.
+
+Okay. And having said that, we're done for the lecture.
+
+Quick recap on the individual reports. Five minutes and then we are done.
+
+As promised. You will finish it up.
+
+You remember, you have an individual assignment, right? Okay, good.
+
+Good to know. That's a good base. But we don't have the exam, so you don't have to memorize anything.
+
+Uh, I remember the first time I was I was reading this module 5 or 6 years ago.
+
+I had an overwhelming response from people like this.
+
+Yeah. It was. I think it was an elective or something. Yeah, I think you say this one because there is no exam.
+
+So I think this is a very smart way of making the lecture proud.
+
+The lecture proud of having you in class. Okay. So what do you have to do.
+
+You have to focus on one of the project, one of the, uh, projects that you can find in the top 100 by market cap guys, that one Feb 2026,
+
+it is not that hard, but if you picked some a project that was in the top 100 and now is not in the top 100 anymore, don't.
+
+Okay. As long as as long as you have sufficient material to work on to analyze that particular project, I'm fine with it.
+
+Uh, you have to 3000 word document.
+
+No more than ten pages. Deadline is noon, 11th of May, so you have plenty of time.
+
+And you will obviously be evaluated based on the accuracy and the courage of the analysis and also crucially.
+
+Whether or not you can apply the model that we have seen in class. So do not come up on me with, oh well, but this is perfectly done.
+
+Yes, this is perfectly done by ChatGPT, who clearly has not digested our material because,
+
+you know, you have seen every type of evaluation methodology out there, and I know all of them.
+
+So I know exactly which one ChatGPT will give you. Okay.
+
+Because I'm not stupid then. And but I don't see anything or any reference to our own lectures that we spend 30 hours together.
+
+There will be consequences. Okay. And then you can use such GPT.
+
+Absolutely. There is there is a policy there. You can follow the policy.
+
+You can use it, but don't use it for the things that matter most as you put your own brain to it.
+
+Otherwise, I'll know that, uh, that you have not done your work.
+
+Now this is also crucial. And you have no idea.
+
+You have no idea how many students lose a lot of points because I ask just you can pick the project.
+
+You if you don't have to memorize anything. One request I need a crypto ID card and the first thing that you put in your assignment.
+
+If I don't see the crypto ID card, which summarize nicely everything that you have done.
+
+There will be consequences. Okay, because this all of these students from the eyes of the crypto list.
+
+But the first page must contain a crypto containing the following information.
+
+Bah bah bah. And you have no idea. You students, they don't put it that.
+
+And I'm like, why do you want to lose points? I just don't get it.
+
+So and I also am so nice that I give you an example of the crypto ID card.
+
+So this is a crypto card from Bitcoin in 2022.
+
+So you have all the market cap rig price, the cryptography hash function, consensus algorithm, all things that are not new to us.
+
+Maybe new to chat GPT when you running it through and say what the [INAUDIBLE] is your lecturer asking you to do?
+
+Uh, but no, they're not. They're not new to us.
+
+Blockchain type in public or permissionless or private permission.
+
+You know, and this is this is also serving you for, uh, for any type of analysis you want to do.
+
+Again, you can structure in the way you seem.
+
+You prefer. Um. So nice.
+
+Nothing to memorize. No exam.
+
+You must include a first page, a crypto I.D. An example of the crypto.
+
+I'm offering you a structure for the report already.
+
+Now you understand why if students come up with something like five pages instead of 10 or 20 pages instead of ten,
+
+it means that you didn't even take the time to actually read full paragraph.
+
+So what you have to do there will be consequences. Let me tell you, is is amazing how?
+
+And I have received. There are people doing bitcoin for the individual assignment and copying and pasting this.
+
+I'm like, no, you must be sure this will be like in April because was like in April.
+
+Back then to the time this was be an effort for every full day.
+
+You know I'm like, oh like emails.
+
+Can I do Ethereum? I think, I think I get it, so I know you get it.
+
+We had like you have 70 slides I you that I've done.
+
+So I'm sure you do. The point is not to do something you may already be covering is to pick the one that you like.
+
+Are you can you know that? I also offer you guidance on the structure.
+
+So having the clear project with a summary of the white paper, if there is any.
+
+Not every not everyone has a white paper but some do the purpose financial analysis some basic financial analysis.
+
+So how volatile is the price. Uh, how is it traded monetary policy.
+
+So you don't understand monetary policy in a crypto system. You already know, starting with, well, the team in the community behind it.
+
+This is super important. Uh, and by the way, guys, you can you can actually investigate that yourself.
+
+You can join the community, join discord, join, uh, whatever other project that you are fond of.
+
+And this is going to be very important if you want to get a job with that or job in that particular ecosystem.
+
+Investors, partnership, competition, a roadmap in terms of the future, Ethereum just published a roadmap to 2030 for Quantum safe for trading.
+
+Again, you don't pick Ethereum or maybe others like Solana one, or they may be publishing the same.
+
+You can put that in. Very easy to do, very easy to gain points on that.
+
+Public relations and marketing. And then you may ask, where do I get the stuff here.
+
+Well you can use CoinMarketCap, which is what we have used often.
+
+You the official website, the community. Again you can join the discord.
+
+You can join the telegram. You can join the GitHub. You know, go deep into the ecosystem.
+
+Don't just go on the Wikipedia and copy and paste the Wikipedia.
+
+I also know the Wikipedia by the way. Um, in news follow the news, CoinDesk, Cointelegraph.
+
+Get some info from uh uh, reports, from banks, from large institutions, from other, uh, other big players in the, in the industry.
+
+And then finally social media, Reddit, Google, LinkedIn x.
+
+This is a so-called Twitter, but you get the point. Uh, questions?
+
+I'm done. I think I'm done. My end. Questions. Guys, it is clear what you have to do for your assignment.
+
+When do you have to submit to the format?
+
+The fact that you must include crypto ID. Do not pick Bitcoin.
+
+Do not think Ethereum apart from those to any anyone in the top 100 is fine, even if it was 99.
+
+So under them first is okay. And this is a guidance in terms of uh, how you can structure your assignment.
+
+Clear, crystal clear. Answer. Can I help you guys today?
+
+I don't know, can I give you a good offer? Your coffee or a cappuccino or something?
+
+A crap, no, a gelato next time. Good guys.
+
+So thank you so much. And also the salsa. Salsa, salsa, salsa is very important.
+
+Uh, thank you so much, guys. I'll see you next week.
+
+You too. Thank you. If you have any questions regarding this one, let me know I'm here.
+
+Email me. Call me. I don't know, WhatsApp me.
+
+Whatever. Tik tok me I wish you can do Tik Tok me, DM me or whatever.
+

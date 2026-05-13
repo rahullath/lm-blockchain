@@ -1,0 +1,2583 @@
+[Auto-generated transcript. Edits may have been applied for clarity.]
+Code. No, no. Don't rush.
+
+It's fine to not. It's okay today. We have time.
+
+Last week we didn't have much time.
+
+And the week before either, because there were some people sharing very important things, such as they are into watching WWE.
+
+What is it always? Oh, like, you know, going on trips but just with cousins because otherwise.
+
+And by the way, a subgroup of cousins, not just all cousins, rich ones, rich cousins and so on and so forth.
+
+So then we have time. So we have three hours ahead of us.
+
+Hopefully we'll be able to cover everything. Okay, down with the code.
+
+Shall we start? Let's go.
+
+Let me also keep this one open because I want to see if I can want these.
+
+I can show you something else. See.
+
+Oh, okay. Perfect.
+
+Yeah, I got it here. This is important. Come on in and get the code.
+
+So-called code. Let me get some water.
+
+Okay. All right, guys.
+
+How is the discrete logarithm problem going? Good.
+
+The cryptography was okay. Well today guys, we're going to.
+
+Um. Take that step further.
+
+So we have covered the basic understanding of cryptography and the cryptographic,
+
+uh, concepts that that we need in order to understand what a hash is.
+
+For instance, what is the why do we need two keys on just one.
+
+Why do we have a private key and we have a public key? All right.
+
+So today we're going to cover more specifically the architecture of a crypto wallet.
+
+And you'll see that, you know in that. It will be.
+
+Uh, we will. Having the public and private key will play a big role.
+
+And then how do you derive the keys? Because for the time being.
+
+And I really like the question that was posed by your colleague, uh, by you last week in terms of, uh, uh,
+
+what is the formula for the formula there was for the, um, elliptic curve, um, algorithms in order to generate the, the the private keys.
+
+Sorry, the public keys, private key multiply by a point A by point G in this case in your in your notation.
+
+So you have private key multiply.
+
+We will see today what that multiply multiplication means is not really a multiplication is just a notation that is used by cryptographers.
+
+Uh, multiply by this point, which is a point G on what.
+
+On a on the curve a very good a very specific curve which is the same a different from the one of these using cryptographic uh proofs for,
+
+for, for the US government is is the same is a differ one.
+
+Why is it, friends? The US is very strong in cryptography.
+
+Why picking one that is different. Tell me, tell me.
+
+Guys, you're clearly not cryptopunks enough. Do you trust or distrust the government?
+
+If you put your crypto hat on you.
+
+Deeply distrust the government and therefore you will never use the same the same curve that the government uses, because who knows?
+
+And you pick a very simple one a simple, very simple curve that is very difficult for the government or anybody else at all.
+
+Put some sort of, uh, uh, back door or something.
+
+Okay, I finally we will look into custody and approval flows and what is the transaction?
+
+And you will see that transactions are not all created equal.
+
+We have a list of 5 to 7 different types of transactions.
+
+And we'll see the one that we use in normal banking and the ones that that are enabled by are the other value exchange mechanisms.
+
+And you'll see why I'm using the plural okay. So.
+
+I hope that from last week, at least, some of you, uh, had, uh, email or try to get got in touch with the Lazarus group.
+
+What is the Lazarus group? The hackers. The hackers from North Korea.
+
+Why? Because they were able to, uh.
+
+Have the one of the largest crypto acts in in the history by beat at the expense of those poor guys from by beat.
+
+What is by beat? It's an exchange.
+
+It's a crypto exchange. And to be honest, most of them are crypto exchanges, but not all.
+
+We have wormhole running network, so Poly network, so we have access different levels.
+
+The most obvious ones are coming from the, uh, the crypto exchanges, but not all of that.
+
+Right. So what do we have here? We have a number of crypto hacks with without being high profile.
+
+We're talking about hundreds and hundreds of millions of dollars, uh, being able to, uh,
+
+that the attackers were able to steal and therefore cyber security, as we started saying last week.
+
+It's a fundamental component. So how do you create an architecture whereby.
+
+If things like this are very difficult to do.
+
+As I remember, cybersecurity is not about putting the risk to zero, but it's about doing what?
+
+Is trying to minimize the risk.
+
+Very good. There is no perfect system design, but there are some that are much better than others and much more robust.
+
+I will see how there are a number of best K best.
+
+Best practice in creating a crypto wallet as well.
+
+So what is a crypto wallet or a digital wallet?
+
+Well. Number four. In the simplest way possible, if you think if you can take away anything from this class, is that a crypto wallet is just a map.
+
+Just like an app, like many other apps that you have on your on your phone.
+
+I want it is really an application which allows you to do what allows you to access your funds, like your crypto funds.
+
+Do something that. The entire public.
+
+A public, private, public key cryptography infrastructure allows us to do, which is proof of our identity.
+
+How do you prove your identity in a cryptosystem? What do you mean?
+
+Why do you need a power key? What is the ID?
+
+I mean, in the normal world, you go up to the bank, you show your ID to walk into the UK,
+
+you have to show your passport and, you know, show who you are in the crypto world.
+
+Is there anybody who is stopping you or asking you for anything?
+
+No, really. So what's going on? How do you prove that the funds are belong to you?
+
+Yes. What do you do?
+
+But what do you mean by transactions? Instructing transactions requires you to.
+
+The digital signature. Digital signature equal ID in cryptosystems.
+
+If you are able to sign a transaction on a wallet, you are the legitimate owner.
+
+That's it. I don't know who you are. I have no idea.
+
+Nobody checks. Then if the only. The only thing that is checked is that you are, uh.
+
+You have access to that private key. So this is very important.
+
+And the wallet also does many other things. So electronic balances create your effectively creates your account.
+
+All right. But. This is on a higher level.
+
+On a technical level, though, and this is something that not many people understand,
+
+is that a crypto wallet is really a mapping exercise of a set of secret keys to their corresponding private keys.
+
+So what does it mean that you have a crypto wallet inside a crypto wallet?
+
+You may have multiple private keys, or you just may you have one.
+
+You have, you may have a million. Does that really matter? Those wallet?
+
+Obviously. Um, you will see later. We have different blockchains out there and therefore.
+
+But we may just need one wallet. So but that wallet have to have to map your transactions throughout all the different blockchains.
+
+And that's why it's a mapping exercise from your private keys and the corresponding public keys and all the transactions that are related to those.
+
+Okay. Uh, the digital signature is the way you need to prove ownership.
+
+And therefore, it goes without saying that making sure that your private and public border,
+
+your private key, is absolutely only accessible to you, and you alone is number one priority.
+
+And number two, even the public key, we may not want to.
+
+That is basically the address to where where you send the money or where you receive your money.
+
+Even those will not be revealed in the public key format that we show.
+
+Yes, the last week will be the public key will still be not very easily retrievable if I'm just giving you my address.
+
+Uh huh. Okay, but that's for later. But I'm being.
+
+This is the architecture. The generic architecture of a crypto wallet.
+
+So I've already said we have a wallet app which can run on your laptop or your smartphone.
+
+Doesn't matter. Then we have a key store, which sometimes is stored in your on your laptop or on your device.
+
+Sometimes it's a different device. Could be an Azure Wallet.
+
+We'll look into them as well. I'll give you exactly, you know, the real stuff that you can buy or you can trade and whatnot.
+
+So don't worry about that.
+
+I think I already provided you with a lot of Mafia theory, so it's time to start to look through, to lock in and link the theory with the practice.
+
+But stay with me just for the rest of it. An indexer.
+
+An indexer is an important component because again,
+
+we need to make sure that the mapping exercise from private private keys to public keys is correct across the different systems.
+
+And that is what adding the indexer does. So is a component and architectural component in this process.
+
+And an indexer obviously gives you reconstructs your balance exactly like the bank account reconstructs your balance, you know, okay,
+
+Francesco received money from a couple of students in the first row and then buys pizza and buys all the goods, and then the students get 80, right?
+
+That's a balanced reconstruction of transactions.
+
+So then we have there are the rest of the component are something that we already know a network node.
+
+We just need a node. And the peer to peer network.
+
+So we need nodes inside the nodes. We can have our, uh, the full list, the full block, the full chain of blocks,
+
+and the full chain of blocks is expected by the indexer to grab all our transactions that are related to one wallet.
+
+Potentially you may have a keystore dedicated device, which is.
+
+A piece of hardware, or the keys can be stored inside your device your laptop, your iPad, whatever it is.
+
+Questions. So this is just what we mentioned.
+
+So I know the tracks the state of the blockchain up an index of tracks,
+
+the wallets are maintained, maintains a consolidated view over their respective balances.
+
+So the indexer is the one that grabs.
+
+Okay, you have transacted on Bitcoin blockchain on the Ethereum blockchain and you have your send the two eath here.
+
+You receive one Bitcoin there. And all those different systems are all.
+
+Put together by the indexer.
+
+So then you need the settings to row transactions transform into a structure format which is readable and queryable by nodes.
+
+So this is very important component. Another way.
+
+Who does typically pay for it. An indexer is very much infrastructure.
+
+But there is there is no you don't interact with an indexer.
+
+You in the you interact with the wallet, which in turn interacts with possibly uses an indexer or a cryptocurrency exchange,
+
+which may use any indexer in order to make sure that all its or its once actions are coherent,
+
+and therefore those are typically infrastructural pieces that are paid by either the crypto exchanges or ultimately the wallets.
+
+Some wallets, they have their own indexes, some wallets they may they may provide a they may,
+
+um, contract, uh, outsource the indexing a bit to someone else.
+
+Right. But it's also something that you typically see.
+
+You're not interacting directly unless you set up a crypto exchange or you set up your own wallet.
+
+Who knows, maybe we have a future, uh, future entrepreneurs in this room.
+
+I really hope so. Okay. So this is how release indexing at some fraction words.
+
+So you have the index, you have multiple nodes.
+
+You have all the transactions of your, uh, wallet.
+
+So transaction of wallet X is 123456 etc.
+
+So the index uh uh provides an accurate, uh, picture of all the transaction, all the transactions that, uh, spread across the chain.
+
+And remember, some blockchains are really old, like, you know, the Bitcoin blockchain started when.
+
+The 3rd of January 2009. Very good. And therefore we have.
+
+We have what, 16 years? 16 years worth of transactions and I may have transacted, I don't know, thousands of times between 2012 and 2016,
+
+then zero transactions for two years and then a couple of transactions here, either in the 2020s, the indexer goes into the blockchain.
+
+Scouting is, you know, fetching data related to your private key and the related public keys and
+
+presented to you in a format that is readable as if it looks like an account.
+
+Although, guys, do you have accounts in blocks? Do you have accounts in Bitcoin?
+
+No, you have addresses. You have public keys.
+
+Those are not accounts. Those are addresses.
+
+Okay. Very good. So what is, you know, what are the that represents the user interface?
+
+So it's well, you actually see the wallet is what you interact with.
+
+Uh, and wallet works very much like it is very similar to a normal bank account.
+
+Although as I mentioned behind the wallet, there is no such a such a structure.
+
+So you have the wallet exposes the balance, transaction history and transaction status.
+
+Uh, now allows you to insurtech transactions, the sign of transaction, so on and so forth.
+
+Now, a question for you. So this is a wallet, right?
+
+There is not as much money as I as I hoped, but there is some money in here.
+
+So what is the difference between this wallet? And a crypto wallet.
+
+There's no actual money in your crypto wallet. Very good sci fi.
+
+That was that. It means that you are really understanding what I'm. What we are talking about.
+
+Why? There is no actual money in my crypto wallet. Well, first and foremost, thank you.
+
+What do you mean? There is no money in my crypto wallet? Am I that fool?
+
+What does it mean? What are the what is the what is my crypto?
+
+It's a different part of this. What do you mean it's a different currency?
+
+My crypto. My crypto wallet. A I'm talking about the the wall.
+
+The crypto wallet. No, my actual wallet, of course. Yes.
+
+If you open my normal account, there is no physical bitcoins, is it?
+
+So let's start from the beginning. Can I put my cryptocurrency inside this wallet?
+
+No. Why? Because there is no.
+
+There is no physical. Exactly. There is no physical.
+
+Uh. Uh, actual physical. Uh, object.
+
+Object that embed the crypto. Number one. Number two.
+
+Okay, let's move on. The crypto wallet. The digital wallet.
+
+Where is the money? Is that is the money inside the crypto digital wallet.
+
+And what is it? All in the blockchain.
+
+What does it mean? On the ledge last is on the ledge or something.
+
+Yes, we are going somewhere. So is the crypto.
+
+Leaves and dies. Typically leaves and its head.
+
+They they they really die. Sometimes that they get burned.
+
+But we'll look at later. They leave only as on the blockchain as in the form of entries.
+
+That's it. So next time somebody is trying to tell giving you physical bitcoin, don't accept it.
+
+And if somebody is telling you I have a digital wallet inside my digital wallet.
+
+There are these crypto of any kind. Wrong.
+
+And then, for the love of God, guys, if somebody is telling you that has been investing in Bitcoin since 2005, please,
+
+please completely immediately switch the conversation to something else, or possibly which person you're going to go and talk to somebody else.
+
+All right. Good. Although I've been investing in Ethereum since 2012.
+
+Very difficult. And again, as happened to me more than once, and I was like, okay, all right.
+
+So this is a very important thing. Uh, so crypto wallet store and therefore what what is really the role of the crypto wallet, the digital wallet.
+
+Sorry. Storing the keys.
+
+Exactly. So that is where. But is the other keys store inside the wallet?
+
+Inside the app of the wallet. No. The views.
+
+Why? Why they are not stored inside the out of the wallet.
+
+Because otherwise it means that number one, the wallet as well as the wallet provider as may have visibility on your private key.
+
+And nobody can have visibility on your private key.
+
+But you remember, guys, your crypto, your private key, your crypto.
+
+Not if you don't have direct access to the private key is not your crypto is somebody else.
+
+All right. Perfect. Therefore, yes. The wallet creates the keys in a sense that allows you to access the keys.
+
+But the keys are never exposed to the wallet. There are actually.
+
+Uh, only stored on your device.
+
+That could be your laptop. If you don't have any dedicated hardware, software or hardware or can be and hardware,
+
+uh, and dedicated the device, which is going to be like a small USB looking thing.
+
+Okay. So let's start by looking at some of those crypto wallet, because we've been talking about it for an hour.
+
+And I think I feel like some visualization is good.
+
+So we have three main major categories of wallets.
+
+Okay. Number one is the what is it that we have been talking about.
+
+Since the beginning. They're the one that really care about custody.
+
+You being the cast, the cast, the you doing the custody of your own funds, nobody being able to to, uh, break into your wallet.
+
+And those are the crypto native wallets. Those are tools to interact with the blockchain directly.
+
+There is no intermediary in the middle. Okay. You can instruct with your private key.
+
+You can instruct transactions or receive payments, whatever it is that you want to do.
+
+Nobody the government, uh, a bank, an intermediary, nobody can freeze your assets.
+
+The only risk for you is you.
+
+You losing your your private key. You're losing your device.
+
+You're losing your backup. Anything that is. We'll see what type of backup you have.
+
+Right. So you have, as usual, opportunities, having complete freedom in terms of usage of your funds, but also risks.
+
+That includes you losing the keys. Uh, you forgetting your laptop?
+
+Uh, somewhere else. Somebody losing the key.
+
+Throw that away with $800 million worth of Bitcoin on it.
+
+And we will see the poor guy in Wales not too far from here, trying to buy the entire dumps,
+
+the entire dumpster because he wants to try and look for the the little USB.
+
+It's funny for us though, but you see crypto native wallets.
+
+This is what they do. And over time, in the past, they were really poorly designed, really poorly.
+
+They were not very user friendly.
+
+Now they're becoming more like a little bit of sort of super apps where you do have the wallet and you have a lot of other services around that.
+
+You can exchange, you can swap, you can do a lot of things. The example.
+
+The prime example is that the little fox over there up there, which is called MetaMask.
+
+I don't know if you have if you have heard about it or if you already have one, but yeah, MetaMask is one of the most up.
+
+Recognizable, uh, crypto wallet.
+
+But I also have, uh, uh, Uniswap or you also have a phantom.
+
+So there are also different wallets depending on what type of blockchain.
+
+Optimized for different types of blockchains. So for instance, Phantom is the, uh, wallet that is operating on Solana, the Solana blockchain.
+
+MetaMask is cross-border, so cross-chain. So MetaMask can operate with Ethereum, Solana, Binance, blockchain and so on, so forth.
+
+Then we have and here we draw a big hard line.
+
+Okay. Then we have the rest from here on where we get farther and farther away from direct access to blockchain.
+
+The number two is the centralized exchanges also.
+
+Uh, what what what is a centralized exchange?
+
+A centralized crypto exchange is literally a normal platform, exactly like you have other normal platforms where you can trade,
+
+uh, equities or or, you know, stock bonds or whatever options.
+
+You go on Binance, you go on, uh, Coinbase.
+
+Open an account and you're not opening a crypto account.
+
+Yes, you are allowed to trade crypto, but you're basically opening an account with them.
+
+You are sending your money. You say, okay, I'm going to open an account with Binance.
+
+Binance. Ask me a bunch of questions. Who are who you are?
+
+Well, what are you from? Would be called what would Bitcoin or MetaMask ask you those questions?
+
+No, because they don't care. The only thing they care about is that you have you are the owner of your product key.
+
+That's it. So centralized exchanges are like platforms like like any anything else.
+
+The only difference. Is that? Yes.
+
+When you open an account on Binance or Coinbase, you are trading on their platform.
+
+So you send money to them in some banks and they they charge your account accordingly, exactly like a normal platform.
+
+The difference, though, is that they also allow you to communicate with wallets that are non-custodial, the crypto native wallets.
+
+So you could actually potentially move money not just from your HSBC account or Lloyds account into those,
+
+but you can also bring money from crypto world into those platforms, from those platforms to the crypto wallet to your own wallet.
+
+Which is something that I cannot do. For instance, if I use normal fintech providers such as revolute, Robinhood, PayPal or grab.
+
+Okay. So you see three different categories here, the actual crypto ones.
+
+Then we have those centralized exchanges that are kind of in between the centralized.
+
+You need to do KYC and whatnot,
+
+but you can move money from your bank to the crypto exchange or from your crypto exchange into your wallet, and vice versa.
+
+And then there are those that do not even communicate with a crypto wallet, such as Revolut or PayPal.
+
+Oh, and by the way, it may be that now you can. I don't remember what it allows you to.
+
+Now, uh, go on ramp and off ramp in your crypto, but I don't think so.
+
+Question. Yes. I love questions that have been linked to crypto wallets, like what's the purpose?
+
+Usually it could be meaning from here to here. Why do we have that was why what?
+
+Why do we have this one? Crypto wallets, the fintech to create all the fintech.
+
+Two crypto wallets. Uh, so this is number one is a way to increase their customers.
+
+So revolute knows that crypto is hot.
+
+A lot of people want to buy Bitcoin, and also people want to buy Ethereum or whatever.
+
+So by offering you the possibility of of getting into crypto, it's like giving you a higher and bigger offering.
+
+It's like you now, from now on you can buy gold on revolute.
+
+And then do on the things. You know what it is very.
+
+Exactly. Very good question. No you don't. You are exactly like in a normal bank.
+
+You are in it. Well, in theory, you have one Bitcoin.
+
+But in fact, what happens is that behind the scene they buy a bitcoin and they charge your account with number one next to the bitcoin uh entry.
+
+You just have money. We just have money, you know. They have the Bitcoin. No, no, you don't have anything.
+
+If, if, if a rival goes bust, you don't get any money.
+
+I mean, you get the money. That's all protected by the government through the government scheme.
+
+Exactly like when you went. I mean, I don't know if you even have that because there's not even a bank in the UK.
+
+But if you are a licensed bank in the UK like Lloyds.
+
+So, uh, uh, for sure. What's the name of the the fintech?
+
+Uh, Monzo. Exactly. Uh.
+
+So Monzo is a licensed bank in the UK. Uh, so what's the other one?
+
+I'm a I'm having a. Sally McKenna styling is styling is a fintech offer based, uh, uh, digital banking platform.
+
+They are licensed as a bank in the UK. That's why they're called Starling Bank.
+
+And that's why revolute is not called world Bank yet.
+
+I mean, I know there's been a lot of conversation going on, and they are just waiting for the last approval.
+
+Eventually they will get it, I guess. But the point is, if you are a licensed bank in the UK, then all your, uh,
+
+your deposits are all insured by the government, the UK government, up to 100 K something.
+
+It used to be £85,000, but now I think is £100,000.
+
+But if you have £1 million in your Starling Bank account or your HSBC account or your Lloyds account.
+
+If in case the bank goes bust. Does it matter if you own them in gold, in whatever this thing it is, the bank goes bust.
+
+Bye bye. All you get is the 100 K that the government is insuring in terms of deposits.
+
+And the same happens here. So it's not really your money.
+
+If while here. Even if MetaMask goes bankrupt.
+
+You can retrieve your wallet and using another interface.
+
+Exactly. I like the reaction. Wow. Yes.
+
+That's that's it. And you will see. I mean, I have seen a few wow moments and with the NBA court,
+
+which was a little bit more advanced than you in terms of the, of the, of the content of the module.
+
+So you'll see a little bit of wow moments when I'll describe you how Bitcoin achieves that.
+
+It's very interesting. Yes. Customers of.
+
+The customers of all the things. Yeah. Exactly like you own.
+
+Uh. Euros. Or, you know, if you buy €1,000 on Revolut.
+
+Is that your money? Well, yes, you can trade them.
+
+But if the if the company goes bust and will belong to the bank and they don't belong to you, they are in your name.
+
+But they are not yours. That's. I think that is the very the best way of describing.
+
+So all those assets that you have here, and you hold here for sure that you all here they are in your name, but they are not yours.
+
+Okay. Right? Yes. Brought back from the back.
+
+Uh, yeah. Um, for the from the fintech.
+
+So rejoin what type of money?
+
+Crypto. Where? Why do you redraw them on your personal on your personal crypto wallet?
+
+Like in Abandoned or Dying. And why didn't you go?
+
+Why? You mean. What do you mean? Convert it into cash from Bitcoin to cash?
+
+Yeah, you can sell your bitcoin if you own Bitcoin.
+
+If you have one bitcoin on your Revolut account, either your account will tell you that your Bitcoin is worth, uh, $100,000 and you want to sell it.
+
+If you put down the order to sell, you sell it. And that's and the money goes into your revolut, uh, dollar account.
+
+So from there, you can actually. The normal banking system?
+
+Yes. Absolutely. But you can also do the same from here.
+
+You move one bitcoin from your own wallet. You move it into your account in your name on Binance.
+
+You sell it for. Uh, stable coin, and then you convert the stable coin into.
+
+You tell Binance, uh, I have $100,000 stable coin.
+
+Send the equivalent in fiat, which is $100,000 to my HSBC account dollar account.
+
+And that's how you get money in and out of the the crypto world.
+
+So you see, this is a very good question because one of the, one of the, uh,
+
+roles of cryptocurrency exchanges is literally to create a bridge between the crypto universe,
+
+which is which has nothing to do with the financial system.
+
+There is no central bank, there is no government, there is no KYC, there is no AML.
+
+It's a completely parallel universe. And the financial world in the in between, we have some some sort of bridges.
+
+And the bridges in this case is the centralized exchange. And even within the universe of crypto do we have many planets?
+
+We have multiple planets planet, the Bitcoin planet, Ethereum, planet, XRP,
+
+planet Solana and in those on those planets we have these dedicated currencies.
+
+On planet Solana, we have Sol on planet Bitcoin, we have BTC Bitcoin on planet Etherium,
+
+we have eath or either which is the currency used just on that planet.
+
+And you need bridges from for those planets to. Guys.
+
+It's complicated. That's why we have 12, ten, 11 weeks for this.
+
+Yes. It's.
+
+Yes. Yes. Yes.
+
+We are charged. How does that happen? A transaction pays the, uh.
+
+When you do the swap. You and you have you and you do like a of when you are doing like a cryptocurrency exchange.
+
+So I'm a change in bitcoin to is what I'm saying is to stable coin.
+
+They're charging that charging transaction fees.
+
+And the reason is typically when you are doing any transaction, it just gives you the price of the transaction on top.
+
+So you say, okay, you are moving one eath and you will get uh, 0.1, uh, Bitcoin and we will take ten as a, as a thrice the transaction fee.
+
+So it's a transaction based business model. Very good question.
+
+Of course we do a lot of other things. They offer you structure products.
+
+They offer you research. We offer you Ian. So they offer you a portfolio management services.
+
+You you name it. I mean sky's the limit. But at the core is transaction based is a transaction based business model.
+
+And that's why when you have spikes into in in transit in a transaction volumes for crypto crypto exchanges make a lot of money.
+
+Because they are basically based on the velocity of the crypto within the system and number and the number of transactions.
+
+So in terms of a. Well, the modern crypto wallet landscape.
+
+So where does these give the takes us today?
+
+We have three types of, uh, of crypto, uh, wallets.
+
+So one is the crypto embed.
+
+So those are all by the way guys, those are all.
+
+Crypto native wallets. Okay, so those three are all crypto native.
+
+So we are, well, abandoning central centralized exchanges.
+
+We are abandoning discarding things. That is all old stuff.
+
+We all we know all the work is like, you know, give me the name of any other platform that allows you to trade like tradable brokers.
+
+So trading. 20020212 uh, was like the trade, the little guy in red, the trade, uh, Robin Hood is another one.
+
+Uh, yeah. So all those, all those platforms, we know how they work because they are just platforms.
+
+You pay them and they charge your account. That's it. So this is all stuff related to crypto native wallets.
+
+We have three types of crypto wallets here. Messaging to crypto wallet.
+
+So things like telegram you can have.
+
+You can have a crypto wallet integrated with your in your telegram you can have in-app device wallets.
+
+So think about the I don't know if you know about Solana is launched recently about why launch a mobile phone?
+
+This is the second version, which was launched last year called seeker.
+
+So the Solana seeker's smartphone or another type of device.
+
+So we have the smartphone device, we have the gaming, the console gaming device,
+
+which comes with and embed the crypto wallet into it launched by soon is called.
+
+So we play uh, the X one. So like a Gameboy style, uh, video game and that comes with.
+
+A bunch of games that are only available for Web3 with their wallets,
+
+where you can use crypto to buy stuff or sell stuff, or exchange things that are integrated inside those devices.
+
+Or it can be integrated into apps such as telegram.
+
+Then if you want to go even further. We all have our wallets.
+
+So our wallets. And by the way, I try to be as diverse as possible because I and I'm not paid by any of those companies, so everyone knows.
+
+So I try to give you the full spectrum. Uh, so I'm not, uh, you know, I'm, I'm citing, uh, just for educational purposes, but this is what you get.
+
+I mean, eventually, if you want to go into the real world and you want like, a a game console with a with a imbed, uh, uh, crypto wallet,
+
+there is this sweet place the only option you have or there in many smartphones like sica done by the by, but done by, uh, blockchain environments.
+
+And when it comes to hardware wallets, the famous, uh, USB, if you lose your USB where you put in your crypto, blah blah, blah blah, blah blah.
+
+In the normal parlance, obviously we know that's not true. You have really two options Ledger and treasure.
+
+Like, uh, up to last year, they really look like USB sticks.
+
+That's why they recall if you lose your USB, your you're done.
+
+But now they are getting fancier and fancier.
+
+So last year we had ledger, uh, launching a few other products have been more refined with the nicer with a nicer, uh, touch screen.
+
+One is called ledger stacks that were in Ledger Flex or the trace tries are safe seven I mean, those are just evolutions.
+
+But again, those are hardware wallets. So those are devices where that store your keys.
+
+And once you store your keys here, what does.
+
+What does it mean that even if your. So if you lose it, everything is gone.
+
+Unless there is a way which you can do, the recovery by is going to be your your own.
+
+Nobody else can do it, so only you can do it. But, uh, if your laptop gets infected, if the if MetaMask, if your MetaMask becomes is breached.
+
+Your own personal MetaMask is breached. So I know the password of your MetaMask.
+
+Or I can infiltrate your laptop for some reason.
+
+Where is? Can I trade? No.
+
+Why? Because you have. You need to have access to this little thing that says approve.
+
+Like, you know, launching a nuclear attack. You need a device.
+
+You don't have the device. You can't do anything.
+
+Yes. So we should have multiple, for example.
+
+I had a lot of people. Yeah. That's good for you.
+
+So if you have a lot of Bitcoin, it depends what you want to do, right?
+
+If you need, uh, if you need to make micropayments of like $0.50 based on the people that put like on a social media post.
+
+And I'm not suggesting you buy Nikes, but you know what I mean.
+
+So if you're doing micro microtransactions, you may not need to have, like having to approve a ledger every 50 cent that you sent.
+
+Right?
+
+And even if you have, like, I don't know, 20 or £50 on a, on a wallet which is not defended or shield by this is fine if you have multiple bitcoins.
+
+We are talking about hundreds of thousands of dollars worth of bitcoin.
+
+Maybe, maybe in that you are not going to move every day and then you want to keep it safe.
+
+Probably having something like an artwork wallet will allow you to the at least to bring that cost to the offline.
+
+So. And unless somebody breaks in to your home.
+
+And steal that device from you and knows as well you'll be on a bridge.
+
+Bridges your wallet and bridges your, uh, your laptop.
+
+Unless that happens, you can be. You can be absolutely sure nothing is going to happen to your woman, to your to your crypto.
+
+Yes, they're can see. Yeah, there are many.
+
+I mean, you can, you can, you can. The thing is, you can create your own hierarchy.
+
+Those hierarchies are done in companies all the time. The the funds logic.
+
+If you go into a more if you walk into a multinational corporation or even here the university.
+
+There are certain payments that can be authorized by one person and above a certain threshold,
+
+you need to two above another three all the way up to the CEO.
+
+If you want to make over whatever £1 million worth transaction.
+
+So you need to sign off all the different layers.
+
+Okay. Okay, guys. So this is uh, but the other one is also quite, uh, cumbersome, particularly in the past because, boy, this screen was small.
+
+So I was very, very I mean, these ones are, uh, much nicer.
+
+So you coming at the right time? They're getting better and better and better.
+
+So in terms of popularity, because so, so far we have, you know, we have talked about a lot of different options,
+
+which is all cool and nice, but you want to know what are the most popular wallets out there by country.
+
+So this is the picture from, uh, 2025.
+
+Uh, you have the US here, US, China, India and Brazil.
+
+Don't tell me I'm not international. So and but the thing is four different major markets.
+
+One dominant player, which is MetaMask.
+
+You have MetaMask okay. X uh, Coinbase.
+
+Uh, trust those are the ones that are most, uh, use.
+
+Which doesn't mean that you need to use them. I'm just want to show you the state of the market today, and those things can change very rapidly.
+
+But MetaMask has been around quite for quite for for quite a while.
+
+Okay. All right. Uh oh.
+
+It's going to be fun now. Okay. So now we get a little more technical.
+
+Hey, what's going on here? How do we create a keypad?
+
+So first and foremost, you remember what A25, six bit long string is.
+
+So I remember. The binary.
+
+A binary code? Yes. And what is it?
+
+Two, five, six bits long string is. A string of.
+
+01010100. How many? Two, five, six.
+
+Okay, so do you know how many possible combinations you can get out of a two, five, six long?
+
+010101000000. A combination of that. So too many to count on.
+
+Yes. Which is basically around ten to the power of 77.
+
+Ten to the power of 77 is basically ten, followed by 77 zeros.
+
+It's a big number. Okay, so big that.
+
+Just to give you an idea, the number of atoms in the universe is around ten to the power of 80, which is ten, followed by 80 zeros.
+
+So basically, uh,
+
+the the possibility of you picking the same key as somebody else is exactly the same as you picking the same item as somebody else in the universe.
+
+So you you can be relatively sure that your private or your public key will be or your key generation will be.
+
+Uh, not colliding with anybody else. Okay.
+
+So the probability of collision is really low. So the private key space is ten to the power of 77.
+
+Possible combination. How long is this going to be?
+
+Is going to be A256 long string 01010101001.
+
+Okay. So let's start from the very beginning.
+
+A brain wallet. Now, guys, remember our grumpy cat?
+
+Who doesn't remember my lovely grumpy cat?
+
+Nobody. So why the grumpy cat was important?
+
+Because the grumpy cat gave us. Show us what and hashes.
+
+You can hashtag grumpy Cat, you can hash the word low, you can hash whatever.
+
+And what is what will be the result of the hash?
+
+Sorry. A random number?
+
+Yes. And how long is that number? If we use that as a two, five, six.
+
+Is going to be represented as a 64 x decimal, but effectively is A256 binary 01010101.
+
+Fantastic. So a brain wallet.
+
+It's simply. A word or a sentence.
+
+So whatever you can think of. You hash this.
+
+Obviously, my case is I like pizza because it goes without saying.
+
+So I like pizza owing in a capital letters because I want to make sure that is allowed.
+
+I do like pizza, so I like pizza.
+
+I hash my I like pizza. And you, you get a 64 decimal number.
+
+What you actually get is this. So I like pizza.
+
+The the I use SHC 256 and I get 2560010000111101000 okay.
+
+This is what I like. Pizza is if I hash it.
+
+Now, question for you. If I give you just this.
+
+Can you tell me that this is like. I like pizza. Difficult.
+
+Why? Because the shade two, five, six is a.
+
+One way. Oh, he's a white wave function is a one way function.
+
+And therefore if I know I like pizza, I can I can very easily tell that this is I like pizza.
+
+But if I do not know that this is what I like pizza. Getting from here to here.
+
+Oh boy, you have to try a lot of. So a lot of different attempts, trial and error.
+
+There's no other way. And that's why our cryptography here comes in handy.
+
+Because what are we doing here? Scrambling the data.
+
+Making hidden our communication.
+
+Hiding our communication. Fantastic. But because the computer scientists are.
+
+We are people. No offense. No. No offense to the computer science in the room.
+
+They were like, you know what? We don't really like this is too long.
+
+It's too difficult to read. Much better. These these format.
+
+Why the hexadecimal? So we go from 250, which of course it does help in the sense that we go from two, five, six digits to 64.
+
+That's all. The time is short. Okay. And then what do we do now that we have this one?
+
+This is a random number. So we could actually and then I'm coming back to your question that you come in that you asked very nicely last week.
+
+We can transform this into a number. This is a random number.
+
+Okay. He's just base. This is base Z in binary.
+
+But we could convert these into a long, long number which is base ten, like the one that we count.
+
+And what we need to do is we need to move from private key to public key.
+
+How do we derive that? Using.
+
+Using elliptic curve cryptography. I remember that the formula was not that difficult in the sense that was for a public key, equal the secret key.
+
+Multiplied by point to G.
+
+Right. Now.
+
+This is a little bit of a lie. It is the way in which they represent.
+
+But that is not actually normal multiplication. It's not like two multiplied by four.
+
+This is actually let me see if I can show that to you. So, uh.
+
+There is more like a repeated point addiction, because what you're doing is that you have two points on G and therefore you are you are taking steps.
+
+So so guys, one of the points on the curve, what are you doing.
+
+Multiplying these random number for g is making it is basically telling the it's telling okay.
+
+Take x amount of steps on the curve and then stop when you finish to add up all the steps.
+
+And that is where you have your public key and why that's the case.
+
+Why do we need that? Because if you know, even if you know the public key, you know where you arrived.
+
+But it's very difficult for you to know where you are coming from.
+
+So those two points, the secret key and the public key, there are no it's not possible for you to go from the public key to the private key.
+
+And that is exactly what we want because the public key needs to be revealed.
+
+But what you want is to keep the private key secret.
+
+Okay, so we're getting there. Okay.
+
+So we have done we have I like pizza.
+
+This is the hash of I like pizza. We riding in this way because we computer scientists.
+
+Then with this one we transform this one in a number.
+
+And then we kind of use the, uh, that multiplication, which is not really multiplication by the repeated, uh, point addition.
+
+In order to get to a point, another point on the on the curve elliptic curve.
+
+And that point is oh. And by the way what what curve.
+
+SEC P256K1. So a very specific curve.
+
+Using this, we get to the public key. Oh.
+
+Now, you will be delighted to know that this is just the beginning. But at least we are taking the right steps one at a time.
+
+So now what's the problem? Okay, now we get to the public key.
+
+Remember what I said? What I told you. Okay, guys, but for the time being, we see the public key as I share my public key with you.
+
+In fact, you know, you don't really share your public key. Because, yes, it is true that if you have the public key, even if you have the public key,
+
+this is a one way function, which means that getting the secret key is really, really difficult.
+
+But Bitcoin Bitcoiners are very skeptical.
+
+They don't. They think like, okay, even if it's a one way function, even if it's difficult to know, where are you coming from?
+
+From the on the curve, only observing where you arrive.
+
+When we where you arrived, we still don't. We still want to make sure that this is getting really, really safe.
+
+And therefore what can you do? This is actually how you can.
+
+Derive from the public key, you can derive a Bitcoin address, which is actually what you see on the Bitcoin chain.
+
+And this is how you divide your private key into a wallet import format,
+
+which is what you need in order to, uh, use your Bitcoin wallet on your digital wallet.
+
+Stay with me. So at least we get this done. Public key first.
+
+Okay. So we have you remember what is our password.
+
+What is our brain wallet. Right.
+
+Hot springs. Yeah. Our brain seed basically is our our input.
+
+What's our input? I like pizza. I like pizza is transformed into the private key which is sauce for which.
+
+And then we can multiply and derive the public key. Now the public key.
+
+What do we do with the public key. We ask it again.
+
+Why? Well, because with this bitcoin and we like to hash uh sha sha sha sha everywhere.
+
+So we hash public key using what SHK 256 which we know.
+
+And also another friend of ours which is repeat e m d and 160 because why not.
+
+This is another hashing mechanism. Okay. Don't don't ask.
+
+Just you know just imagine there are two different types of options. So you hash it.
+
+So the public key is basically the sorry.
+
+The Bitcoin address is the hash of the hash of a hash for the time being.
+
+Then you are the the the the the the prefix of the network.
+
+And take the first for the first year. For the first 432 010101010101.
+
+This one is a checksum. Okay. And then finally, just last step, I promise you.
+
+And then you use Bayes 58 check, which is the alphabet which is used,
+
+which is different from binary, which is different from the x decimal is code base 58.
+
+And we will I'll show you the exact full alphabet the next time, because next time is for Bitcoin.
+
+And I'll show you uh, what is the base uh, 58.
+
+But that's the last part, last part of encoding.
+
+And that is the base 58 is what you see on the Bitcoin blockchain.
+
+I know. I know you don't have to say anything.
+
+I know, so I like pizza. This is the public key becomes this address in Bitcoin.
+
+This is a workable address on Bitcoin. You can send me money on I like pizza and subscribe to my YouTube channel.
+
+Uh, no. I'm joking. This not mine, by the way.
+
+And do not use I like pizza. Chris is not saying. So, on the contrary, the private key.
+
+You do exactly the similar, similar operation. You are the prefix and you compute the double SHK.
+
+Why double? Because. Why not? And take the first byte as well as checksum.
+
+And you finally use base 58 to encode again.
+
+And this is I like pizza private key.
+
+So you have the Bitcoin address and the private key expressed in base 58 which you you you need to use in putty.
+
+If you want to add your Bitcoin address or your digital wallet.
+
+You're welcome. Uh, just do two slides and then we can take a break.
+
+Believe me, that much easier. So now why did I say, do not try this home.
+
+And do not put your money in. I like pizza in a in a in a on an address which is retrieved from I like pizza.
+
+Well, because believe it or not, there were a bunch of people who did like that.
+
+So particularly at the beginning, people were not sophisticated enough.
+
+You will see this is just a very, very, very beginning of crypto crypto wallet creations.
+
+We will see a much more robust way of doing crypto, which is the one to use today.
+
+Uh, crypto wallets. But but I'm being. So you had people using certain phrases or Urban Dictionary, uh, slangs, uh, rock you.
+
+So some people, uh, instead of using I like pizza, they use rock you or Myspace or LinkedIn.
+
+I have no idea how to use LinkedIn, honestly. Why?
+
+But anyway, uh, unique pass is called security.
+
+Not so secure. And look, those were like non-empty wallets.
+
+And this is the amount of Bitcoin that went there.
+
+So a lot of bitcoins in those are very old, uh, very old, very archaic, very easy, very easy to crack in wallets.
+
+And by the way, the reason why they say that there are multiple wallets there is because if you use.
+
+I like pizza. And then you added an exclamation point.
+
+Or you put like the I know capital letter, but lowercase is going to give you completely different ones,
+
+but they are all going to be based on I like pizza. Okay.
+
+Finally. What can we. How can we ensure that this input over here.
+
+Because at the end of the day, if I put in my grumpy cat picture, I like pizza.
+
+Something else. This will all be translated into, uh.
+
+Um, into a private key and a public key via the hash.
+
+So how do we how do we create a seed which is random enough in order to get B for that to be hashed in a secure fashion?
+
+Right. And I know guys, I know that Christmas is just gone.
+
+Uh, I don't know if you do a lot of, uh, if you do have, uh, uh, if you do exchange gifts for Easter, perhaps, or if you have the, your,
+
+the birthday of your or one of your loved ones or perhaps your cousin in, you know,
+
+depending on, uh, depending on, uh, if you are going on a trip with a rich cousin.
+
+But guys, think about it. Think about providing and giving your loved ones, uh, uh, beam splitter.
+
+Because the beam splitter is a fantastic way to generate completely random results.
+
+So you you shoot a beam of a beam, a laser beam.
+
+Okay. So you shoot a laser beam, you have a beam splitter, and there is no accurate way to know whether the beam will go here or will go here.
+
+Then you can retrieve because this is just a binary option.
+
+So you just go left or go right. Then those are 010101 can become something of a random number.
+
+And guess what? You get multiple of this.
+
+You get a very long string. And what you do with this long string, which is very random.
+
+You hash it. And that will be even more difficult.
+
+And therefore you will basically create sufficiently unique addresses that are very difficult to, uh, collide with some others.
+
+This is how you actually do create wallets that are good.
+
+Yes, you want to, but what you want, you want to know when to buy beans.
+
+Beans? Pizza. Uh, money.
+
+Talk about money when it comes to. So you have to go for the, uh, private public first to private and private to you.
+
+No, no, you go first. You go first from the input.
+
+That needs to be random enough. It could be the grumpy cat, but you will not use the grumpy cat picture.
+
+Oh, I like pizza. You should be using a sufficiently long string, which is sufficiently random, that has that has very, very difficulty in collision.
+
+Why? You want to have a very long string that is almost impossible, that somebody, someone else will pick exactly the same one.
+
+Okay, that's number one. Then you hash that input and you get norm.
+
+Even if this is a million digits, what you why you're going to get two, five, two, five, six digits here.
+
+Then from which is the private key, then the private.
+
+From the private key you derive the public key, and then from both the public key and the private key you derive the the from the public key.
+
+You derive the address where you send your Bitcoin from the private key.
+
+You derive a format which is called wallet import format, which allows you to add your private, your virtual,
+
+your uh, your uh, bitcoin uh, address or account wallet on another wallet would be MetaMask or whatever it is.
+
+Nowadays you don't really use very.
+
+It's rare to see the quality import format is typically already structured embedded into the wallet, but if you want to be precise, that's the way.
+
+Yes, that's. Amazon beam splitter is on.
+
+Oh, sorry. Sorry. Which one? This one. No, no.
+
+Yeah. This one? Yes. Do you think this is worse than the first in of the.
+
+Yes. Yes.
+
+Three weeks. Then the base 15. Check. Yes.
+
+Private key prefix first, then double is 1856.
+
+Then this is dependent. Is there any reason? Is just.
+
+Is just way is just ways in which they came up with the structuring really uh, is is a way that for them which makes makes it almost impossible.
+
+The fact that they are different.
+
+There is a reason for you because you, you want the public key and the secret key to be treated completely differently.
+
+Because if someone, for whatever reason, is able to crack the public key.
+
+You don't want them to use exactly the same methodology for doing the soup to crack to crack the property as well.
+
+The second bit, I can tell you is obviously the idea here is that you just you just hash in reaction, reaction, reaction.
+
+And then you, you represent in a way, you know, encoding,
+
+which is a different one from the previous one to make it even more difficult to encode back.
+
+So the idea is the the prudent normal way in normal system is just one step.
+
+But Bitcoin makes ten steps because there is no barrier to Bitcoin.
+
+There is no it uh, it um team that is uh securing the perimeter of Bitcoin.
+
+Bitcoin is an open system. Nobody has to ask permission to.
+
+Anyone else can be copied. Can is open source and so on and so forth.
+
+The beam splitter. I really hope you will be able to get one day.
+
+And just to give you an idea. And then we can take a break. Uh, what happens when there is a security problem with the entropy?
+
+All the randomness. So maybe some of you know what Blockchain.com is,
+
+is a very famous and prominent website which provides you with a bunch of different services in the crypto and blockchain space,
+
+including a wallet service. So you can just go on Blockchain.com and create your own wallet.
+
+At some point, this was very, very prominent in the sense that account then the now the, the, the,
+
+the accounts created on Blockchain.com were accounting for about the 30 one third of the bitcoin Bitcoin transactions between 2012 and 2020.
+
+So it's a big, important player.
+
+And what happened is that it got, uh, there was a problem in, uh, in the, uh, in the process of generating randomness.
+
+So what was happening is that you, as a user would go to the website to create your Bitcoin Bitcoin wallet.
+
+You were typing a passphrase, say I like pizza.
+
+Uh, and then they were like they were adding some entropy to your passphrase.
+
+So at least you have I like pizza plus 01010101 from a B.
+
+Must be whatever. In this case. Uh blockchain.com was getting the randomness from uh, uh, from, uh, what's the name of those guys?
+
+Uh, random.org. So they were connected to random.org and random.
+
+The random.org was aggregating randomness from from atmospheric noise.
+
+So like, you know how how kind of the weather is, uh, is working.
+
+So they were collecting data of random data from the noise or weather noise and attaching that to your passphrase.
+
+I like pizza. So you can kind of mix and match too.
+
+So you have a bit of this which is in your head and a bit of that attached by Bitcoin dot dot dot or the blockchain.com.
+
+Getting the data from random.org.
+
+The problem is that for the Android users, uh, they had there was an update that was not successfully implemented just for the Android users,
+
+and therefore they started to get all the same amount of noise, uh, or randomness.
+
+And this flaw caused multiple users to set, uh, to send to a single.
+
+So basically, once you created the address, you send the money to that address,
+
+the malfunctioning, uh, resulted in the creation or the addition of always the same address.
+
+So you were sending money always to the same address.
+
+And this is the typical problem that you may have, uh, even in crypto native, uh, in crypto native wallets.
+
+Okay, so even when you are dealing with external, everytime you deal with external bits and bobs,
+
+you always have to make sure that those are functioning well.
+
+And there is, uh, okay. To be honest, this is just an exception.
+
+Okay. Blockchain.com is a very solid company. And and this is just, uh,
+
+something that I show you for educational purposes in the sense that in order to make you think the every time
+
+you include something that should be random and for whatever reason doesn't become it's not random anymore.
+
+You can have problems. That's all. Questions.
+
+If not, you can all take a well-deserved break and we will reconvene at 3:30.
+
+Oh, sick. Uh.
+
+Um. Let's continue.
+
+But actually, I think I do need. I think I think I don't need the month because they don't.
+
+Okay. Let me put the mic on anyway. So I feel more like a diva.
+
+What I have in mind. You know, I really don't like this book, but sometimes up as that.
+
+Yeah. You see, the the signal is much, much better.
+
+Okeydokey. So you're all. You're all, uh, feeling much more relaxed after, uh, after our first part, let me tell you,
+
+probably the first part and a little bit of this, but not so much was the most difficult.
+
+So good news for you. You have probably, uh, the hardest parts.
+
+The other, the hardest part of the module is probably behind us now from, uh, from now on,
+
+as long as you have a good understanding of this and then a couple of other slides that, uh, and this one is also important.
+
+This one, as long as you have a good understanding of this, we are you are in a good position.
+
+Now, one thing that we need still need to, uh, uh, discuss is, uh, how how can we really we have seen that not everyone has a beam splitter.
+
+Hope not yet. Next year for Christmas.
+
+Well, actually. Sorry, guys, I forgot to mention some Valentines.
+
+Some valentines is some Valentine's car raising boys.
+
+And a couple of weeks time by your loved one.
+
+Surprise your loved one with a beam splitter.
+
+Here you go. Honestly, I'm pretty sure that the person will just, uh, you know,
+
+drop on your knees and, uh, and, uh, and ask you for, you know, straight away marriage.
+
+So your marriage material, if you provide the beam splitter for the, for the account anyway.
+
+So there are different, obviously different ways in which we can actually derive the, um, uh, uh, wallets.
+
+So two there are two ways.
+
+One is called non-deterministic wallets. Another one of them one is called deterministic wallets.
+
+Now the difference between those two is that one is much more cumbersome than the second.
+
+Meaning back in the days you had one wallet with a bunch of unrelated.
+
+Keys. What is the problem with these?
+
+Um, with this scenario, remember?
+
+Each of those keys have their. Have their wallets in poor format.
+
+What does it mean that I have 12345678?
+
+I have eight keys. Eight private keys. If I want to move from, uh, MetaMask to Fantom, or from what I saw from one wallet to another, I can.
+
+I want to transfer those into another wallet.
+
+What do I have to do? I have to import every single wallet import format.
+
+Every single one of them I have to import into another in the new wallet.
+
+And you know, if if you have eight. Fine. Assume you have a 25,000.
+
+Probably not work. And that's why they come up with a deterministic seeded wallet, meaning you haven't seen.
+
+Private keys are determined from a common seed. And then you have all the keys beneath it.
+
+So you have one single source.
+
+And if you want to move all your keys, all your private keys from one wallet to another, you don't have to add every single one, one, one by one.
+
+You just add the seed and you can reconstruct the entire digital wallet in another one, another app.
+
+Does this make sense? This is simply what the term non-deterministic and deterministic wallet is.
+
+Now we can, once we have created a deterministic wallet, when we have a seed and we have different keys,
+
+we can also create, we can further a create multiple, uh, kids and child keys and grandkid grandchild kids cake keys.
+
+No kids. Sorry. Those are no keys. The keys.
+
+So you see, the, uh, keys are derived from the tree structure, like.
+
+So we have a master key, and then we have child keys, and we have grandchild keys.
+
+This can kind this is done not just for the purpose of organization,
+
+but also structuring in a way in which resembles a little bit the functionality that you may have in a normal organization.
+
+Right? When you have okay, the CEO has the master key, has access to the master key, and then, you know, the CFO, the CEO and then their department.
+
+So like finance H.R and whatnot. So to give you a little bit of a better logical make a logical sense for this.
+
+And you may think like, okay, who the [INAUDIBLE] are coming up with those ideas?
+
+And this is a very fair question. Uh, back in the days.
+
+Remember Bitcoin when both bitcoin was created? There was. There was just people playing around with it.
+
+They were they would, uh, they would take a certain phrase turning into a hash multiply for in getting their product,
+
+their public key and playing around. But over time, if Bitcoin wanted to become what is promised to become an electronic cash system,
+
+you needed to be able to embed a little bit of organizational meaning into your, uh, into your wallets.
+
+So they are those, uh, all those innovations have not been done by Satoshi Nakamoto.
+
+They will be done by the, the, uh, some a group of, uh, uh,
+
+volunteers that were early Bitcoiners who were very passionate and contributed to the Bitcoin protocol and development.
+
+So they they did they they proposed the improvements to the,
+
+to the protocol via a structure system that the Bitcoin ecosystem and community has, which is called Bip.
+
+Bip means a bitcoin improvement proposal where they were different.
+
+Uh, community participants can offer or propose a solutions that eventually some of them are very smart,
+
+very clever, very much help help the ecosystem grow.
+
+And they are eventually adopted at the protocol level.
+
+And those proposals are numbered. So that's why it's called VIP 3244.
+
+Those, as you can imagine, those was were done in 20.
+
+If it was 2012 or something in 2013, you can check them out.
+
+I can remember on top of my but they were like just, you know, just 32 have been done or 44 billion.
+
+So there was still early on, early, early on in the, in the, in the in the process.
+
+Yeah. 2013 sorry. The first proposal was, was by Peter uh, Will in 2013 as a VIP 22.
+
+And then uh, you can uh, with that, you can generate virtually a limited number of keys based on a single seed.
+
+So you have a single seed and you have a bunch of keys that you can create on it,
+
+and you can easily transported from one wallet to another just by having the seed.
+
+Right. No need for anything else, guys. Just the seed.
+
+No need for importing every single key. You just have one seed to roll them all like the Lord of the rings, huh?
+
+Okay. And by the way, if you're into the Lord of the rings, I don't know if you know, but the you know what?
+
+The business school is? The school next to the business school? Yes.
+
+The Edwards. Uh, yes, that is where.
+
+So you went there for? Well, you know, the talking went there.
+
+Tolkien is the author of the Lord of the rings. Token is from the Midlands.
+
+He went to, uh. So it was the King Edward's.
+
+King Edward School over there. Down the road. He went there to school?
+
+Yes. Oh, is that true, Warren? Yeah, yeah. Oh.
+
+Oh, judgment is in the eye of central. Yes.
+
+Well, that's a less flattering thing, but.
+
+So that. That makes me. Who? Saruman.
+
+Or that big bad guy, right? Uh, you'll see me in the tower.
+
+Every now. Every time there is, like, a full moon or, you know. So.
+
+Yeah. Thanks for. I didn't know that. Thank you for sharing. So, yeah.
+
+Tolkien, when went to school there, we had the, uh, the campus was one of the inspiration for the tower.
+
+Oh, Mordor was the tower and one of the tower model. And then he went to Oxford and status and academic for the rest of his life.
+
+Okay, so enough about these, uh, Lord of the rings, uh, side quest in a sense, but, yeah.
+
+So you see, uh. This is a very important innovation.
+
+Now we have two types of derivation you can have that are there and on the are the net or the other derivation.
+
+I'm not going to go much into the details just because for you,
+
+all you know is that you can eventually get multiple channel keys from the secret key, or multiple tracks from the public key.
+
+It's just another way to further further multiply kids.
+
+Okay. The difference is that if you create the if you do this, you will still be exposing your secret key.
+
+If you do this, you will not be exposing your secret key, which is always better than it was.
+
+Always better not to expose the secret key than exposing it. But don't worry.
+
+The final thing he says just makes a lot of sense.
+
+Look, we have the seed. We have the seed.
+
+That's all we need. A bunch of keys. Uh.
+
+And the key can create public addresses on different bitcoins or on different blockchains.
+
+So we have the Bitcoin address. You have the Litecoin address.
+
+You have the room address. So it's coin type level.
+
+We finally are getting there. You see, guys, I promise there are no more.
+
+No much more to go. My well, most that I know.
+
+You can create multiple addresses within every single blockchain.
+
+As I mentioned, Planet Bitcoin is very different from Planet Etherium, the very different from Planet Litecoin.
+
+But they all share one thing in common they all share cryptography and in particular.
+
+They share elliptic curve digital signature logarithms with curve sec P256 k1.
+
+So as long as the curve is the same you can create these type of, uh wallets.
+
+Why? Because if you create the formula is the same, the curve is the same and therefore created for Bitcoin and for Litecoin.
+
+It's not difficult and they are all integrated well.
+
+It can be integrated with each other. The user can create multiple addresses on multiple chain.
+
+This is another way of representing it. So again entropy master accounts different tokens and blah blah blah.
+
+This is exactly the same as this one, just a different representation. But for you, throughout the year, you know, we have said that.
+
+Uh, as long as the curve is the K1.
+
+Our favorite then is Bip 32 and Bip 44 are supported.
+
+Uh, but not everybody uses that in the crypto world.
+
+In fact. You have Bitcoin. Bitcoin Ethereum.
+
+They all use the same XRP which is ripple you know is uses uses the K one but also another one.
+
+Then Bitcoin cash exactly the same. Bitcoin cash is the same because it's a fork of bitcoin.
+
+So of course Cardano say stellar is different iota I have no idea.
+
+Uh neo dash Zcash and them now they there are a couple of those but most of them use our very nice and friendly K1.
+
+Okay. This one over here. Uh, and so at the beginning there was this limitation.
+
+Over time, there are potential extensions that allow VIP 32 and 44 to be compatible with all of.
+
+And that's why you it's very difficult for you to have a wallet that is only dedicated to one environment you typically have.
+
+As I mentioned with MetaMask, you can have uh, you can create, uh, an Ethereum wallet.
+
+You can create, uh, uh, a wallet, I believe, on a Binance.
+
+Uh, Binance chains a number of chains that are supported by different wallets, not just one.
+
+And finally, William me. This is the last piece and it's probably the most important because think it's something that you actually see.
+
+Uh. I know now is the last, one is the last.
+
+And it's actually something that you see when you open a wallet.
+
+If you go today on MetaMask and you open a wallet, you will be presented with many more code as a seed.
+
+What is a memory code? Think about it. If I have to.
+
+If I have to have a seat from which I can retrieve my entire wallet.
+
+Wouldn't it be nice to for me to be able to remember the seed?
+
+Not as a 500, the 12 or 2 five six along 010101, but in the form of words.
+
+Pretty simple English words. Yes.
+
+Well guess what? That was one of those guys. You working on the VIP, uh uh, proposal that for exactly that.
+
+And I thought, okay, why don't we. Find a way.
+
+It's called Bip 39. Why don't we find the way to and capture the randomness?
+
+Attaching that to a list of words.
+
+And I don't know for those of you who have. We already have a wallet.
+
+You will for sure know that at some point you are given 12 or now nowadays 24 words.
+
+So you are given 24 words. And with those 24 magic words, you can literally recover your wallet any time.
+
+If you lose the 24 words or 12 in the past now 24, because it is more difficult to to crack in.
+
+If you lose them, nobody's saving you. This is the equivalent of your seed.
+
+This is the equivalent of your secret key. If you lose this, you're done.
+
+Nobody's there to help you. And nobody, even the wallet doesn't have your own.
+
+12 magic words or 24 magic words. Or even if they want to help you, they will not be able to help.
+
+So how do we get to the 1224 magic words?
+
+Have you ever. Because a lot of those of crypto users, they just open MetaMask.
+
+They set up an account. It takes a while and ten minutes try and do it all.
+
+And they set up an account and they receive.
+
+And they are welcome with this message from what?
+
+MetaMask or whatever, say, please put down those words in a very secure place.
+
+If those if you lose those words, you are, you're done, right?
+
+But the question is, how do we get to those words?
+
+Can we really trust them? This is how it works in eight simple steps so well.
+
+Now they are simple because you have done. For almost five hours of crypto and cyber security.
+
+They would have not been easy if you wouldn't have a clue about what hash was it hashes?
+
+Well, why? Well, the public public infrastructure is what you do.
+
+So easy peasy lemon squeezy here. Let's see what's happening.
+
+So we need to create randomness.
+
+So a random number okay. Exactly like.
+
+Our I like pizza. But I like pizza is not really random, right?
+
+We need something a bit stronger. So we create the number.
+
+Which is 228m long for 1202 52564 24.
+
+Very good. How do we create that number?
+
+For you thanks to your Valentine's. With a beam splitter or anything random.
+
+Or you can ask random.com if they don't, uh, you know, domains, they don't mess up again.
+
+So you create, uh, 01010101 with whatever random number.
+
+And then you take the hash. So you take the you have the hash.
+
+The hash is then treated in a certain way the hashes.
+
+So you create random sequence entropy,
+
+create the checks on the random sequence and you do the checksum other checksum to the end of the random sequence.
+
+Last four bits. Here number four you divide the sequence into sections, in this case 12 segments of 11 bits each.
+
+Or if you have two, five, six is going to be 24 segments of.
+
+To 22 bits. Right. So the idea is.
+
+Sorry, 24 segments of 11 bits. So the idea is 11 bits is equal to one word.
+
+And what other words? Then there is a specific list of words specified of in Bip 39.
+
+How many words are included in VIP 3039?
+
+2004 48 words.
+
+So there is a list of 2048 words that are the.
+
+That depends on your 0001010101 uh, 11 bits each.
+
+So 123456789, ten and 11.
+
+So we have 11 010101001 that equal to a word.
+
+And therefore we can map those little bits into our dictionary.
+
+So 00001 is going to be ability, army, zoo or whatever it is.
+
+And that is where we get our 12 or 24 memorable words.
+
+But they are not coming from a random. Uh, from a random uh, uh, order of the words itself.
+
+They're coming from a truly random number. And the true random number with a checksum and.
+
+So make it even more random. And that is where we have the 12 wards.
+
+So the 12 of, uh, of the of the, uh, the 24.
+
+Based on those we use and other.
+
+Hash function. Actually two functions.
+
+Different one pb k Df2 and h Mac as a h5 one two.
+
+And after we do that, we do a 2048 rounds of action.
+
+So, like two things. Two separate things? Yes.
+
+So do that. Because why not? So you understand why getting the seed.
+
+It's a bit of getting, you know, knowing the random generator based on the words and the and, you know, from the seed is not that easy.
+
+You see how difficult it is? You understand why nobody was able to retrieve.
+
+Uh, your your your random, uh, input.
+
+Even then, you know, the North Koreans, they didn't have Bitcoin.
+
+The North Koreans are the the crypto exchanges, the platforms.
+
+It's like they are asking, uh, Revolut Talk or Robinhood.
+
+They were never able to ask this. And that's the reason why.
+
+That's why I'm explaining you all this. Because what?
+
+For sure. They have been trying. Believe me. Let me try really hard.
+
+I mean, they've tried so hard that they were able to to basically penetrate most of the of the crypto exchanges.
+
+But but they weren't they were not able to penetrate the crypto.
+
+Uh, crypto native wallets. Why?
+
+Because. Because all of this. Because this honestly is impossible in a normal scenario.
+
+Maybe quantum with quantum computing, when you do like, you know,
+
+doing quantum like billions of calculation can be done in a very, very small amount of time.
+
+But otherwise it's really, really difficult for them to do so.
+
+And, uh, see you then. Uh.
+
+So. Be. So we have an entropy input.
+
+This is an extra decimal. We have the 12 words that is mapped into 12 words of 24 words.
+
+If we have had 256, it's going to be 224 words.
+
+And then we have this, our seed from our seed then.
+
+Uh, this that this is, uh, the the words that I mentioned to you earlier here, uh, in step five.
+
+You know, the the word means is four letters. And, um, we identify complete words.
+
+Build and build are nothing to the woman. And women are not included.
+
+So. And you have, uh, an index of, you know, 20, 48 words or abandon ability called zoo and whatnot.
+
+If you want to have the full list, just five, be VIP 39 and and you will have the same thing.
+
+So what? What happens if you have if you have a problem in your in your in your home guys.
+
+So let's put, let's let's think about this.
+
+So you have those 12 words or 24. If you lose them you're done.
+
+They have they are absolutely not related to.
+
+To crypto, the centralized crypto, or the normal fintech?
+
+Because what happen when you lose your Pin, your password and one of.
+
+You'll call them up and say, hey, sorry guys, I messed up.
+
+I forgot my password. Can you send me a reset link?
+
+Can you do that with MetaMask methods like have you done?
+
+Have you been with Professor Francesco Piran? Angela Birmingham?
+
+Oh, that guy again? Of course you are asking those silly questions.
+
+Don't email MetaMask and tell that you came here, okay?
+
+If you are, if you know, if you lose your your your 24 woods.
+
+I'm going to be. I'm going to be losing my words if you this. So please don't.
+
+Uh, so this guys normal platform. So line platforms these guys a new breed, completely different.
+
+They work on. Cryptography. They work on the 12.
+
+The 24 words. And the question is what happens if you lose your hardware wallet?
+
+You order what may be gone. But you may be able to.
+
+May. You may. You may be able to retrieve your wallet. With what?
+
+The seeds? Absolutely. So. Yes. The, uh, you know, the the hardware wallet is super important because if you have the seed, you.
+
+If you if you if you lose, you know, if you have the hardware wallet, you can only do transactions if you click on it.
+
+But if some if someone steals your seed. They can just recreate your wallet.
+
+And they can steal your funds. This is a the protection is a shield.
+
+But if the seat is stolen, the shield is covering Duffy.
+
+Okay. It's like an umbrella. Okay.
+
+Fabulous guys. So what you do? Make sure you have protection.
+
+Not the protecting your your your words.
+
+Okay. Don't those. Why are you smiling? Why are you smiling, guys?
+
+I'm talking about protecting your, well, your your memory code.
+
+Okay. Based on VIP 39. Nothing a game would see than one note.
+
+So. Don't put it on a paper.
+
+Please do. Because, you know, the paper can be very easily tried to tear it apart.
+
+You can, you can if you're if you're if you have an accident, for instance, if you put leftover pizzas from, uh, Domino's in the toaster.
+
+I who doesn't do that?
+
+Like, you know, a lot of the Bible sort of type things, and all of the sudden your entire house is is on flame, is basically is burning down.
+
+You burn down the house. If you have securely store your memory code on, uh.
+
+These stunning stainless steel, crypto crypto steel.
+
+Um. Uh, laminates or some sort device with your engraved little, uh, letters there.
+
+That there. This is fire resistant. Otherwise your seed will be gone.
+
+And with that, your crypto. And you have no idea how many fire accidents.
+
+Normal accidents. I sold my car and I used to have the memory card in my car, and that's gone.
+
+And one. So if you're really not into.
+
+Uh, Beamer was the.
+
+If you really don't want to buy some Valentine's, a beam splitter for your loved ones, at least,
+
+at least give it a go with this beautiful, uh, uh, stainless steel unit, which is also pocket sized.
+
+By the way. How nice is that? Uh, you go around, you have your pocket sized stainless steel unit.
+
+I think if someone is, someone is asking you what you have, that is my is my 12.
+
+If my 12 words that that.
+
+That's weird. Uh. That's good. Good.
+
+Anyway, I think one thing I would like to write a movie about or something.
+
+All right. Maybe I will move to the to the English department in the and then write the movie.
+
+So what are what are the pros, the pros here.
+
+Resistant to physical damage. The cons. If this call you recover a stolen.
+
+Your wallet is gone. Okie dokie.
+
+So to recap. And then I can I can give you another ten minutes. Uh uh, break.
+
+Because today I promise you two breaks. To recap stage one we have.
+
+Random wallets with random private keys. What is it?
+
+I like pizza. Then we started to include a hierarchical deterministic wallet.
+
+So we remove the need to remember every account account.
+
+So instead of adding one key at the time on your in your wallet, you just have one seed.
+
+And that seed can be record can be used to recover all your, uh, keys or your accounts.
+
+And then it would be nice if that see if that seed would have been something portable, something easy to store, something easy to remember.
+
+And that is what Bip 39 produces.
+
+So it provides you with a simplified back up process which uses 24 words instead of a two, five, six, a string of zeros and ones.
+
+And that is what is the, uh, uh, best practice today.
+
+So all the crypto wallets set up before you open an account with anybody, make sure that they are following.
+
+Best practice VIP 39, VIP 22, VIP 44.
+
+So they have memo records, words, hierarchical deterministic vaults,
+
+multi-purpose and multi-currency multi account wallets based on VIP 44 which is this one over here that we have seen.
+
+Now do you understand why you are probably already at the top of 90 and then 97, the 95th percentile of all the crypto people out there.
+
+Because we are not talking about paper and Dogecoin.
+
+We're talking about VIP 32, 39 and 44 okay.
+
+Questions. If now guys, ten minutes break.
+
+Actually I think we can also make it. Uh, no, no, that means that means of 15 minutes.
+
+Okay. Her face was I could not say no.
+
+No. Move through with a little bit of voice left.
+
+Say five, 15, 15 for you guys. Ten, 15 minutes.
+
+And now we have the last ten, ten slides. Okay.
+
+Yeah. I didn't know that until.
+
+Until last week. And, uh.
+
+But yes, we had a magical, uh, a genius idea.
+
+So there was, there were a couple of very interesting questions about philosophy and capitalism and how,
+
+uh, now, decentralization may, may be at odds.
+
+Sometimes we capitalism can be, uh, can coexist with capitalism.
+
+We had a very interesting conversation with your colleague and also some other question here were like, what happens if you're if you die?
+
+What happens to your wallet as I well, uh, you can you can always give as long as you give your, your, uh,
+
+badass pocket sized stainless steel unit, uh, to somebody else, they will, you know, perhaps your spouse or one or they will survive.
+
+But one of your colleague was genius in, uh, in also mentioning that why instead of having these very steel big,
+
+uh, pocket sized stainless steel units, why don't you engrave your 24 words?
+
+You ask your partner to engrave the 24 words in your ring so that that your
+
+partner will know that you know that the sea is in safe hands in all senses.
+
+All right. I think that was a very good, uh, input.
+
+Uh, also because let's face it, if if your partner doesn't give you the seed, if you get a divorce,
+
+there is no court ruling that can fall, can, can enforce, uh, your partner to pay you because,
+
+you know, your partner attended this class and,
+
+and knows that deal if he or she has a account on a centralized exchanges or as an account on whatever, those are all monitored by the state.
+
+They can be monitored that we know how much money you have.
+
+But if you are here, sexy, you don't.
+
+So, uh, in a way, the crypto native one is the new Switzerland from Switzerland.
+
+You. Hi you you to your money in Switzerland in the 80s.
+
+Now you can do that in Canada. I'm joking. I'm sure this is recorded.
+
+And I'm a serious academic. And we are for business for good, not for bad purposes.
+
+Okay, so having said that, uh, let's have a look here, a little bit of the, um, the pass of the end transaction approval workflow.
+
+All right. Shall we again, not many slides left and much easier than the one we have seen before.
+
+So this is just showing you remember Blockchain.com. That was bad rap at the beginning.
+
+But in fact I told you Blockchain.com has been around for over ten years.
+
+And you guys, you can see, uh, blockchain.com provides you with what type of wallets?
+
+The crypto native wallets. So no platforms and if anything and you have the amount of users is now above uh,
+
+I think now is this 2020, 2022, I think now it's above 100 million, uh, uh, wallets.
+
+And what are the main advantages of non-custodial wallets?
+
+That storage is secure and free. You don't have payment limits.
+
+You don't have maximum daily or monthly amounts that you can spend.
+
+Nobody can block your account and nobody can freeze your money.
+
+You have no problem in terms of boarding control.
+
+So you can send money everywhere in the world from wherever place in the world you are.
+
+As long as you have an internet connection, that's all you need.
+
+Really? Okay. So there may be perhaps certain places in which you cannot execute a triple a crypto transaction,
+
+but it is not because the crypto system doesn't allow you to do it, but it's because there is no sufficient internet to one.
+
+So that is, uh, important.
+
+What is important is that if you go on Blockchain.com or you create your wallet, or if you go on MetaMask, you create your wallet.
+
+The company has no direct access to your wallet data. Nobody else.
+
+Uh, what is the problem with, uh, with that?
+
+Well, actually, let me let me finish.
+
+Let me finish first. This one first.
+
+So we have the non-custodial wallets, which are the ones that we have talked about so far, which means 100% control of your private key.
+
+No questions asked. Move any type of amount at any time there is.
+
+Nobody is going to call you and say, hey, we don't like this transaction. Hey, we don't like you.
+
+Hey, I'm going to we're going to freeze your assets, and your spouse's desire is once your money and you also than one.
+
+Okay. On the other hand, we have the custodial or holstered wallets and those are the Coinbase Binance.
+
+So on and so forth. There are normal platforms that have accounts with assets in your name.
+
+So those are not those are two very, very different approaches.
+
+This is a very much on the crypto punk.
+
+Uh, the decentralized approach where you are the only, uh, person that you should trust.
+
+And this one is a much more institutionalized, much more centralized, much more government.
+
+Uh, oriented solution. And by the way, guys, why do governments really care about this one?
+
+And they are very not for this one. Because they have no sorry.
+
+So that they can have some control. They have control here.
+
+They don't have control. They have limited control with this. Eventually.
+
+If you really want to cash out your crypto holdings, you will have to.
+
+You will need a bank. You will need a traditional financial intermediary because if you want to jump
+
+from the crypto universe in Bitcoin to the UK where people are paid in pounds,
+
+you will have to jump on the institutional side of it.
+
+Yes, why I did that example is because you don't want to give a very good,
+
+or because they're afraid of the consequences that can happen if you lose that.
+
+So this one, you mean. So the truth, the real, real reasons are very philosophical and deeply philosophical.
+
+The reason is that there is a profound distrust for the financial system.
+
+Why? There is profound distrust for the financial system. There's a consequence of the.
+
+Hundreds of times. Banks everywhere were found in breach of their fiduciary, uh, their fiduciary, uh, bound to their clients.
+
+Basically, they use them. They use clients money.
+
+For their own reckless profits.
+
+So they were pursuing profits recklessly without thinking about the consequences.
+
+Uh, why? Because they knew that if they. Even if the bad if the bad was going to pay off, they would be pocketing a lot of fees.
+
+So becoming rich. And if things go south.
+
+The government comes in and bails them out. With taxpayers money.
+
+As a consequence of this, and as a consequence, this is number one.
+
+Number two, deep distrust for the government. Why?
+
+Because government all but doesn't matter. Left.
+
+Right. Up. Down. Communist capitalist.
+
+Every type of government. As always, predictably bankrupt, bankrupted their currency.
+
+That's why we don't deal in a Roman denarius anymore.
+
+There is no Roman, and the Roman denarius used to be the currency of the Roman Empire for 600 years.
+
+And the money that we use today, the euro was introduced 20 years ago.
+
+The pound has been around for a few hundred years, but still two 300 years, 250.
+
+We'll be around in in under a year's time. I don't know. And why?
+
+That's the that's why that's important. Because typically in the cycle, in the political cycle of states.
+
+States. They. They are young, they grow, they become more established.
+
+They become more mature. They become less prudent.
+
+They become less, uh, they save less.
+
+They create depth. They in depth. More and more.
+
+They inflate their currency, the inflate the currency to the point in which the currency is out of control.
+
+The 100 billion Zimbabwean notes. And then they collapse.
+
+So that is typically the arc of, uh, government.
+
+And people here were a bit sick and tired.
+
+Gave you an example. Very clear, very recent Argentina.
+
+I don't know if everybody here is from Argentina, but Argentina went through, uh, a massive, uh,
+
+went through 3 or 4 massive waves of hyperinflation where every single savings account was completely
+
+depleted in a sense that you were saving all your life in a local Argentinian currency and inflation of 200,
+
+300, 400%, 1,000% literally made those savings absolutely worthless.
+
+This was an example of a socialist in the name of socialism, in the name of socialist revolution, obviously,
+
+or the social introduction in question of socialist doctrines agendas to limit economic freedom.
+
+Why does it matter? As I mentioned, could be left, could be right. There are examples of hyperinflation on the right as well.
+
+They on the right. They tend to be a bit more fiscally conservative, but this is just a tendency.
+
+So it's not a matter of politics is a matter of the people in power, no matter if they are left, right, black and white or whatever it is.
+
+Uh, tolls, mall dwarfs, uh, giants.
+
+Does it really matter? The people are the people in power.
+
+They tend to be. They tend to.
+
+How can I put it? I think I already said a lot, but you get the point.
+
+So they tend to have the they have a tendency of squeezing the, the government to their advantage.
+
+And there are certain institutions that are more prone to be milked than others and are set institutions
+
+that are structured in a way whereby the person in power has full authority to milk as much as possible.
+
+And that's why a lot of South American institutions for states are like this in the West.
+
+A mixed bag. We had certain type of situation that are very prone to that, some certain others less so in Asia as well.
+
+We had a lot of, uh, in Southeast Asia. We had a lot of different.
+
+Uh, you know, we have meet I joined us. You know, we had it's a very it's a very diverse political spectrum.
+
+But one thing, a bottom line, people like money and people like to enlarge their own pockets.
+
+At the expense of the many unfortunate. That's deep distrust in institutions and governments and this deep distrust in financial systems.
+
+That's the reason why. Those guys once were advocating for financial freedom and the non-custodial wallets.
+
+Does that make sense? Good.
+
+Just one question regarding, uh, non-custodial, because we traditionally come to do the nominees, we do a joint a very good.
+
+Yes. So, um, that is a question. And then jokes apart that if something happens.
+
+Yeah. So how you mean there is no mechanism?
+
+These just you just need to make sure that you have the seed and the seed is shared with the people.
+
+It needs to be shared. There are certain ways in which you can create for protection.
+
+We'll look at it later.
+
+You can create shards, shards of fragments of the private key that only when they all come together can use, can be used as a private key.
+
+But these are a way for you to prevent attack on your on you.
+
+So if they know that I'm a crypto billionaire. If they come attack me thinking that I have the key, it could be like.
+
+Look, I just have one piece of it. The other ones are like, with my best friend or with my grandma or whatever.
+
+Or with one of you. Who knows? Oh yes, oh yes please.
+
+Radio said it was kind of still government. So how does talks leading to very good questions.
+
+So that's the reason also why governments really like this and really dislike this because they can not monitor this.
+
+Not the way the way in which this is worse. Back in the days they did they were not disciplined, so they were not regulated.
+
+Nowadays more and more regulation is coming up, forcing a crypto exchanges to end over, uh, all the details.
+
+So the transactional details to the HMRC or the tax authority.
+
+So the tax authority can make sure that you are paid enough tax.
+
+If you made the if you made a £1 million, uh, capital gain on your bitcoin holdings.
+
+So you bought a, uh, you bought a 1 million a, you may and you are a you saw the 2 million.
+
+So 1 million coming in and 2 million coming out. Then you are taxed 1 million.
+
+Yeah yeah, yeah. And obviously if you are in here, you know, so you can.
+
+Now you understand how everything that we have said highly philosophically is also true.
+
+But these is also perfect shield for launderers for uh, for terrorist for ever.
+
+So everyone who wants to be outside the perimeter of the state for the good, the bad and the ugly.
+
+So just to be completely. Otherwise, I look like a, uh, anarchist.
+
+The social type. And I'm not. But, you know, we all are.
+
+To a certain extent, yes. Otherwise we would not be here. But, but but yes.
+
+So this is those are the objectives you can have.
+
+These can be used for nefarious purposes under present.
+
+Yes. The central bank digital currencies. Would that be part of like.
+
+Oh very good question. And in fact this is a big, big question without for sure.
+
+It sets up the currency needs to be within the can be costed by you.
+
+And in fact, um, let me ask you a question. Is there a way today?
+
+I have, I think I have it later. Just give me give me two slides because I want to ask you this question in, uh, uh, this the full anonymity.
+
+Keep it. Keep in mind. We're just. We're almost there. So custodial.
+
+Custodial. We all know this story. You can have your, uh, you can enjoy your right to, uh, self custody.
+
+But if you are this guy, which clearly is not really happy, as you can see, James Hole Wells,
+
+which accidentally throw away the art drive that allows him to access is Bitcoin, which is probably one of these.
+
+One of these. You have to see the. And.
+
+No, because, uh, because he's, uh, he didn't attend this lecture series, right?
+
+No, no, Elsa was a few years ago. So what happened is this guy.
+
+Uh, this guy is still looking for.
+
+This is from 2025, by the way. Has this this this article.
+
+This guy is still looking for his, uh, uh, drive for his for his pen drive, uh, which holds around $800 million worth of bitcoin and not that.
+
+So it's not that far. So he's in wealth. Yeah. Well shall you.
+
+So, uh, it's not too far, guys.
+
+I'm happy to organize, uh, a little mini mini bus, and we go and look for this.
+
+So you stop the search because you found it.
+
+Oh, no. Oh. My word.
+
+Oh, no. That's why he's so pissed. Oh, yeah.
+
+That's why he's really sad. Well, I'm happy to be honest.
+
+Why would you throw it away? I mean, would I still have, like, I still have the magnets from useless CDs?
+
+I think I can. Why would I forget that?
+
+Anyway, the point is, along with these axis custodial and non-custodial, there is also another axis which is hot and cold wallets.
+
+So the hot wallets, uh, our wallets set up permanently linked to networks, to the tweet,
+
+to the internet, while cold wallets are those that are this disconnected from the internet.
+
+So I'll give you an example. If you have MetaMask.
+
+MetaMask is constantly leading and leading online is available online, and that our world is going to be available online as well.
+
+So then I want that software wallet is going to be available online as well.
+
+Now, as long as your laptop is connected to the internet, the up top with the laptop within which you have the, uh, browser,
+
+whereby you have the extension of that wallet, which is the software, then you will then that will be a hot wallet connected to the internet.
+
+Otherwise you will have a cold wallet. And this is an example of a good.
+
+So the qualities which persistence is the hard drive which is disconnected from the internet.
+
+And there is no way you can you can uh, breaching to that cold wallet.
+
+This is Binance. Uh, being hacked with 7000 bitcoins.
+
+Uh, um, I think it's that's our friends from Lazarus.
+
+I'm. I would not be surprised. But the point is those those these breach happened and they were able to steal two bitcoins.
+
+7000 bitcoins from the Binance. Uh, uh, hot wallets, not Cold War service.
+
+If you really want to hear an amazing story about crypto and, uh, business for good and uh, uh, being impactful in a positive way in society.
+
+While you can know golf better than Quadrigacx or Quadriga used to be the largest crypto exchanges like Binance or Coinbase in Canada.
+
+Okay, this guy is the is was the CEO of Quadriga s x s centralized exchange right?
+
+And what happened that, uh. Well, in February 2019.
+
+The exchange grew massively to, uh, holding 215, uh, million Canadian dollars, which is on the around $200,200 to $200 million.
+
+So this guy was overseeing a platform with $200 million of 76,000 users.
+
+What happened? This guy, Gerald Cotten, goes to a trip in India.
+
+And apparently this. Now there is a catch while dying here.
+
+You know, he was the only one that have the off line.
+
+Cold wallets. Coats. So guess what happened?
+
+Nobody knew how to crack into those accounts.
+
+And when they. And when they figure out what will happen, they they they and they were able to.
+
+So obviously they were able to investigate a look into Quadriga because Quadriga is, you know, kind of is a custodial.
+
+So they were able to unpack Quadriga. And what they found is that.
+
+There was. No money. So the entire then third exchange was that the people that were like exchanging and trading
+
+were trading and exchanging just numbers that were not actually changing anything.
+
+All the money was siphoned out into his pocket and he was trading with with those funds on other crypto exchanges.
+
+And what is absolutely insane. So there was no segregation of duties, no accounting record, no segregation of assets and nothing.
+
+And what is absolutely insane, there is a very,
+
+very interesting and entertaining documentary on Netflix called Trust No One Dance for the Queens of Crypto King.
+
+You can watch it. I don't want to give away too much, but they in the in this there is the, um there is the the the wife of this guy.
+
+Which I'll wait for. The documentary is revealed that this woman, probably in her late 20s, uh, was already known.
+
+With what has already changed name four times, which is a little bit suspicious if you think about it.
+
+So, you know, your your husband, uh, was basically using 210 million CAD, which used to belong to 76,000 people, to trade on his own account.
+
+He goes on, he goes to India, he dies. Nobody have ever seen the body of this guy.
+
+She didn't do anything nice. Yeah. You are saying that?
+
+Uh, yes. It's possible. Uh, India issue a certificate, but nobody has seen the body, so we don't know what happening.
+
+And. And this wife, late 20s, already changed names four times.
+
+And there are those. Those are amazing.
+
+But the point of what I'm trying to say here, the reason why I'm showing you this, is that this is not a crypto scam.
+
+This is a very much and normal custodial wallet scam.
+
+He would have not been possible. It would have not been possible for him to scam people.
+
+If you had your own non-custodial wallets.
+
+And that's the big difference between centralized exchanges versus decentralized.
+
+So centralized wallets versus decentralized wallets. Okay, so last two minutes guys, and we are done as promised.
+
+So going back to your question here how anatomy of a transaction.
+
+So number one we look at one minute. We look at the typical type of a transaction.
+
+Number two we can also structure transactions in different ways. And we are perfectly on time.
+
+So uh the very first one is something that we all unfortunately experience every day in terms of non unlimited.
+
+So the sender and receiver identify we are link to the transaction.
+
+If you if you pay somebody the bank knows who you are.
+
+The bank knows who you Pin is. Number two confidentiality transactions.
+
+Transaction amount is hidden from everyone except the parties.
+
+Okay. So we know that you guys are transacting. We don't know how much.
+
+Three K. Anonymity sender A receiver of a transaction can be distinguished from other participants.
+
+Uh, but it's not it's not very easy. I mean, like, it's very difficult to, to distinguish one from the other.
+
+So we have the, uh, situation where only the sender could be anonymous,
+
+or the situation where the receiver is anonymous, or the situation where the sender is part of the group.
+
+And is difficult to point out who is that within that group and the restore order.
+
+And for the receiver is part of a group and therefore is different.
+
+So if I split you into two groups and then you start trading with each other.
+
+It's not really easy for me to understand the who within Group A is trading with who within Group B,
+
+and if Group A is a 2000 people and Group B is 2000 people, even more if it's 200,000 people.
+
+And what it is is a chaos is impossible. The probability of you identifying the receiver and the sender is very, very low.
+
+And this is the base of, if you want to a good a good a good hint we'll see later.
+
+That is the base of the famous, uh, Connie coin mixers.
+
+I don't know if you have heard of the word the coin mixers. Coin mixers are services or softwares that are used in order to scramble the eggs.
+
+In terms of scrambled the data, in terms of who you are sending your crypto to.
+
+Some of them also became, uh, were deemed um, uh, think illegal or terrorist from, from the US.
+
+So write it down. But you know, check. Now back to your question.
+
+Can you give me full anonymity? Send the receiver already viable in the transaction.
+
+Transaction indistinguishable from others.
+
+Can you give me an can you give me an example of a full anonymous transaction in the normal, legitimate financial system that we live in?
+
+Money laundering. Why?
+
+Why? Money laundering. My order is actually confidential.
+
+Meaning I put some money in. I don't know how much money, but, you know, I put money in a casino or in a laundromat business or in whatever.
+
+Italian restaurant. Chinese restaurant that we try to. You know. Can you give me an example?
+
+Would you like me to charge you? What about money laundering?
+
+The type of charities you draw like, I don't know, I don't know what type.
+
+For the record, I don't know what type of charities she's talking about.
+
+The student in the first row, white coat was white.
+
+No, but I mean, guys, let's, uh, you know. So how about that, right.
+
+It's not. That's not a bribe. I'm giving money inside the system.
+
+So I would say this is this is not outside. This is this is £20 that is not recorded.
+
+So these cash transactions, cash based transactions are fully anonymous transactions.
+
+So if you know. So this is the least me.
+
+Sorry sorry sorry. No, uh, digital footprint, no digital footprints exist.
+
+Here you go. This is a fully anonymous transaction. I just can't do it.
+
+Sorry, sorry, sorry. Well, why are you so shocked? Yeah. Okay. Does.
+
+This is cash? I know you guys haven't seen this in a long time, but, uh, because you're all like, Apple Wallet, and one of these is cash.
+
+And if I give some cash to somebody else and I leave, nobody knows that I've given cash.
+
+Does that pass? This is a fully anonymous transaction.
+
+And so in, in in normal finance you can have the fully anonymous transaction in cash and the central bank digital currency.
+
+One of the biggest debates is whether or not should be this one.
+
+All should be this one. But how can they have a digital presence?
+
+There are ways in which you can, uh, prevent anybody to set up a system and not tracking transactions.
+
+Exactly like cash. It's like a digital version of a digital version of cache.
+
+Correct? Coffee or gift card gives a. But by the way, those money laundering, those charities.
+
+You know, the gift cards, guys.
+
+I mean, what kind of class is this? Yes. I didn't.
+
+I have no recollection of any frogs in any dogs transactions done by my beloved students.
+
+Okay. Stop asking me about money laundering and dodgy businesses and the vouchers.
+
+Okay. But yes. Yes, in a way, yes. And then you have sender, receiver and community,
+
+which is a sophistication that I just want to finish in one minute because you have to go, uh, you have to go in terms of, uh.
+
+So this is the type of transactions then in terms of transactions approval, the gold standard is the four eyes principle,
+
+so that these two users need to, uh, look to the introduction before approving.
+
+You can expand. These are signature structuring.
+
+So my principle which is m parties must approve out of total of an authorizer.
+
+So ten out of 40 students needs to click approval for a certain type of transaction.
+
+Uh, we have two type of processes can happen off chain and on chain.
+
+The off chain is something that happens outside the chain. So we all have one wallet.
+
+We discuss our stuff outside the chain. And then you tell me, what should I do.
+
+You tell me. Yes. Make the transaction. We all I have collectively one wallet.
+
+I go and make the transaction on our behalf. Uh, then we have the on chain validation in which you say we are 40, and I have, uh.
+
+And I have. And all the 40 of you need to okay, the transaction before the transaction goes, uh, goes through.
+
+And that is recorded on the, on the, uh, on the, on the, on chain.
+
+And then we have multi-party computation of a secret key. So we have one key like I mentioned earlier.
+
+But there like this is shared among a number of people.
+
+So you may have like, you know shots. You have pieces of the key though with private key.
+
+So I take the private key, I split it into three and I gave one, two and three and only them together can actually perform a transaction.
+
+Okay. And that's pretty much it for for today.
+
+Guys, we are on the dot. Uh, thank you so much again.
+
+I know I've been squeezing you a lot. Believe me, the worst is out of the way.
+
+Next week we do Bitcoin. The following we do with you okay.
+
+And then it's going to be funnier and funnier. A foreigner from from next week.
+
+Thank you so much. And I'll see you next week.
+

@@ -1,0 +1,731 @@
+
+39698 Blockchain, Financial Applications and CybersecurityDr Francesco Pierangeli 63
+4. Individual Assignment
+39698 Blockchain, Financial Applications and CybersecurityDr Francesco Pierangeli 64
+Individual report (70%)
+3,000-word Crypto Report
+Topic: Students will examine a crypto project of their choice present in the top 100 crypto coins by
+market capitalization on CoinMarketCap as of 01 Feb 2026 11am. To conduct the analysis, students will
+employ the models and frameworks seen in class. An example of the report structure and format will be
+provided by the lecturer
+Format: 3,000-word document, no more than 10 pages. There is no penalty for using fewer words/pages.
+Any footnotes, appendices are included in the word count and page limit. Title page, table of contents,
+any bibliography are excluded from the word count and page limit
+Deadline: The crypto report needs to be submitted no later than 12.00 noon on 11 May 2026. More
+details on the submission process will be provided closer to date
+Evaluation: The assignment will be evaluated based on clarity and accuracy of the analysis. The
+assignment needs to provide a comprehensive overview of the project using the tools acquired during the
+module thus engaging with the material covered in class is crucial
+39698 Blockchain, Financial Applications and CybersecurityDr Francesco Pierangeli 65
+Individual assignment: guidance
+Students conduct a fundamental analysis of a crypto project listed in the top 100 by market cap.
+The aim is to apply scientific reasoning to assess the project’s viability and potential, employing the
+concepts, tools and frameworks covered in class
+Objective:
+Founders:
+Launch date:
+Role of the token:
+Ticker Symbol:
+Market cap/Rank:
+Price 1 year high/low:
+Number of wallets:
+Validating Nodes:
+Traded on:
+Transaction purpose:
+Blockchain type:
+Cryptography:
+Address type:
+Hash function:
+Consensus algorithm:
+Consensus keepers:
+Block size:
+Block mining time:
+Throughput:
+Monetary policy:
+Supply mechanism:
+Reward for consensus keepers:
+Supply cap:
+The first page must contain a crypto ID card containing the following information:
+39698 Blockchain, Financial Applications and CybersecurityDr Francesco Pierangeli 66
+Example: Bitcoin network crypto ID card (2022)
+Objective: Decentralized payment system
+Founders: Satoshi Nakamoto
+Launch date: January 2009
+Role of the token: Alternative currency
+Ticker Symbol: BTC
+Market cap/Rank: $ 850 billion / #1
+Price 1 year high/low: $ 28.800 / $ 68.700
+Number of wallets: 200+ million
+Validating Nodes: 10.000+ globally
+Traded on: Centralized/Decentralized exchanges
+Transaction purpose: Moving BTC
+Blockchain type: Public/Permissionless
+Cryptography: Public key, Elliptic curve (secp256k1)
+Address type: Secret-key controlled
+Hash function: SHA 256
+Consensus algorithm: Proof-of-Work
+Consensus keepers: Miners
+Block size: up to 4MB / ∼ 2000 transactions per block
+Block mining time: 10 minutes
+Throughput: 3-5 transactions per seconds
+Monetary policy: Decreasing over time
+Supply mechanism: Mining only
+Reward for consensus keepers: New BTC + TX fees
+Supply cap: ∼21 million
+39698 Blockchain, Financial Applications and CybersecurityDr Francesco Pierangeli 67
+Report structure and format
+1) Project: Summarise the white paper in simple terms. The white paper is a written proposal by the coin’s
+proponents explaining the purpose and mechanics of the project. Include the technical concepts in the appendix.
+Avoid crypto projects that do not have a white paper
+2) Purpose: Describe the token/coin functional benefit. What problems is the project aiming to solve? How is the
+project different from existing initiatives? What are the tangible benefits of using crypto in the intended
+application as opposed to a non-blockchain technology-based solution?
+3) Financial analysis: Market cap, coin supply and volume are a few of the most important stats to look at, how
+much is spent on trades involving the coin? How volatile is the price over the past year? Identify patterns
+4) Monetary policy: Clearly define the coin supply as inflationary, deflationary or stagnant. Include circulating
+supply (number of coins circulating in the market), total supply (total amount of coins in existence) and max
+supply (max number of coins that will ever exist)
+39698 Blockchain, Financial Applications and CybersecurityDr Francesco Pierangeli 68
+Report structure and format
+5) Team & Community: Number of wallets, monthly active addresses and wealth distribution. Is the list of team
+members available along with their credentials? Does the team have prior experience in the industry? What % of the
+cryptocurrency is hold by the founding team? If they hold >30% of total supply, what are they planning to do with it?
+6) Investors, partnerships & competition: Examine investors and partnerships, are they well-established entities?
+Are there synergies that can be created? (e.g. a music crypto project backed by Snoop Dogg + a large VC in the
+creative industries who has partnerships with labels like Sony Music). Identify and analyse competitors
+7) Roadmap: Is the adoption strategy outlined clearly? Is the initiatives on track with its roadmap? Do they have a
+good track record of meeting deadlines? Is the team displaying ability to complete the roadmap?
+8) Public relations and marketing: Succeeding is not all about tech. A coin’s adoption (and value) is also driven by
+publicity and sentiment. How is the company planning to gain traction? What is their public relation strategy and social
+media outreach?
+39698 Blockchain, Financial Applications and CybersecurityDr Francesco Pierangeli 69
+Useful sources
+Coinmarketcap.com: provides market information (price, coin supply, marketcap) of projects listed on
+exchanges along with info about each, including official website and team
+Official website: Legitimate projects have websites containing the white paper, a roadmap, founding team
+bios etc. There are many scams and scammers in the space, double check info and verify claims
+Community: Join the token’s Telegram, GitHub or Discord Chat Group and ask questions to fill in any
+knowledge gaps. If you’re confused by the technical jargon, ask them questions. Note that communities
+are often biased don’t believe anything you are told, do your own research
+News: Cointelegraph, CoinDesk along with traditional outlets such as FT, Economist and CNBC. Search
+for news, interviews but only focus on verifiable facts
+Social media: Online discussion forums such as Reddit, along with Twitter, Google, LinkedIn can all help
+understand the project better. A coin’s success can be largely driven by public opinion, thus social media
+can provide a glimpse into what the crowd is thinking
+
+DocViewer
+Page
+of 6
+Pages
+Assignment Remit
+
+Programme Title
+ 
+MSc Financial Technology
+
+Module Title
+ 
+Blockchain, Financial Applications and Cybersecurity
+
+Module Code
+ 
+07
+ 
+39698
+
+Assignment Title
+ 
+Assignment 2
+
+Level
+ 
+7
+
+Weighting
+ 
+70
+%
+
+Module Leader(s)
+ 
+Francesco Pierangeli
+
+Hand Out Date
+ 
+11/03/202
+6
+
+Deadline Date & Time
+ 
+11/05/202
+6
+ 
+12pm
+
+Feedback Post Date
+ 
+0
+9
+/06/202
+6
+
+Assignment Format
+ 
+Individual Assignment
+
+Assignment Length
+ 
+3000 words
+
+Submission Format
+ 
+Online
+ 
+Individual
+
+Module Learning Outcomes:
+
+Th
+is
+ 
+assignment
+ 
+is designed to assess the
+ 
+following
+ 
+module
+ 
+l
+earning outcomes
+.
+Your submission
+ 
+will be
+ 
+marked
+ 
+using the Grading Criteria given
+ 
+in the section
+below
+.
+
+LO 1.
+ 
+Critically apply blockchain and other forms of distributed ledger technology
+in finance
+
+LO 2.
+ 
+Demonstrate a deep and critical knowledge of how digital/electronic
+currencies (such as Bitcoin, Ethereum, etc.) were created and how they are used,
+borrowed and invested in, as well as their advantages over the
+conventional/paper currencies
+
+LO 3.
+ 
+Critically evaluate a wide range of cybersecurity systems and/or
+technologies that can be used and determine their relative strengths and
+weaknesses against one another
+
+LO 4.
+ 
+Examine and show critical understanding of the regulatory and social
+responsibility issues that are in a setting where cybersecurity is to be installed,
+removed or changed, and also determine the appropriate strategies that should
+be used to address the is
+sues
+
+LO5.
+ 
+Design and apply financial technology responsibly in various circumstances.
+Assignment:
+
+Individual
+ 
+a
+ssignment
+:
+ 
+3,000
+-
+word
+ 
+C
+rypto
+ 
+Report
+
+Topic:
+ 
+Students will examine a crypto project of their choice present in the top 100
+crypto coins by market capitalization on coinmarketcap.com as of
+ 
+01 Feb 202
+6
+ 
+11am
+. To
+conduct the analysis, students will employ the models and frameworks seen in class. An
+example of the report structure and format will be provided by the lecturer
+
+Format:
+ 
+3,000
+-
+word document, no more than 10 pages. There is no penalty for using
+fewer words/pages. Any footnotes, appendices are included in the word count and page
+limit. Title page, table of contents, any bibliography are excluded from the word count
+and page
+ 
+limit
+
+Deadline:
+ 
+The crypto report needs to be submitted
+ 
+no later than 12.00 noon on 11 May
+202
+6
+. More details on the submission process will be provided closer to date
+
+Evaluation:
+ 
+The assignment will be evaluated based on clarity and accuracy of the
+analysis. The assignment needs to provide a comprehensive overview of the project
+using the tools acquired during the module thus engaging with the material covered in
+class is crucial
+
+Grading Criteria
+ 
+/ Marking Rubric
+
+Your submission will be graded according to the following criteria:
+
+1. The overall presentation and quality of the assignment, including appropriate
+referencing, structure and clarity of communication. (weight: 10%)
+
+2. The analysis is thorough, comprehensive and accurate. (weight: 50%)
+
+3. The assignment uses relevant course and other material to achieve the task in
+a convincing and logical way. The argument is supported with appropriate
+evidence, resources and literature. (weight: 20%)
+
+4. Clarity and practicality of suggestions, recommendations and conclusions.
+There is a critical approach to the task that also considers implications of
+findings. (weight: 20%)
+
+See the marking rubric at the end of the remit for more information on how your work
+will be marked and graded.
+
+Ethical Use of Generative AI (GenAI)
+
+You are permitted to use
+ 
+GenAI
+ 
+to support your submission for this assessment. You
+may use it for the following activities:
+
+•
+ 
+Researching and refining your ideas
+
+•
+ 
+Information retrieval or background research
+•
+ 
+Drafting an outline to organise or summarise your thoughts
+
+•
+ 
+Refining research questions
+
+•
+ 
+Checking spelling and grammar
+
+Applying
+ 
+GenAI
+ 
+tools should be done with human oversight and control
+. Y
+ou should
+carefully review and
+ 
+use
+ 
+the result
+s
+ 
+carefully
+ 
+as
+ 
+AI can generate authoritative
+-
+sounding output that can be incorrect, incomplete,
+ 
+uncritical,
+ 
+or biased
+.
+
+You may not submit any work generated by an AI tool as your own. Where you
+include any material generated by an AI tool, it should be properly declared just like
+any other reference material. Alongside your assignment you should also
+ 
+provide
+ 
+a
+commentary
+ 
+in the Cover Sheet
+ 
+detailing how
+ 
+GenAI
+ 
+has been used to develop your
+final submission. If you have not used
+ 
+GenAI
+ 
+tools, you should clearly state so.
+
+Plagiarism, including that which results from using
+ 
+GenAI
+, is a form of academic
+misconduct that will be dealt with under the University’s Code of Practice on
+Academic Integrity
+.
+ 
+https://intranet.birmingham.ac.uk/student/academic
+-
+
+support/registry/legislation/documents/public/cohort
+-
+legislation
+-
+2025
+-
+26/cop
+-
+
+academic
+-
+integrity
+-
+25
+-
+26.pdf
+
+U
+niversity guidance on ethical use of GenAI can be found here:
+
+https://intranet.birmingham.ac.uk/as/libraryservices/asc/student
+-
+guidance
+-
+gai.aspx
+
+Further Guidance:
+
+Feedback to Students:
+
+Both Summative and Formative feedback is given to encourage students to reflect
+on their learning that feed forward into following assessment tasks. The preparation
+for all assessment tasks will be supported by formative feedback within the
+tutorials/semin
+ars. Written feedback is provided as appropriate. Please be aware to
+use a web browser and not the Canvas App as you may not be able to view all
+comments.
+
+Plagiarism:
+
+It is your responsibility to ensure that you understand correct referencing practices.
+You are expected to use appropriate references and keep carefully detailed notes of
+all your information sources, including any material downloaded from the Internet. It
+is your responsibility to ensure that you are not vulnerable to any alleged breaches of
+the assessment regulations. More information is available
+ 
+at University’s Code of
+Practice on Academic Integrity
+
+https://intranet.birmingham.ac.uk/student/academic
+-
+support/registry/ug
+-
+gt/student
+-
+
+conduct/guidance
+-
+students.aspx
+
+Wellbeing
+, Extensions and
+ 
+Extenuating Circumstances:
+
+The processes for extensions and extenuating circumstances (ECs) are to support
+students who have experienced unforeseen issues that have impacted their ability to
+engage with their studies and/or complete assessments. Students should notify
+Wellbeing of any extenuating circumstances as soon as possible via the online form,
+following the guidance provided.
+
+https://intranet.birmingham.ac.uk/student/colleges/coss/your
+-
+student
+-
+wellbeing.aspx
+
+It is important that you notify Wellbeing if you are experiencing issues that are
+impacting on your ability to submit an assignment at the time the work is due. Failure
+to do so may impact on the likelihood of your appeal being accepted should you miss
+the
+ 
+deadline for extenuating circumstances.
+
+You MUST ensure that you have submitted
+ 
+the
+ 
+correct file to the correct
+assessment submission link.
+ 
+Media files must be available at the location
+specified
+ 
+and
+ 
+viewable by
+ 
+the marker
+.
+
+I
+ncorrectly submitted work cannot be changed after the deadline
+ 
+has passed
+and
+ 
+will receive 0%.
+Marking Rubric:
+
+Note that the information below is guidance and feedback only and not a quantitative measure to calculate the grade.
+The final grade represents the overall quality of the work taking these criteria into account but is the academic judgement o
+f the
+marker(s).
+
+Criteria
+ 
+Distinction
+
+70% or more
+
+Merit
+
+60
+-
+69%
+
+Pass
+50
+-
+59%
+
+Marginal Fail
+40
+-
+49%
+
+Fail
+0
+-
+39%
+
+Criteria 1. The overall
+presentation and
+quality of the
+assignment, including
+appropriate
+referencing, structure
+and clarity of
+communication.
+(weight: 10%)
+
+An excellent standard of
+presentation that is
+lucid, well written and
+logically structured. All
+sources correctly
+referenced using
+Harvard referencing
+style.
+
+Very good standard of
+structure and
+presentation that is
+understandable, logical
+and shows a good grasp
+of Academic English.
+Some minor issues with
+referencing.
+
+A good standard of
+structure and presentation
+that is for the most part
+understandable, relevant
+and organised. Some
+issues with referencing.
+
+Elementary standard of
+structure and presentation.
+Some errors in use of
+Academic English. Missing
+or incorrect references.
+
+Lacking in apparent
+organisation or structure.
+No differentiation between
+required elements.
+Incorrect use of Academic
+English disrupting
+meaning.
+
+Criteria 2. The analysis
+is thorough,
+comprehensive and
+accurate. (weight: 50%)
+
+Excellent response. All
+elements are
+exhaustively discussed
+through a sustained,
+coherent, and
+convincing level of
+argument.
+
+Very good response. The
+question is answered by
+a clear, coherent and
+concise discussion
+overall with very good
+coverage of each
+element.
+
+Good response overall.
+The question is answered
+by an argument that is
+sufficiently detailed. Some
+elements better discussed
+than others.
+
+One required element poor
+or absent, but evidence of
+addressing the question
+elsewhere.
+
+Poor or absent response.
+No clear discussion of the
+value proposition, or why
+it is sustainable or
+innovative.
+
+Criteria 3. The
+assignment uses
+relevant course and
+other material to
+achieve the task in a
+convincing and logical
+way. The argument is
+supported with
+appropriate evidence,
+resources and
+literature. (weight:
+20%)
+
+Excellent depth of
+classic and
+contemporary reading.
+Very well
+-
+selected,
+effective, and relevant
+use of academic
+literature and other
+appropriate resources.
+
+Very good depth of
+reading and an effective,
+accurate and appropriate
+use of classic and
+contemporary academic
+literature and other
+appropriate resources.
+
+Good familiarity with basic
+literature and other
+appropriate resources.
+
+Limited use of academic
+literature or other
+appropriate resources.
+Some misunderstandings
+of the evidence presented.
+
+Poor or absent with no
+familiarity with basic
+literature and resources.
+Criteria 4. Clarity and
+practicality of
+suggestions,
+recommendations and
+conclusions. There is a
+critical approach to the
+task that also considers
+implications of findings.
+(weight: 20%)
+
+Excellent response. All
+elements are critically
+dealt and exhaustively
+addressed. Sustained,
+coherent, convincing,
+very well
+-
+organised, and
+fully supported critical
+arguments presented
+throughout.
+
+Very good level of critical
+analysis. Each element is
+answered by a clear,
+coherent and critical
+argument.
+
+Good level of critical
+analysis overall with some
+elements needing further
+development.
+
+Arguments missing or
+inadequately developed in
+one element. Sufficient
+evidence of understanding
+elsewhere.
+
+Poor or absent response
+with inadequate
+understanding concepts
+relating to the value
+proposition, sustainability,
+or innovation.
+Annotations
+

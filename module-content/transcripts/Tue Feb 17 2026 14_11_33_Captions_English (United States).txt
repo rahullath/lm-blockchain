@@ -1,0 +1,2081 @@
+[Auto-generated transcript. Edits may have been applied for clarity.]
+Oops. Check.
+
+Check. All your check. Yes. This is working. Yeah.
+
+It's working. Fantastic. Well, welcome back, guys.
+
+You made it till was this week. 4 or 5 already five on.
+
+I wish it was with all the cities where we had an extra week together instead.
+
+Unfortunately, with just a few weeks left. But believe me, there's still so much we have to go through that.
+
+I'm pretty sure you will have you all be satisfied with by the end of the of the module,
+
+because now we are really starting to see in more depth the different,
+
+uh, different blockchain ecosystems, which at the end of the day is what you want, right?
+
+Uh, after. After a long. A few weeks of.
+
+Basically understanding what's beneath for what is powering those systems.
+
+We are now going, emerging from the base of our theory into the real world.
+
+We already have seen. We already. I've seen a Bitcoin last week, and I believe that most of you at least have come out from that lecture,
+
+uh, with their knowledge improved of what is blockchain, what is Bitcoin and what it is not.
+
+Uh, we have also highlighted not just the technical features.
+
+We have literally gone through every single step in order to go from, uh, um, input of random Z1 101010101 to.
+
+For a key public key and encoding mechanism in order to ended up on the Bitcoin blockchain.
+
+And then we have also starts scouting or searching through the blockchain itself.
+
+We looked for, uh, hidden. Messages.
+
+Come on in. Although we look lo, we look for the messages.
+
+Hidden messages we look at. Uh. How fast?
+
+Oh. Not really. Not really. Uh, is the Bitcoin a blockchain?
+
+Therefore, it could be used for certain in certain for certain purposes, but may not be ideal for others.
+
+So today we are looking at. The second largest actor player in the crypto ecosystems, is also part very much part of the,
+
+uh, ethos of creating a parallel, parallel, uh, economic and financial system.
+
+This is I mean, we could literally have an entire module on Ethereum.
+
+It's a big, big chunk. I'll have a this is the start.
+
+Then we will also come back to and anchor a lot of the, uh,
+
+a lot of the initiatives and projects that we are looking over the next few weeks, we're going to anchor them back to Ethereum.
+
+So, for instance, when we are going to talk about decentralized finance or decentralized finance applications,
+
+what we'll most likely anchor most of them on the Ethereum blockchain and so on and so forth.
+
+Okay, perfect. So we look at usual.
+
+As usual. We try to place the emergence of Ethereum within a historical context because you may know everything about zero,
+
+but if you don't know where it is come from, it is useless.
+
+We'll see that the beginning of Ethereum is really, really different from the beginning on of Bitcoin.
+
+And this is already get it? We're going to give you an idea.
+
+Why are they so what they are package.
+
+They are inside the same box but they are very much two different types of projects.
+
+Then we're going to look at exactly like we have done for Bitcoin.
+
+We are going to look at beneath under the hood what is powering Ethereum.
+
+And and finally we will look touch upon smart contract token standards and forks in Etherium ecosystem again.
+
+This is just the beginning. Then we will see more and more decentralized applications.
+
+And, uh, and how do you develop those and sometimes application.
+
+In the next few weeks. But for the time being, what is important for you to understand is number one.
+
+What is Ethereum? How does the difference? Different from Bitcoin?
+
+What can you do on Ethereum that you could not be able to do on Bitcoin?
+
+All right. If you want to build up your own uh, decentralized app this is for you.
+
+This is that very uh this is a great way to start.
+
+And finally, the logic. As I mentioned, coding is a natural flow from logic.
+
+If you don't understand the logic of why you're doing certain things and what can you do and what can you not do?
+
+There is no coding skill that is going to be helpful for you.
+
+All right. So you need to have both. Good.
+
+So a brief history of Bitcoin of Bitcoin. Bitcoin is that Ethereum?
+
+I know. Many industries.
+
+They tend to have tall, big guys, strong, masterly people.
+
+This is what we got in Etherium. So this is the.
+
+Uh. One of the co-founders of YouTube.
+
+He was actually the the first proponent of Ethereum isn't the only co-founder.
+
+We'll see all the co-founders that, uh, he's, uh, his name is Vitalik Buterin.
+
+You should be able to recognize him because he is very much unforgettable when you see him, I guess.
+
+So I mean, you don't see many people like him around.
+
+There is a beautiful meme where he is he's posing with.
+
+And kind of an email. Paris of some sort, with a unicorn on top.
+
+And they with a rainbow. Uh. Uh uh, rainbow cord, which is just that is truly unforgettable.
+
+I think I'm going to pop up that for next year. I mean, despite despite appearances.
+
+Is a brilliant, brilliant mind. So he's a Russian kind of programmer programmer.
+
+He got involved first and foremost with Bitcoin since a very, very young age.
+
+He was just 17 years old and back in 2011 he co-founded the magazine The Bitcoin Magazine,
+
+which is basically a, you know, a teenager way of engaging with the ecosystem.
+
+I'll have a he already had big plans. And he also kind of very quickly realized the limitations of Bitcoin.
+
+In fact, he envisioned a platform that is able to do more than just a payment system.
+
+Remember, at its core, Bitcoin, it's an electronic payment system.
+
+So allows you to exchange. Electronic money, assuming that you take Bitcoin as a form of value exchange.
+
+All right. He wants us to go beyond the simple payment system use case.
+
+And that's why in 2013 uh, propose uh different system.
+
+Calling, calling that if you and next generation smart contract and decentralized application platform.
+
+This was circulated in 2013, but again the theme was not born in 2013.
+
+The paper was presented back then. The Ethereum network was actually announced in January 2014.
+
+Uh, the famous I don't know if you've ever been. If you have not been, please do try to attend one of the big Bitcoin conferences in Miami.
+
+It's, uh. It's pretty cool.
+
+Uh, Miami position itself since the very beginning as, uh, um, post for crypto people, sometimes in a very colorful way, like only Miami can do.
+
+But as I typically I, as I typically mentioned to people who ask me all this, Birmingham, I often say that it's been Miami of the UK.
+
+So I, I, you know, maybe in the future we will have, uh, a north uh, North European bitcoin conference in, in, in uh in Birmingham.
+
+Who knows. But but anyway point is the game created in the summer of 2014.
+
+So after there was the circulation of this white paper, um, after, uh, you know, months of reflection, feedback,
+
+improvements and whatnot, they finally went out with a, with a crowdsourcing campaign where, uh, we're able to raise $18 million.
+
+So not now. $80 million may not look much, particularly for modern standards for such an important project.
+
+But one thing that I wanted to point out is that the crowdsourcing campaign was not just any other crowdsourcing campaign.
+
+In fact, you were exchanging Bitcoin for eath, which is the currency that is adopted, but is use issued by the Ethereum blockchain.
+
+Okay. So that that is peculiar.
+
+So it's just as a normal crowdsourcing company was a very first crypto crowdsourcing campaign, crowdsourcing campaign, if you like.
+
+And the platform was finally officially launched in July 2015.
+
+So again, if you find someone who tries to, uh, tell you that you have been investing in anything since 2012.
+
+Forget about that person. All right. So what is the context of Ethereum?
+
+From the white paper. And again, probably something that you will not understand fully.
+
+What is intends to provide is a blockchain with built in,
+
+fully fledged Turing complete programming language that can be used to create contracts, contracts.
+
+Is obviously not the same. The same thing that we can think about when we think of our contract.
+
+That's why is in the brackets, uh, that can be used to encode arbitrary state transition function transition functions.
+
+What are arbitrary state transition functions?
+
+We will look into that.
+
+I know you may not of you not all of you may understand what is that allowing user to create any of the system described above,
+
+as well as many others that we have not yet demanded.
+
+So this is a visionary statement. So basically what they were simply by writing of the logic in a few lines of code.
+
+So basically what they do in my paper is ready to present is a.
+
+General purpose of. Not just the electronic payment system.
+
+Effectively, it's a machine that can.
+
+That can provide you with the possibility to run some sort of.
+
+Contracts or you know, that are encoded in the system as well.
+
+So in the system is able to run this on your behalf or without your intervention, not necessarily on your behalf.
+
+Okay. So it uses uh a blockchain to synchronize.
+
+And so the system state changes. So basically that's why you need, uh, so that basically all the transactions that happen.
+
+And the transactions that are either initiated or later on, created by smart contracts autonomously.
+
+Uh, along with a cryptocurrency which is called eath or ether Ethereum that the Ethereum crypto is not quality.
+
+You know, Ethereum is the platform, it's the blockchain. And ether or ether is the name of the actual crypto.
+
+And these crypto is used for metering and constraining execution resources costs.
+
+So while the Bitcoin black while BTC is effectively a token, a digital token traded on the Bitcoin blockchain.
+
+As represents like same. The same meaning there's no more money would do on Ethereum.
+
+Eath is not exactly the same.
+
+Does not really exactly represent the same logic in fact.
+
+You can think about Ethereum as the currency that is used on planet Ethereum, okay?
+
+Ether is the currency used for energy. That's not that's very high level is correct.
+
+But what you typically use it for is to fund.
+
+Other projects, something like found providing the necessary resources that are needed in order to do different things within the network.
+
+Being keeping the network. Keeping the network.
+
+Well. Maybe it will give you.
+
+But give me the like. How? What do you need? You know you can keep it alive by incorrectly alive, right?
+
+Can you may have incorrect transactions, is still alive, but is not.
+
+Is not secure or is not. Coherent, right?
+
+They'll keep making sure that all the all the transactions reconcile with each other.
+
+So yes, that's why it is used for that, but also to incentivize people for using the blockchain itself, exactly like Bitcoin with miners.
+
+So the platform is open source, like bitcoin, decentralized computing infrastructure to execute transactions and programs,
+
+which typically we call smart contract and therefore, um, allowing the developers to build decentralized applications.
+
+Now, you are probably familiar with centralized applications,
+
+but you may not be familiar with this centralized application where we'll look at that in a second.
+
+Before that. I mentioned already to you the crypto dangers, right?
+
+The team behind the, uh, the team behind Ethereum.
+
+Now, just to give you an on this and, you know,
+
+going more into details because now we're starting to have a better understanding and exploring a little bit more the crypto sphere.
+
+Um, obviously we have our, our favorite Vitalik over here, but we also have other people say, for instance, we have John Obi,
+
+which is this guy over here, which is the CEO of the solar software company, which is based in New York, which is called consensus Y.
+
+So you may think, okay, why why should we care about him?
+
+Well, he's the one that, apart from raising a chilling $700 million with for for his venture.
+
+He is also the the the the one that he's the first developed MetaMask, which most of you know by now or should know by now or should have by now.
+
+Okay. Uh, then Gavin Hood, which I was, uh, I had dinner with at the House of Lords a couple of months ago.
+
+Uh, he's is a British, uh, is a British computer scientist who, uh, after launching, uh,
+
+always beyond beyond being the actual author of the all the yellow paper technical paper of Ethereum.
+
+He's also, uh, the, the founder of Polkadot and Kusama.
+
+The polka dot is, you know, a multibillion dollar, uh, market cap.
+
+Crypto is among the top 20. And Kusama is kind of a chain that is used as a testbed for Polkadot.
+
+To, uh, Charles Kingston or Washington.
+
+Sorry, this is the guy who invented Cardano.
+
+Have again, one of the top ten, top ten crypto projects.
+
+And so you can see how this group of people really created the alpha of the industry.
+
+Very, very important group of people. But there are also some less, uh uh uh, less, well, equally successful, but less happy stories.
+
+So I told you the audio, for instance, is the he was the CEO of the.
+
+You still see this bubble is if he's not the CEO of CEO is I love the chairman or
+
+something of the block a very important blockchain company called the central.
+
+The central Inc is from Canada, I believe, and he also developed a software wallet a little bit like,
+
+uh, a little bit like MetaMask, which is called Jack's.
+
+I don't know if he's Jack's. He's still around. Should be still around. Uh.
+
+But the point is, he had to absolutely retire.
+
+Like Hungary was forced to exit the crypto industry due to a personal safety.
+
+As in, it was, uh, there were a few, a few, um.
+
+Attempt to his life and whatnot. Because again, if you know that these people are multimillionaires, you know that these guy again,
+
+this guy, which is not exactly a amorphous mega type of looking guy, okay.
+
+Uh, you know that he has a wallet full of eath, which is worth millions of billions of dollars.
+
+Sooner or later, someone will have will pick up, will pick him up and take it with him.
+
+With them. Right. It's not very difficult to pick him up, I suppose.
+
+I never tried, but I guess he's not very heavy.
+
+So it's a safety concern. Safety concerns is a real problem in the crypto industry particularly.
+
+Why? Because when you have a MetaMask wallet. All you need is access to that wallet.
+
+Is unlike, you know, with banks that you may go through.
+
+You know, uh, it's very difficult for you to prove your identity if you are literally pointing a gun at the guy.
+
+Uh, if you can do it by that is less, uh, plus, there are some insurance.
+
+Uh, there is insurance related to scams and one on the crypto industry.
+
+There is not such a thing. Once your fancy is gone is gone.
+
+Some very high profile acts can be lucky enough to provide, um, bounty programs for the hackers or something.
+
+So. Okay, if you ask me to call the Hundred Million, I will give you 5 million so that you may get some support from that.
+
+But other than that, no. You may think, how come this group of super smart, talented people eventually, uh.
+
+When? Different ways. Well, exactly.
+
+Like in the music industry, you have the Spice Girls being together now and then.
+
+Not anymore. You also have the same here. You have a lot of ego.
+
+You have a lot of diverging views in terms of tech.
+
+Some people are more, uh, entrepreneurial, some like Joe Lubin, some others are more tech savvy, like Gavin Wood.
+
+And they will just want they don't care much about the crypto economics behind you.
+
+They just want to create the the most advanced tech piece that they can produce.
+
+Doesn't matter the cost. And therefore I know you have uh, Vitalik, which stayed within the Ethereum, is very much the face of Ethereum itself.
+
+So now question for you guys. Do you already recognize any difference between Ethereum and Bitcoin considering the start?
+
+We know that, you know, we I, we we don't know who Satoshi Nakamoto is, but these guys got pretty famous.
+
+We know every single one of them. And we also know a lot of a lot about.
+
+And he showed one of them the prince of crypto concerns.
+
+Satoshi Nakamoto will never post for the time. Call the.
+
+Even in this post, which is not exactly a post for the time.
+
+Typically time time magazine or cover type of post.
+
+So as you can see, as you can imagine, we already have this very big difference.
+
+And there is another one. Do you see any other apparent difference?
+
+What is that? Um, did we have a.
+
+I found a crowdfunding campaign for Bitcoin. What happened to Bitcoin?
+
+What happened? Nothing. No funding.
+
+So how? How is that possible? How can you say something with no funding?
+
+Now it's worth over $1 trillion as a possible funding.
+
+What was the mechanism that would've been awarded between the coin?
+
+If you solve the puzzle, you get the key. So mining is the way in which you incentivize my the incentivize the maintainers of the network.
+
+Okay. So this is a those are very two major differences.
+
+All right. Okay. So we talk about the Ethereum as the judge is a general purpose computer.
+
+But as we have done for Bitcoin, we go down the path of trying to dissect what do we have inside Ethereum.
+
+Uh, so the different layers. So we do have some elements that Ethereum shares with other crypto currency systems such as Bitcoin.
+
+So we have the peer to peer network. What is a peer to peer network.
+
+A network of nodes. What other nodes. Computers talking to each other, spread across the globe.
+
+We have a consensus algorithm for synchronizing the state of the particular, uh, chain.
+
+In the case of Ethereum, the Ethereum was launched and run for many years.
+
+Um, proof of work. Exactly like Bitcoin. Very similar.
+
+It's not exactly the same, but very, very similar. Hash cache base consensus algorithm.
+
+So you need to find the the nonce.
+
+You need to, you know, get the hash. You can only do that by trial and error.
+
+And then you append the block, your pen, your proof of work, your pen,
+
+the block you present it to my to the network nodes validate that there is no funny business.
+
+Block is added on there on the chain of blocks. Drop down onto the next.
+
+That. But here we, uh, proof of work until 2021.
+
+And then there was a transition from proof of work flow to proof of stake.
+
+And we'll we'll see why that was the difference and why.
+
+Why would that matter to us? Then we have the use of cryptographic primitives and we will see again a lot of digital signatures and then all this.
+
+That's why we needed to know in lecture to set this stage with cryptography and be comfortable in what is a hash and what is why it is used.
+
+And then finally a native digital currency, which is ether or eath.
+
+Uh, then. On top of that.
+
+We do have a script language which is not constrained to you, just simple.
+
+True of true for true or false. We can have some programmability that we can create some smart contract with,
+
+and the currency is also is used as utility is used as fuel to put to feed into the machine which runs the, the um.
+
+Which runs the chain, including Smart Contract.
+
+Obviously you can still use it as a payment system. You can still use it as a way to.
+
+I sent you five eath. That's it. That's the transaction.
+
+Oh, I can set up a smart contract and let it run.
+
+Every time you do something, something else happens without me intervening.
+
+What do we mean? What do we mean by without us intervening?
+
+Or if eventually start to structure these?
+
+Uh, decentralized the app, uh, framework.
+
+So. In the simplest possible way.
+
+A decentralized app is a smart contract.
+
+Which communicates with a blockchain which uses a blockchain as a way to keep keeps track of who owns what.
+
+Okay. Or receiving or transmitting value.
+
+And then on top of that, we have a front end which is facing you.
+
+And how do you typically face that or experience that communication between you and.
+
+Any types of, uh, uh, any types of blockchain.
+
+We you use that? Using what? The wallet.
+
+The digital wallet. And that's why typically the wallets are, well, uh, integrated into this front end.
+
+So you have a website with a link to a wallet, as you like, whereby you can use your wallet inside that website.
+
+Exactly. Like when you typically go on the on the Tesco website, at some point you have to put in put your credit cards, okay.
+
+Details. You don't have to do that in a in a decentralized app, you have the website, you are top right.
+
+You have some sort of extension where you can use your wallet.
+
+You can use your whatever currency do you want to use behind that there is a smart contract.
+
+Behind that, the smart contract settles all the payments or wallet exchange interactions that
+
+you have with adopt with a decentralized with the decentralized app on the chain.
+
+Okay. All right, so what? How is this different?
+
+Let's let's have a look at what is the difference between the web 2.11.02.0 and what you have probably have here recently or not so recently,
+
+depending on how long have you been around web one two or web three.
+
+So the web one is obviously. Prehistory for you.
+
+So probably you were not even born when you got to the end of the ground.
+
+Parts of the internet like Google and the, um.
+
+Basically an internet whereby you can only absorb some form of information.
+
+You have nothing. You have nothing to contribute.
+
+You, you basically it's a little bit like a, an encyclopedia if you're like, is a read only static, uh, internet.
+
+Then there is the one that you have been used to since the, since we were teenagers,
+
+which is the one where the ad, if you think about it, is a social media, uh, era of the internet whereby.
+
+You. You were not paying anything because your information,
+
+your input becomes the product and therefore you have user generated content
+
+and interactivity with centralized application dominated by few companies.
+
+You create con you, you don't pay anything, but you are the one creating or supplying the content for free to large platforms.
+
+Being meta. So being Instagram, being Snapchat, being whatever you like, right?
+
+Those are very few typically American unless you come from Asia whereby you have you may have your own, uh, correspondence.
+
+But the, the, the mechanics are the same massive central, massive centralized platforms where you create the content.
+
+You don't you do not own your content, but someone else monetize the content on your behalf and pockets the profits.
+
+You may also benefit in terms of, you know, uh, visibility in terms of, uh, if you are able to,
+
+to build a very large following and then you may be able to monetize your following,
+
+but the monetization is mostly resides at the top and a centralized piece.
+
+Uh, so it's a read rights and same interactive, uh, situation.
+
+And but you don't own or trust the the third party.
+
+I find that web three is the one proposed by Ethereum or in general by crypto is a proposed new form of the internet
+
+moving from centrally owned and managed apps to those built on blockchain decentralized protocols by users.
+
+These are a final a very, very important distinction between web two or web three.
+
+Remember when web. Try to draw a parallel between the financial system and the internet.
+
+Remember. Remember when I saw your faces?
+
+A little bit shocked when I said, well, guys, I mean democratic, no democratic systems is basically the same thing.
+
+That all goes for very highly centralized systems, whereby there is a dictator or there is a whatever, uh,
+
+oligarchs, there's just a bunch of like a small group of people or could be a democracy, fully democratic.
+
+But it's always the prime minister with a few ministers that decide.
+
+Right? And they can. And the same with a banking system, centralized system.
+
+Whereby there is a central entity that can dictate whether or not your bank account is accessible or not.
+
+Basically, they can remove access from your bank account.
+
+That's why it's not your bank account is the bank account is of the account of the bank that you use that you can use.
+
+If they say if they think you are worthy of using it.
+
+Okay. In the web two is exactly the same.
+
+If you are, if you have a 10 million, if you have a you if you run a very successful YouTube channel.
+
+Now you have 10 million subscribers. If you say something that YouTube doesn't like or is against the YouTube terms a condition, what happened?
+
+You get the platform. Goodbye to your money is to you all of the more often than not, that video becomes demonetized,
+
+so you don't make any money out of the video because they don't like. So you see how web two.
+
+It's very similar to that for, I don't know, the traditional financial system.
+
+And guess what. Crypto being untied.
+
+Uh, uh, traditional financial system. But the crypto is not against capitalism or is not for communism or the other way around.
+
+Crypto goes beyond all of this goes beyond centralization.
+
+You have centralization in most systems on the planet.
+
+North Korea is centralized, the US is centralized. They certainly don't run on the same, uh, on the same, uh, um, market based, uh, uh, structure.
+
+But they are both very centralized.
+
+The crypto war goes beyond and say, hey, we are now at the point of the juncture in time whereby we are we should be the owner of our content.
+
+We should be the one in charge. We should not be intimidated, intimidated or silenced.
+
+So the platform by very large, very rich, tech heavy groups.
+
+Now. Where? Where are you? Why are you standing? Are you standing with the web?
+
+Three crowd of the web. Two crowds. Good question.
+
+Because of everything I said so far, it will push you more into the Web3 crowd.
+
+Seems more democratic, more fair against the big tech groups, against those big profit machines that are the web2, uh, groups.
+
+But at the same time, think about in in those terms, if there is no police,
+
+if there is absolutely no way which you can control or deplatform people, then you may start seeing.
+
+People that poster child pornography material.
+
+And perhaps you don't want to see a lot of that, but, uh, or other things that are absolutely atrocious.
+
+Or like, you know, people committing suicide. You want to make sure that those things that are objectively very against the the moral.
+
+So 99.9% of those people on the planet, you know, paedophiles and so on and so forth.
+
+So that's those are things that we need to, uh, have certain capabilities to either censor or try to remove.
+
+And that is where the web three sometimes all sorts.
+
+Falls short when it comes to that ability of policing or protecting.
+
+Having said that, there are ways in which those can be addressed.
+
+Not in a centralized fashion, but in a decentralized one.
+
+Right. But again, it's always a good thing for food for folks.
+
+But again, it's nothing to do with the silly, often silly conversation.
+
+Very old school, very old way of thinking whereby there are just a couple of systems like the capitalist and anti-capitalist.
+
+There is something that is probably in the news,
+
+but it's not really what what people building are actually thinking about the conversation as much as.
+
+Turning to central versus decentralized systems and who can basically deplatform you.
+
+Okay, so where the powers lies. All right.
+
+So, so far, we already have seen a few, uh, that we have covered already a few characteristics of, uh, Ethereum.
+
+Another one which is very, very important and is a very strong make it very distinct from, from Bitcoin is the culture.
+
+What do we mean by culture I so this is mostly tech stuff.
+
+Why do we talk. Are we talking about culture where culture is really really important,
+
+particularly to understand how Bitcoin and Ethereum have changed over the past ten years because those systems are new but not that new.
+
+And I'll give you a clear example. While Bitcoin, as we have said, is very much driven by the ethos of no change, 21 million Bitcoin will ever exist.
+
+That's it. Most of them are being mined every single 10th attempt to change the protocol.
+
+Needs to be number one, backward compatible. Why do we want every single type of change of the protocol to be best for backward compatibility?
+
+19. I'm guessing that when you ask a question.
+
+What was your question? You are. You said you would. It wasn't really a question, but was more like a spontaneous expression.
+
+What is back? Yes. Absolutely correct. So backward compatibility is basically somewhat some something that is related to when you create a new update.
+
+Okay. Every single new update will not, you know, not to require you to reinstall whatever you are running away.
+
+And those. That's that's been that's is in a web2 is basically non-existent because most of the time you are either nuts.
+
+Hey, there is a new updated version. Go. And if you don't want to update it, sooner or later they will tell you look, if you do not update,
+
+you will not be able to run our app anymore because those were the updates that have been put in place are not back backward compatible,
+
+meaning that previous previous uh versions will be discontinued.
+
+And this is again very much aligned with the web two ethos.
+
+If you have an iPhone from nothing from 2012 or 2015, you cannot run or you cannot use it because most of the apps you can,
+
+you can only use up to iOS as something, something or for iPhone seven.
+
+And most apps do not run any more on that particular of the particular system.
+
+So what is the only option for you is to buy a new iPhone?
+
+Aha. And why would bitcoin do not one that.
+
+Common accessibility? Yes.
+
+What do you mean, accessibility? Or prevent? Prevent losing notes along the way.
+
+Bitcoin always wanted to maximize. The number of nodes out there.
+
+And this is one way of doing, of ensuring that you don't lose notes along the way.
+
+If you make it the system that is very heavy.
+
+Tense. Tense of a tense over. Uh, medium of gigabytes, heavy and constantly updating, constantly requiring new updates while you end up doing.
+
+You are not limiting the amount of people who can run those systems.
+
+And therefore you end up limiting the number of nodes that you have running the particular chain.
+
+So compromising decentralization.
+
+So Bitcoin wants to stay still, keep the rules as they are very rigidly do not do anything that requires all the nodes to update on one,
+
+not on losing Descension reducing the centralization.
+
+While Ethereum is very much on the opposite side of the spectrum, Ethereum is like,
+
+we don't care if we all have to update, we need to go and experiment, experiment, experiment.
+
+So we are innovation driven and innovation driven ecosystem.
+
+If they if we implement something new and nodes need to update, so be.
+
+We try to keep backward backward compatibility as much as possible.
+
+Life is neat. If there is a need to update you, update. That's it. And then allow the team to be not just doing morning.
+
+It's a value exchange, like a payment system, but also to include a much more.
+
+And why the, uh, number of activities that have been built over time.
+
+I so like, uh, decentralized finance and needs, uh, you changing the changing the,
+
+the consensus mechanism from proof of work to proof of stake, so on and so forth.
+
+Some things like this. Um, so Bitcoin is super conservative.
+
+Long story short, okay.
+
+And that's why Ethereum is also being able to attract very large crowds of developers.
+
+While because developers like to experiment, developers like to break things, to change things, to improve things.
+
+Right. And those are those are things that you cannot do on Bitcoin.
+
+Bitcoin is not built for that. Ethereum is built for that.
+
+So those are the some stats as you can see.
+
+Idiom is almost 20% or represents or more about 20% of all projects in 2024.
+
+Uh, we have an increase in, uh, although we have some other chains, such as Solana, uh, that have been catching up pretty fast.
+
+But if you see in terms of the top blockchains, thereby build their interest, this is this is the latest available data.
+
+20 middle September 2025. You'll see that Ethereum is pretty much number one, both in builder interest and the monthly open source developers.
+
+Is undisputedly number one, with Solana doing well as well.
+
+And then you have base polygon, all those things uh, you know, bases the uh blockchain or Coinbase.
+
+Uh, but if you have some sort some, uh, he gave him a partial resume related chain, such as blockchain making, such as optimism on Bitcoin polygon.
+
+So those are all other ways of saying related to the team.
+
+So you can see it has been by far the number one in terms of uh,
+
+platform that builders preferred uh privilege in terms of building new, uh, decentralized apps.
+
+We mention, uh. Yes, we mentioned that Satoshi Nakamoto, nobody knows who he is.
+
+While these people, everybody and everyone in the industry knows who they are, some of them,
+
+they they know them too much, too well, to the point that they are also compromising their personal safety.
+
+And and whoa, whoa whoa.
+
+Another thing that I would like to emphasize is that we mentioned that Ethereum started with a crowd crowdsourcing campaign,
+
+this crowdsourcing campaign translated into.
+
+The first Ethereum block, which is the Genesis block.
+
+While the Bitcoin Genesis block created how many bitcoins?
+
+All right. How many bitcoins were created in the first block?
+
+50 and they went to. So I don't know Satoshi one or maybe how I don't know.
+
+Some some think is I'll play some. No, you have to tell me your pick.
+
+But. Went somewhere. Uh, and then how was anybody in Bitcoin able to accumulate their bitcoins?
+
+Mining. Mining was the only way for you to accumulate bitcoins.
+
+There was no assigned bitcoin at birth.
+
+In the idiom is not exactly the same. The first block of Ethereum created some 70 million eath.
+
+That were distributed. To who?
+
+To our friends. To the Avengers.
+
+To the. To the obviously. To the crowdsourcing investors.
+
+And so on and so forth. Right. So not exactly the same.
+
+You know, when they say the stars is not exactly the same.
+
+Well, this is very much not exactly the same. So when Bitcoin was launched, only 50 Bitcoin was were were issued as a reward for the mining service.
+
+Ethereum on the other hand, we have. For 72 million.
+
+Fremont is. Issued on the 30th of July 2015.
+
+So the 3rd of January 2009. We celebrate the first.
+
+The Bitcoin block. On the 30th of July, we celebrated the first Aetherium block.
+
+Okay. So this is clearly different. Now what do you see?
+
+Immediately from from the inception of this is the number of eath circulating.
+
+So what happened between 2015 and 2022?
+
+With a massive increase in the supply of the.
+
+And that was for many reasons for was there was mining involved.
+
+So you had more my more um issue though I, you know, a lot of, uh.
+
+A lot of rewarding, of a lot of projects and so on and so forth.
+
+Fine. But at some point. A lot of people were thinking, okay, maybe we if we continue this way, if you will,
+
+you know, it will never be, uh, as valuable as Bitcoin or something similar.
+
+Not that they wanted to, but, you know, the idea is if you continue to increase your supply,
+
+you don't really have a cap or you don't, you don't really have a way of making a plateau.
+
+At least you only have to rely on increased adoption in order to, you know, really to have an increase in price,
+
+because increased adoption means higher demand, higher demand is increase in price.
+
+But if you increase the supply by more than the demand, then you will never have capital appreciation, right?
+
+So what happening here is that they they came up with a system whereby which is which is why IAP,
+
+which is very similar to the one used in Bitcoin VIP.
+
+So this is called IP. There is a lot of fantasy here I know.
+
+Uh, so is there Ethereum Improvement Proposal number 1005?
+
+1559 in August 2021,
+
+where basically some of the developers propose a better mechanism whereby a
+
+percentage of the transaction fees are removed from circulation every time.
+
+So you pay some of this one section fee is completely taken out from the system, and therefore you will have a plateau in the amount of the supply.
+
+So for the time being, over the past 4 or 5 years, the theme supply has been constant at about 120 million.
+
+How many bitcoins are in circulation at the moment? Give or take?
+
+A little bit more. Should be around 90 million out of 21.
+
+And what will be the last. Bitcoin be mine or the last Satoshi that I start.
+
+One 4114. I mean, I don't know, be here or know I'm not be around.
+
+So you will not be able to hold me accountable for that. So you can say whatever.
+
+And then they also they transition from proof of work to proof of stake in 20th September 2022,
+
+which also means that you don't have to reward minus six,
+
+you don't have to reward minus, and the minus do not have to produce a lot of energy in order to try and prove the work to you.
+
+It means that the cost of running, uh, the cost of keeping the the chain secure.
+
+Is much lower. Therefore, you don't need to constantly issue new tokens.
+
+The price dynamic, exactly like Bitcoin is very close to the Google Trends.
+
+So the more the price goes up, the more people are interested and the more the price goes down, the less people are interested.
+
+This is very much basic. Yes. Somebody said.
+
+At some point there was a burn rate.
+
+Yes. That must mean that it's not 30% of the people decided, you know,
+
+this is this is decentralized because this is done with a structure and with a structure process.
+
+The structure process is that anybody can propose an Ethereum, uh, an Ethereum improvement proposal or I e I p and that EIP.
+
+Well, theoretically, what happens is that you start discussing something at the community level.
+
+If the thing picks up or picks the interest of the community.
+
+So you associating all the comments on one of them, you can formally present it as a improvement proposal.
+
+And then that is typically in Bitcoin and Ethereum I believe is very similar.
+
+There is so like a few a committee of uh, people that have been involved with the with the Ethereum or Bitcoin since the beginning,
+
+who kind of evaluates that based on how much support from the community there is from a particular proposal, then they assign them a number.
+
+And once that is a sign of the number, then it goes through the other stages.
+
+That means that you know they need to receive other feedback.
+
+See, the community is okay with it. Blah blah blah blah blah blah.
+
+After all the ITR is done, then is proposed in a sense of how many nodes will update based on the implementation of the new proposal,
+
+and that is after the the the that that that happens.
+
+Typically, by the time most of the community wants to go for the particular update, then becomes, uh, then becomes operational.
+
+And if if a piece of the community is not in agreement, they can fork.
+
+Exactly like Bitcoin.
+
+We believe that we should have a block as a block, which is that which is not just the four megabyte by his eighth megabyte or 16 megabyte.
+
+You know, you guys agree. Fantastic. We are going to create Bitcoin cash.
+
+And then Bitcoin. Satoshi vision is the result of a fork of Bitcoin Cash.
+
+Which because they really know what they want even bigger the blocks.
+
+That is an excellent question and not something that not many come up with.
+
+Is that clear? Perfect. Okay, so what about what we know?
+
+We know that, you know, Ethereum's number two. Uh, this is, uh, this is not updated as he was probably taken through a month ago or something.
+
+I know it now probably is 1.9. Ethereum is not 2.6.
+
+But this is what you get when you when you work in this space.
+
+Uh, so just a couple more slides and we can take a break. I just want to show you two things.
+
+Uh, number one, the components. This is how Ethereum looks under the hood.
+
+It's a bit more complex. I want to say a bit more.
+
+It's substantially more complex than Bitcoin. I'm sorry about that.
+
+I'll try to do my best. My very best in order to.
+
+To balance.
+
+As usual, those of you do not have a computer science background, and those of you may be more and more more, uh, familiar with this concept.
+
+So try to keep that balance. So what do we have here?
+
+We have the peer to peer network. All of us here in this room know what a peer to peer network is okay.
+
+And that peer to be natural is called Etherium main network, which is a bunch of nodes distributed that enable that block propagation mechanism.
+
+So they verify that all the transactions object okay. And they keep a full story of the um, of the uh, of the, of the, uh, transaction.
+
+Chain and so on and so forth. So the nodes can be visualized as computers or servers.
+
+And they are all using hashes in the same, in the same kind of tree structure that we have seen in Bitcoin.
+
+It's a little bit different, but you don't need to know. I mean that's that's uh that's okay.
+
+If you want to go into the nitty gritty, you can go there. The type of trees is a bit different, but the concept is exactly the same.
+
+That's number three. We have transactions. So those are network messages to include senders recipient and value of data payload.
+
+Then we have the consensus algorithm which is a proof of work until 2022.
+
+And then proof of stake. Number five is the consensus rules.
+
+So how to order. Basically, you can implement new rules and how new rules are validated by blocks, by transaction in transactions, in blocks.
+
+And finally this is something completely new the state machine.
+
+So they you in virtual machine or even. This is the heart, the beating heart of the Ethereum blockchain.
+
+So this is where a lot of the action actually happens.
+
+We will see what is the EVM. Each node runs using the EVM, and then the EVM coordinates with all the other events and creates one.
+
+One state of the Ethereum blockchain that is shared among those.
+
+Remember how? Remember? How do we access Bitcoin?
+
+Right. Sorry. Well, that's all right.
+
+I'm. Locked in the door.
+
+What is that? What is that? You download something?
+
+What is the download notebook? What? What? How?
+
+What? No, the ledger says that. What I mean says in all the different.
+
+What is what is called the software that allows you to connect two directly to the chain.
+
+If you want to basically set up a no. Yes. And what is that?
+
+Is Bitcoin core. What is Bitcoin core? Bitcoin core is A with a C.
+
+He's a client. It's the client that allows you to.
+
+It guys come on Bitcoin. Bitcoin core right.
+
+Bitcoin core is that by far the number one client to use in Bitcoin is a way in which you can access Bitcoin.
+
+And is that the original design. Why Bitcoin core is used by most of the nodes.
+
+Because he's that usually the original architectural design is proposed by.
+
+By Satoshi. Now recently we also have a competing Bitcoin client emerging.
+
+But that is the it is. It was done just because one was one was capturing 99.9% of the people.
+
+And therefore, and therefore one of the people that was running was was working on them on the on the Bitcoin core.
+
+Clyne's software kind of created another one.
+
+Just for purposes of balancing being saw in Ethereum and something a bit less concentrated, likely.
+
+I mean, you do have a vast majority of the nodes running on one client, which is give.
+
+But you can also have other clients here. So give is almost half of it, which is a lot, but it certainly is better than Bitcoin Core,
+
+which up to last year was 98% and this year is still 7,580%.
+
+So it's much less concentrated. So Ethereum has multiple clients promoting decentralization whereas Bitcoin relies heavily on Bitcoin core.
+
+Okie dokie. Now remember how many sites are in one Bitcoin.
+
+How many satoshis are in one Bitcoin? I'm on hundred thousand 100 million.
+
+I got a million. Yes. I knew you'd remember.
+
+100 million. SATs is equal to one Bitcoin.
+
+Oh, there are 100 million sats in one Bitcoin. Now in Ethereum, it's a bit more complicated than that.
+
+What do you mean? We know that you all know ether or ether which is the currency unit.
+
+But that currency unit can be subdivided in, uh, in 1 quintillion way.
+
+And way with the y y y y y way, as in w e I, which is one followed by 18 zeros.
+
+So there is a few. There is quite a good, uh, good amount of space, or 1 billion z one with nine zeros g way.
+
+Now, don't ask me why. I mean, I know why, but that is all for now, okay?
+
+For later. They also to make things easy to make, to make things even easier.
+
+We have two different types of names for every single type of um denomination.
+
+One is the common name. So we have the way to Babbage Lovelace to share.
+
+And then we have the scientific question. This is my, my, that, uh, it should be the other way around.
+
+So you have you have the common name, which is the weight.
+
+Uh, kilo weight. Mega weight. You go way. Micro micro ether.
+
+Milli. The ether. Ether. Kilo ether.
+
+Mega ether. This is the. So this is actually correct.
+
+This is the scientific name. Okay. So this would be equal to the sound.
+
+So I'm coming to the you which one.
+
+Both or just one. Everything. That there is no one person on this side.
+
+Because it would be diabolical to come up with this by themselves.
+
+Very easy to remember. So you start here with this one is one if it's easy for you.
+
+Okay. Then you have 1 quintillion weigh.
+
+So 1 quintillion weigh is one.
+
+Then you have 1 billion g k is one e.
+
+And then you also have the common name, the common name of those exact same measures.
+
+Um, named after very important, uh, uh, a cryptographers remember way from our first lecture.
+
+That is this way. It's not you like Satoshi.
+
+That is. That is a Satoshi as you name after Satoshi Nakamoto.
+
+Here you have the difference of your way, which is a very important one.
+
+You know this guy? Uh, theory.
+
+So. Yeah. So, you know, this guy Sambo is on the same slide as way.
+
+So you see. Yes.
+
+Sean and Lovelace and Babbage, they're all famous cryptographers. So they, uh, named after famous, uh, figures to give you an understanding of the.
+
+This is the data may not be 100% accurate.
+
+More or less it is. But I just want to give you an idea of how colloquially people talk about in terms of the aetherium.
+
+So you can have a transaction. I'm sending you nine eath, which is, I don't know, will be like 1520 K today.
+
+Uh oh. You send me 199 eath.
+
+Not the other way around. Try and bribe me, but I don't.
+
+I'm not. I cannot be bribed. Not well, I can, but after, uh.
+
+After after the exams. After the exams? Yes. Before now.
+
+Uh. So the proof of the proof of stake validator is rewarded of about 85% per year based on the capital that they put in.
+
+We will see how that works. You have the cost of transaction can be denominated in suppose or say the cost of a can be 108.
+
+Suppose and the cost of gas which we will know what is gas is 1.25 Shannon or g way.
+
+So or perhaps is is uh is um is uh presented to you in a way.
+
+So the idea what I'm trying to communicate with this sentence to you is that don't get fooled by the different units.
+
+Just learn a little bit what the units are, and then you will recognize when you are dealing with Ethereum directly.
+
+What is what is? A lot of people are like okay, hold on a second I c g where what the [INAUDIBLE] is Jesus?
+
+Would you say eth is the is the currency anything? Right? So on and so forth.
+
+Okay, guys, I think that we can take a break because you deserve it after one.
+
+Actually, you can take 1 quintillion way, uh, worth of break.
+
+I'll do that. There you go. Know what you guys.
+
+Are. About.
+
+And then. You.
+
+Have what? Whole crew. You.
+
+Ready? Come on guys.
+
+Uh, yeah, I know. I left you with 1 quintillion of weigh.
+
+But don't worry. It's going to be even more difficult from now on.
+
+So do my job. Well, I wish I could joke about it, uh, but, hey, blockchain is not for everyone, all right?
+
+But you are really good. So you don't have to worry about that.
+
+And we will go through it together as usual. Uh, okay.
+
+So, um, to us, we don't start from scratch.
+
+We already have an idea.
+
+We already had an encounter with Bitcoin, which under the hood was a little bit strange, you know, with this strange, uh, unspent transaction.
+
+Output is sort of account based. But don't worry, Ethereum is a compass.
+
+So no strange ways of, uh, needing to move and spend every single ether bitcoin that you have in your, in your, uh, on your account.
+
+So Ethereum address can be of two types.
+
+We have the normal ones which don't ask me why they are called externally own accounts.
+
+Okay. So just read that as. Um e o a.
+
+Externally your accounts nor normal accounts. And then your smart contract accounts.
+
+So pretty simple. Normal or smart contract.
+
+There is a key difference, which is I mean.
+
+Yeah. Yeah. There's a key difference in the sense that they are both.
+
+They both have a public address, but only the normal externally known account have a private key.
+
+What does it mean? If you don't have a private key or a secret key, what does and what does that entails?
+
+What you just said. You cannot do what you cannot do.
+
+What? What is that? What is the number one thing that you do? Yes. You.
+
+Your poverty. Okay. Yes.
+
+So they theoretically cannot be in sort of sign assumptions.
+
+So it is. It's not exactly true, but that is what we know.
+
+Okay. So for the time being, all we know is that we have a normal account that we,
+
+the private key and a smart contract account that has a, has it an address, a public address.
+
+But that's not correct. Now there is a special low standard mechanism, one which relaxes a bit.
+
+This limitation must which is called DRC 4337.
+
+But again let's keep it eye level here.
+
+And plus this doesn't change at the public or level is just solely for those know those speak for those who follow.
+
+DRC 4334337. So let's think about it as normal smart contract.
+
+They do not have secret keys, normal accounts.
+
+They do a secret, in fact, that somebody on account somebody comparable to that bitcoin address might normalize.
+
+Uh, but the this is the easier part.
+
+While Bitcoin uses the utx so the and the unspent transaction outputs.
+
+Ethereum just runs a normal balance, a normal account.
+
+So you send money, you receive money on your account.
+
+Good. That's the only thing that is simple.
+
+All the rest. Yep. So the account model obviously simplifies, uh, a lot of things.
+
+Um, but also makes things, uh, simplify things.
+
+So the conceptual model for makes things more difficult in terms of the practicality of it.
+
+Because there was a very good reason why Bitcoin had that unspent transaction output.
+
+What was that? Remember. He wanted everyone to just see the latest from the top of the.
+
+So that's very close. Directionally correct.
+
+With that unspent transaction output, you can very easily determine whether whether or not all the addresses involved in
+
+that particular block have the same amount of Bitcoin coming in and coming up.
+
+The total.
+
+So if, uh, 100 100 Bitcoin worth of account over Bitcoin addresses are involving transactions, you should have how many bitcoins on the other side?
+
+Hundred plus the Coinbase transaction, which is.
+
+The mining other one for the mine. You don't have to do that in Ethereum, but that's why you need to attach to the account and nonce number.
+
+Only use one. It's kind of a counter for the account.
+
+So is the transaction counter used to prevent message reply.
+
+So you can only spend at once. So 12345.
+
+So we know exactly with the particular nonce how many times how many eath you have.
+
+So you cannot spend more than blue bike and red bike.
+
+If in the nonce one you had one eath and you spend it for the blue bike.
+
+If you are trying to spend nonce nonce two with one eath, you doesn't go through because you already spent one if you nonce one correct.
+
+Okay. So this balance the amount of ether add in account empty contract code because external accounts do not have codes in their normal accounts.
+
+And then storage that again is is empty because they do not execute code.
+
+In terms of public key cryptography. Easy peasy lemon squeezy for us here, because we know a heavy thing already.
+
+There's no not much. Ethereum uses public key cryptography.
+
+We know exactly what it means and what's the likely curve.
+
+See, it could be 256K1. Very familiar.
+
+Not so much to me to before thinking this module, but after a few weeks in, this module will show you of course these guide 256K1.
+
+My friend, I have a tattoo here. And, uh.
+
+And then the only difference is that instead of s-h A25, two, five, six, we actually use ketchup.
+
+256. Why? Why you would say why there is a different hash, uh, function.
+
+The hash function that the function of the hash function is the same.
+
+What is the function of the hash function? Huh?
+
+Like to convert anything into one fixed length.
+
+String of 01010101. Correct.
+
+How long is that string? 256256.
+
+Absolutely. Now the only difference is no coercion.
+
+Two five. Six. By school contract. Um, because by the time uh.
+
+SHK two was developed in the early 2000.
+
+And was the gold standard in the early 2000, in terms of how strong that one wave function was, nobody was able to break and say shape two, five, six.
+
+Otherwise Bitcoin would not be around. But. That we created a more sophisticated version, which is the S.H. 83256.
+
+Uh, which is kind of the evolution of such a tool.
+
+The problem is that Ethereum was launched right before ACH three was finalized, and therefore among the finalist it was,
+
+there was this patch up to five seats, and they picked up two parts,
+
+but they would have picked issue three if it would have been a bit more, uh, delayed.
+
+So they basically picked the best, the best of the available as adapted a little more time.
+
+Exactly like Satoshi. Pick two of the two because was the best of time.
+
+Remember 2008 was nine versus 2000, 14 and 15.
+
+So we have a bit of a gap in between now.
+
+The way which Ethereum addresses are presented is a bit different from Bitcoin,
+
+but very similar in the sense that do not worry about the base 15 check and coding.
+
+Thanks, God. But with alphabet there is no problem with that.
+
+The Ethereum addresses are presented as hexadecimal characters and we know what XOR decimal focus on.
+
+Instead of being 64. Typically we're used to the 64 hexadecimal, which is the way in which two, five, six options are represented.
+
+Correct. These are the 60.
+
+We have 40 because effectively what we do is, is we take the it's a decimal note of the full 256,
+
+but we only take the hexadecimal of the first hundred and 60 bits.
+
+So instead of two, five,
+
+six we get 160 and we get the extra decimal that the representation of the hexadecimal oh hundred and 60 instead of two, five, six.
+
+Now, guys, do you understand why I mentioned that it's very important to do cryptography and cyber security?
+
+Because otherwise, how am I supposed to even explain to.
+
+And I honestly don't know how a lot of business schools present or teach Bitcoin or Ethereum, and they don't even explain what a hash function is.
+
+How can people even understand what the Bitcoin addresses or kingdom addresses if you don't even know within our functions?
+
+Good. So I was not cruel to you. I'm just want to want you to have a very good understanding of the space.
+
+And this will pay you well. I can, I can assure you. Uh, in this industry, people value people that know what, and I should actually go there.
+
+Otherwise, you look like a crypto bro. And no crypto bros here.
+
+Okay. Unless you make a lot of money with meme coins and you remember your lecture in that case, yes, you can make it.
+
+But anyway, point is, and you take the entire class to be equal confidence in it.
+
+So this is the way in which items are presented.
+
+And uh, yeah, the nonce is a non uh is an A is to help us identify and make sure there is no double spending involved in terms of digital wallets.
+
+You know very well some of the MetaMask right.
+
+Those are non-custodial wallets.
+
+So if you want to interact directly with the through the chain without any intermediary, you don't go down the path for Binance.
+
+Coinbase. Have one of you have your own non-custodial wallet means that you own your private key.
+
+You have access to it. Nobody can cut you out of your account.
+
+Mm. Uh, one of them is MetaMask.
+
+But as I mentioned, I don't work for MetaMask, and I'm not paid by MetaMask, so.
+
+And I send have these jokes. Libertine. Now, what is important, what can you do on top of what we have said before with MetaMask?
+
+MetaMask is really important because it's not just a wallet. But can also is also used as a remote processing procedure called RPC client.
+
+Basically is the beginning all your code all you create smart conference.
+
+So you download MetaMask, you can have. You can have visibility on your MetaMask, not just on the Ethereum main net, but also on the on the other net,
+
+the other other environments whereby you can deploy your smart contract before and test your smart contract before you deploy it on the main chip.
+
+And that's why it's very important. Um, so, yeah.
+
+So you're the main supplier customer, not the local PC node.
+
+So all these are very important for developing workflow if you want to do developers stuff.
+
+And finally, if you want to protect your software wallet what do you do?
+
+You what do you need? You need a node with wallet as well, such as Ledger or Trezor.
+
+In the past. They look like USB. USB.
+
+Uh. Pen drives. That's why the famous guy who is trying to buy the, uh, the the waste, the.
+
+What's that? The one in Wales. Who?
+
+Basically throwing the ball in his, uh, ugly wallet with $800 million worth of Bitcoin.
+
+Yay! So. Now it's time we start seeing a little bit of what are smart contract and how are they, what are the different execution layers.
+
+So again you start here. We'll see how you can create a smart contract and whatnot in the next couple of weeks.
+
+But for the time being, you starting building this framework so you know you are comfortable with the cryptography behind it.
+
+You know all everything. It works.
+
+You know that if you want to start up your toes, you understand more about how you create and code a smart contract.
+
+You start with a large, big, uh, established wallet such as MetaMask.
+
+You start downloading the different components that you need in order to deploy a particular a smart contract.
+
+And what is a smart contract? Think about it. I have an I have a very bad example.
+
+Which I think is the best way for you to understand what the smart contract is here, which is the vending machine.
+
+I know some people don't like it, I don't care.
+
+I think that's the best way for you to understand what the smart contract is, because it's at the core.
+
+The answer is a sales market. Smart contract is simply a, um, and a way for you to encode business logic.
+
+Attach that business logic to normal logic of if A, then b.
+
+The vending machine is very easy because if I, if I give you $1, just give me one soda.
+
+Okay. So that is an economic transaction that is completely automated.
+
+There is nobody there. Uh.
+
+So once deployed on the Ethereum blockchain as my contract could receive a request from.
+
+A private key. So from a normal account externally on account.
+
+Using the wallet and the. And only one, uh, based on the instructions that the the smart contract has received.
+
+So let's give you an idea, a lesson to give you a flavor or an idea of what does it mean.
+
+So because I mean, okay, I have my smart contract, but then how does the smart contract run?
+
+Okay. So that is where we have the big piece which is not in Bitcoin.
+
+But it is very important in theory which is the Ethereum beautiful machine.
+
+So the virtual machine is the environment within which.
+
+Uh, there is the execution, the transaction execution of that particular smart contract.
+
+So that code of this might come the way which the format would be.
+
+The language that you typically use. The native language of vision is called solidity.
+
+Is that coding language? But. You also have a Python related or Python inspired language you call Viper.
+
+I know Python Viper. Yeah.
+
+Anyway. But point is, is not really important because.
+
+The human virtual machine doesn't really care about what type of language do you use?
+
+Because the only thing that the ATM machine, uh, the virtual machine reads is simple.
+
+10101010. So what do you do is you code in solidity or environmental or whatever.
+
+Then you compile. I mean, basically you are you.
+
+You are the translator which translate your coding into 01010101 that is, uh, readable by the Ethereum Virtual Machine.
+
+And that is where, uh uh uh uh uh, that is where the within this Ethereum virtual machine is, where all the deployed, the contract is deployed.
+
+Now, for those of you that are more technical inclined, this is a quasi Turing complete to state machine.
+
+No need for you to go into the nitty gritty. If you want to, you can.
+
+But what is important for you to know is that number one.
+
+Uh, if you miss, uh.
+
+So when you have the deployment of a smart contract and that one contract does something which is typically transaction based on movements, okay.
+
+Same for the your normal movements as well. What are you doing is effectively updating the state.
+
+The state of the chain. So think about it as pictures.
+
+So picture one and then you have a new picture with the updated.
+
+Updated the. Uh uh uh uh, updated details.
+
+Okay. So in this sense,
+
+so the EVM Upsizing theorem state computing invalid state transitions as a result of smart contract code execution following consensus rules.
+
+If you think about it guys, Ethereum is not a database.
+
+Nothing is not a normal database is effectively a replicated state transition system.
+
+I know it's very it's very geeky, is very techie.
+
+But again, think about it as a series of instant pictures which show in that particular moment, the state of the chain.
+
+Okay. And why is it the case? Because the evil machine.
+
+Runs cold. You do have databases that runs cold, you know, do VBA on Excel at rolling on whatever, but.
+
+They always need your input. Macros.
+
+They still need for you to open Excel on one. If someone else prompts them, it doesn't work.
+
+Well, in this case, if someone, even when I'm not around, communicates with a vending machine,
+
+the vending machine will do exactly what the vending machine is supposed to do. So what do you have in each transaction on Ethereum?
+
+Those are transaction that are signed by. Um, uh, accounts with private keys, which are only externally owned accounts.
+
+The smart control accounts do not have the private key. You have the nodes, and you know what is the nonce number?
+
+Only used once. The sender address. Because you know, which is derived from the public key.
+
+And how long is this? 40.
+
+For a. Body has.
+
+All the other similar characters. So you have the sender address.
+
+The recipient address. The signature of the sender.
+
+How do you sign it? Using elliptic curve.
+
+Digital signature. A stage full of all algorithms.
+
+Algorithm. Yes. Elliptic curve. Digital signature algorithm.
+
+We are getting there, guys. Yes. Then you have, of course, the value, which I guess works.
+
+You typically see very long numbers as well because this is those are expressed in ways and one is this one.
+
+Quintillion way with 18 zeros.
+
+So don't get fooled. Gasoline. Then you. We have a little things here.
+
+Gas limit. Max priority fees. Max fee per gas.
+
+I told you is complex. But the point is here that guys, you don't have to freak out is very intuitively easy.
+
+Okay. So what is gas more or more in?
+
+More on that in a second. But so gas limit is the amount of gas that you are willing to put into your tank in order to do a certain follow.
+
+Okay. This picture that is a is a car.
+
+So I don't want to pump into this car 1,000,000l of fuel in order to do Birmingham or Manchester because it's not very far.
+
+Okay. So those are but you need some fuel in your car in order to go to Manchester.
+
+So this is the max amount of gas that you are willing to spend or share with your colleagues.
+
+If we all decide to rent a car and go to Glasgow.
+
+Okay. I don't know why you want to go to Glasgow, but with all the other cities that are around there, no offence to people from Glasgow.
+
+But point is, if you want to go to London from Birmingham to lock, then you have the max priority thing,
+
+which is the simple to pay to validators to prioritize your inclusion in the transaction.
+
+This is something that even you also that Bitcoin is something that you can dip the miners use case validators.
+
+Then we will have the uh max set fee per gas, which is the total amount that you are willing to spend for the fee.
+
+Plus the tip is then how much am I spending for this transaction overall?
+
+And then some are actual some actual data. So what is gas?
+
+Every. Because we have. Well, every operation doesn't matter if it's a transaction or if A is my contract the one you need.
+
+You need the, uh. You need the system to process it.
+
+You need basically energy.
+
+So it's computationally expensive to process it, and therefore the gas is the unit of computation used by the Ethereum Virtual Machine.
+
+That's. So if you want to do if you're a smart contract, triggers 27,000 operations or transactions is different than a vending machine.
+
+It's a bit more complex and therefore requires you to buy more gas because you will need more fuel to fuel
+
+the machine which is there even to make the machine work to make to allow the machine to execute the.
+
+It's kind of prepaying for your trip. Uh.
+
+Okay. Uh, so the gas cost is the number of units of gas required to perform an operation.
+
+So exactly like fuel. So you have a one liter of fuel today.
+
+It's costing £1, £1.5.
+
+Okay. Pass by Tesco fuel station.
+
+And you know the price. Same with the gas cost. And the gas price is the sum of the base fee, which is typically used to be paid to the system.
+
+But now the used to be paid to the miners but now is burn.
+
+And the priority fee that goes to the validator. So higher priority fees will allow you to faster increase.
+
+Just to give you an idea here of an example, because I think it's very therian.
+
+So basically just a basic transaction between two normal accounts.
+
+So I want to say, uh, I want to send one ether to one of you guys.
+
+Okay. So this will cost us 21,000 gas units.
+
+So we set our gas limit here. Gas limit is going to be 25,000 units.
+
+Assuming. Let's assume or needs to be at least 2520 1000.
+
+Okay, if it's less than 25 1000, the transaction will not go through.
+
+Now let's assume that in one block we have a certain amount of gas units that can be fed exactly like inside the tank.
+
+You have a certain number of meters that go inside the tank, and that is 60 million.
+
+That means that assuming we just have simple transactions, we have around 2800 simple transaction that we fit into a single block.
+
+Is that clear there? The mechanism for each block is like an.
+
+Tent fuel is like a tent. Where you pump fuel.
+
+You have a certain amount of liters that you can put into that.
+
+And that thing is going to last through for a certain amount of months.
+
+So inside that basically here the IBM is telling you I can own, I can only go as far as processing 2800 simple transactions.
+
+But in order for me to do that, you have to pay. You have to allow me to.
+
+You have to give me the fuel in order to process that. Okay.
+
+And don't worry guys. MetaMask or Block Maker, whatever.
+
+Offer gas station services so you can just stop and understand what's going on.
+
+And then you can and go to the MetaMask gas station service.
+
+They're typically not dangerous places to go. And yes. You can buy.
+
+Me something. You want me? Is there anything like that?
+
+Yeah, yeah, very much so. Because as I mentioned, smart contracts can trigger multiple transactions.
+
+You give you a super simple, simple example. Hey, I can set up a smart contract, say every time you give me one.
+
+He said 0.2 to him.
+
+Said 0.7 to him. Send 0.0101 to her.
+
+Sorry. Uh, it's saying I'm more generous with that.
+
+Let's say the, uh, and then send another one to another smart contract,
+
+and then let's work under this program to do every time receives another like 0.1 e to do A, B, and C.
+
+So basically you have one instruction which, which uh, which creates a cascading effect in terms of them.
+
+Now the number of transactions that uh, there are from the.
+
+And we will see more clearly that in a second. Uh, so, uh, yeah.
+
+So this is showing you.
+
+So here we are, assuming that each block can use up to 60 million, can accommodate up to 60 million gas units, and every gas unit costs you money.
+
+Okay. So you buy exactly like petrol cost you money at the gas station.
+
+You go and buy patrol for £1.5 per liter.
+
+You need to go and buy and you put gas in your, your transactions in order to make sure that that one section is executed.
+
+So this is the average gas price and the average gas limit per block.
+
+So this is how much gas is costing you or cost you in the past.
+
+And this is how much. You can fit into one block.
+
+As you can see, there have been spikes in the price of gas exactly like to be passing in the price of gas on email or on patrol in the UK.
+
+Mostly we have an increase in gas price during 2022 without, you know, thinking about the NFT bubble.
+
+We did the decentralized finance proposal proposal for the first time.
+
+So but you see, over time, the costs of transacting on Ethereum kind of went down.
+
+And at the same time, the amount of transactions or the amount of gas that can be fed into one block has been going up.
+
+What does it mean that those two trends together are basically telling us one story?
+
+Transacting on Ethereum is becoming more cheaper and faster.
+
+Because there is more transactions in 51 blocks and the cost of gas is being going down.
+
+I think these are just a simple comparison between the.
+
+So this is just a, um, a comparison between a scenario whereby the first transaction goes through,
+
+but the second transaction fails because, you know, you spend nonsense on the one, then you spend on some.
+
+The two is one. If you still have enough money, then the second transaction goes, if you don't have enough money, that's the second one.
+
+Blocks and things go by. The red line is just what I mentioned earlier.
+
+This is how you can think of the.
+
+Think about the transition of the state. So from state to state, one to state two or state one to state crime.
+
+All day. And as you. As you are. Sure.
+
+You asked me the question earlier. What are the type of actually conveyed to be that so you can have no other option?
+
+So updating the state means a user sends each one of the balance.
+
+So you are. But then the balance is decreased and the receiver balance is increased normal.
+
+Then you have a smart of storage. What does it mean that inside one small country.
+
+Then you have to start to slowly. He too, that a smart contract is a contract which in itself can creates another ledger on top of it in.
+
+Why? Because inside that smart contract. You may be here.
+
+We may be an NFT collection. We can be a D5 protocol, but basically assuming it's an NFT collection.
+
+The smart contract is basically one of the pieces of a pitcher's, right.
+
+You have under pitchers. Those under pitchers, uh, all score is not correct.
+
+But follow my logic because we will see that later.
+
+But when I see contracts inside that contract, how many tokens do we have?
+
+One on one of the token because one token for each picture.
+
+It is. Inside this contract, there are ten people who exchange their own at fees for another, effectively in one change of state of the contract.
+
+We have ten transactions just just inside this amnesty contract.
+
+Aha! So you see how this is not just a simple setting or a ceremony.
+
+And this is happening on behalf. Same with the DeFi protocols.
+
+The DeFi protocol is a protocol with allows you to do currency pairs for changing one priority for another.
+
+Can you imagine how many transactions are there? Thousands.
+
+That's why state of change. That is a change of state.
+
+And then you can also have more like, uh, even more complicated ones.
+
+You will have to convert documents.
+
+Deployment of multiple smart contract Bro, you have a 1000 different, uh, transactions happening all the same time.
+
+Good. So it's a monetary policy. Monetary policy.
+
+We know what is the monetary policy in bitcoin right.
+
+We have we are looking to that modify the policy for for for Bitcoin is quite pretty simple.
+
+It's up to 2108. So we have we start from 15.
+
+Until 21 million, and the only way in which bitcoins are created is by mining.
+
+And we started with 50 bitcoins every, um.
+
+How many? How many? Typically. How long does it take to for bitcoin mining?
+
+You block ten minutes or every ten minutes.
+
+We have 50 bitcoins created and then every 210,000 blocks, or roughly about every four years, we have just 50 of them, five of so on and so forth.
+
+I think now is three point something like 3.1. All the way to 21 and you theorem.
+
+We know already that we didn't start at zero. We start at 70, uh, 72 million.
+
+But Ethereum doesn't really have a policy of fixed supply.
+
+They the issuance are just based on the month of the network security.
+
+If the network requires more eath, more fees will be created.
+
+If the network and can be fine with less will be okay.
+
+One of the proposals that have been passed in August 2021 allows this fee burn mechanism,
+
+which means that the portion of the transaction fees taken out of the circulation.
+
+So burning means that you take out of circulation a certain amount of code, meaning they don't burn them.
+
+Actually, you fire, but they pack them into, uh, inactive addresses, especially, especially, uh, created for that purpose.
+
+And that is obviously creating a deflationary ecosystem.
+
+That's why you see that over time, the number of.
+
+Eath in circulation. Flatten. Okay.
+
+That's the result of the VIP.
+
+One, five, five, nine and all one, one, one.
+
+And finally, also the transition between proof of work and proof of stake, whereby you all will see that in a second.
+
+So you you may ask yourself, is that clear how burning documents.
+
+So there is a system fee and the key for thereby leaving the system B that the moment will the, uh, burning mechanism in place.
+
+We'll be back when we come. The that part of the fee will disappear.
+
+He may not be forever. This was implemented in 2021.
+
+It may be because he is very much a flexible system.
+
+It's not like Bitcoin monolithic. It could be that in five, six, ten years they will remove that firm,
+
+that of burning the feedback mechanism and then will continue to inflate the supply.
+
+We don't know. This is very important in a while. Bitcoin is very much kind of predictable.
+
+Ethereum is very dynamic. Um.
+
+And therefore you have, uh, the burning mechanism making mechanism takes away and part of the fee.
+
+The system fee. And one of the smartphone trucks or the decentralized apps that we consume mostly lately.
+
+We are Uniswap, which is a decentralized. And what this is what everyone needs.
+
+This was this is from last year. Uh, this is generated by, uh, Uniswap and one each looking for, um, decentralized exchanges where you trade.
+
+They do a lot of trading and therefore they burn a lot of fees.
+
+So they burn a lot of central level fees, system fees.
+
+Then you have MetaMask, which we all know by now along with a number of other not.
+
+So this is one of the top ten Ethereum brokers over time.
+
+Again, most of them are either stablecoins or one inch MetaMask.
+
+OpenSea, the famous NFT marketplace.
+
+I knew of that project for most of them anyway.
+
+Uniswap and Usdc you circle okay, stablecoins.
+
+As expected, those who create more transactions are also those that create more firm.
+
+Finally. And then we can take a break. Yes.
+
+Two things that are very important to you. Number one is the transition from proof of work to purchasing.
+
+And what's the other one? Oh. That's all. That's all you want?
+
+Because it's just a summary of everything that we have that we have said so far in terms of Bitcoin versus if you saw two slides.
+
+So. The. What is the difference between us with them for the first seven years?
+
+And if you read the theorem, run on a proof of work mechanism.
+
+The proof of work is example very similar to the one used by Bitcoin.
+
+The one that we use Bitcoin was based on the ash cache.
+
+You know the hash cache. This is called ether heath patch.
+
+Again great variety and great fantasy.
+
+Uh was I exactly the same but was the same typology.
+
+So you needed to get gas and nonce and blah blah blah.
+
+Then in December 2020, they they created the Beacon Chain, which was a separate blockchain here, parallel to the main net.
+
+All right. And then at some point it's in September 2022.
+
+They were able to move all the transaction history.
+
+Of Ethereum from. Well, basically merging this beacon chain with the with the new with the old proof of
+
+work one and therefore switching officially from proof of work to proof of stake.
+
+Now that all the all the proof of work.
+
+This is the picture of the the old proof of work had similar issues that the proof of work on Bitcoin has still today.
+
+So proof of work in the theorem was a very concentrated, although less consensus and present than Bitcoin, exactly like the client.
+
+The current is less concentrated, is less country.
+
+So a lot of Bitcoin has to say that deal is more concentrated on Bitcoin, but not of aetherium.
+
+Enthusiasm. Well, I don't really think so.
+
+Uh, particularly now with the fact that Eum is super green in the sense that proof of stake is 99.9% greener than the proof of work.
+
+So, you know, like 20% better is 99.9%.
+
+Ethereum uses 1% of the energy that YouTube uses most of the time.
+
+Uh, but yeah, it's the same problem with concentration in proof of work was also present in the in, in, uh, packaging.
+
+Now, how does all this proof of stake works?
+
+Because we know our proof of work. What's your minus your in the.
+
+We can solve the puzzle. They need to solve the puzzle.
+
+They need to burn. A lot of computational power.
+
+And only after that, they can attach the proof of work and validate the block that they are trying to add to the check form.
+
+All those proof of stake work work is completely different.
+
+You don't have miners, you have validators. In order to be a validator, you need to log or stake effectively just a log.
+
+A certain amount of eat into the night. That is, that is basically showing that you have something at stake.
+
+If you are than me, you're not worth all. Eat.
+
+Locked into the system. While you perform the duty of checking that everything is fine and validating blocks.
+
+If you make a mistake. He's not just, uh, you.
+
+You do have your own 10 million at stake.
+
+Meaning that if you make. If you make a mistake that you that 3 million possibly will go to zero.
+
+Because if you make a mistake, the entire proposition of having a decentralized system collapses.
+
+And you may go from aetherium being value of ETH being valued at £2000 to £100 or whatever.
+
+So you stake, you lock your a certain amount, you participate in the consensus, so you check that everything is fine and then you in a in a new.
+
+And then once you have done it, you do your job well. You are compensated with a.
+
+Obviously the reward is based on how much money you put in. It's I think it's typically for 4 to 7%.
+
+So if you put in, uh, whatever, ten, if you put in under recovery underneath you will receive five of every year or something like that.
+
+So how do you become a validator?
+
+Well, you can become a validator by depositing around 32 E, which is about 60, and today's was $77,000 more for me into a contract.
+
+And you also need to run three pieces of software. So the execution by the consensus find the money that the software.
+
+Now I know that in this course everyone has plenty to eat, to use and spare for becoming a validator.
+
+But even for those of you, I'm sorry, very poor people that do not have 70 or $80,000 worth of IDs to spare.
+
+Do not despair. You still have a choice.
+
+You still have a chance to contributing well, to enjoy the rewards of validators by joining what is called a staking pool.
+
+Now, I was thinking pool is an interesting business because it's obvious that you can also set up very easily.
+
+You can make money. Basically say that in this course.
+
+But we don't have enough. We don't see every.
+
+Every single one of you doesn't have 32 people, but every single one of you has at least one.
+
+What I can tell you, these guys. Do not worry. Give your ease to me.
+
+And I will be running all the client consensus validator software solution client holding your resources together.
+
+Give that giving them to me. We can create a pool state enough to create a validator.
+
+And then obviously I receive when I receive that award.
+
+I. I take a little fee for myself and I share the rest with you.
+
+You don't have to do anything. Can just sit home and watch Netflix.
+
+Okay so here is how you do. So you stake one by the positioning them to the node.
+
+And then you uh, you are eventually chosen to validate, uh, the blocks you created.
+
+You validate the blocks, and then you get the rewards.
+
+So Ethereum Pro reduces energy consumption by 99%.
+
+And, uh, one, uh, in general, here is much, much faster than the Bitcoin producing blocks.
+
+One preform takes about ten minutes to produce a block.
+
+Ethereum takes around uh 12 seconds to produce the same block.
+
+Okay. And in terms of confirmation time basically here confirmation because you know that those are uh.
+
+This those systems, you know, the final while when you see on your bank account £1,000 is fine.
+
+That's it. We know for sure that that's the case with Bitcoin or Ethereum.
+
+It could be that at some point this miner is fast enough and strong enough.
+
+You may have eventually, or at least in the in the short leg.
+
+In the very short run, you may have multiple miners that at the same time or multiple validations at the same time.
+
+What are able to assemble blocks so you really don't know?
+
+Which one is going to be the official, uh, the official longest chain in the long run.
+
+So that's why typically for we will see that later in the, in the module.
+
+We we don't typically are comfortable setting a transaction on a blockchain unless there are at
+
+least a few blocks that have been built on top of the block where our transaction is included.
+
+Just by it's just about being on the safe side. So in Bitcoin this is typically takes 60 minutes.
+
+Because these six confirmation we want to make sure that at least if our transaction is here there are six blocks that are be created or after that.
+
+And that's why I can be relatively short in my block in my section is this is not just
+
+the last block that can be easily replaced by a new one by is being actually built upon.
+
+And this the chain is sufficiently long. Obviously 60 minutes means that you cannot buy a coffee with bitcoin because the guys don't
+
+want to wait the 60 minute until checking that your that your transaction is usually,
+
+you know, in, in um in Etherium the confirmation you need around 40 confirmation which is about me so it's much faster.
+
+Okie dokie. This is just to show you that a lot of that over time, you have more and more people staking their eath,
+
+and the higher is the amount of stakes or the amount of each stake in the system,
+
+the higher is the secure, because more and more money is at stake in case things go wrong.
+
+And that is basically the differences between the Bitcoin and Ethereum that we have.
+
+We have uh, we have discussed all these transaction side addresses, block size, mining time, the assumption and one.
+
+Okay. So take two minutes break and then I will finish finish it off in uh over the next uh, 20, 24 minutes or so.
+
+Nine and a half an hour. So take ten minutes break.
+
+Over your questions. Give all the credit. Yes, of course I can see the love of from your from your colleagues states.
+
+So. Again you say that it's not.
+
+Going to work. Is that correct?
+
+Yes. So what you do is much more practical.
+
+Yes. And we will, I will I'll show you exactly an example here of, uh, the fork of Ethereum Classic.
+
+They didn't they didn't they didn't split all the over the amount.
+
+The. How big is the size of the block? They split over reversing the transaction, which is completely unspeakable for people in the United States.
+
+Are you? I'll show you. The intention was to achieve the target.
+
+No, no, it's not to do with the. It's a principle. It's a philosophy. It's a philosophical principle.
+
+Well, I'll show you that for you. Good question, good question.
+
+I.
+

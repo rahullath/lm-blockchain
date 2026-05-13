@@ -1,0 +1,2417 @@
+[Auto-generated transcript. Edits may have been applied for clarity.]
+All right, guys. Ready for Bitcoin.
+
+Of course you are. Why? Because you have been waiting very patiently.
+
+For three weeks after we compose and put together every single component of network.
+
+Uh, of all P2P networks, we discussed the curve cryptography of it.
+
+We discussed the cyber security aspect.
+
+We even started to look into the key generation way and the, um, and the custody aspect with the wallets, digital activity, different type of wallets.
+
+And by the way, I texted our friends and we, uh,
+
+so we will probably get an answer soon in terms of when they will come and set up a digital wallet for you.
+
+As soon as soon as as soon as I get a reply. I will keep you posted live.
+
+And uh, so what we're going to do today is going to provide.
+
+I am going to provide you a brief history of Bitcoin just just because this way we are all on the same page.
+
+We already touched upon that. But today we are going to go a little bit in the deeper.
+
+Um I am going to tell you who do you think who do I think is Satoshi Nakamoto?
+
+This is not confirmed. This is just pure speculation.
+
+But that I will give you my best guess.
+
+Okay, I promise. Now you can tell me the same.
+
+You can do the same at the end of this module and say, hey, by the way, for just what you just told us in week four is rubbish.
+
+I think it's this guy or this, or this woman or this group of people.
+
+I don't know, but at least I'll give you my my $0.02.
+
+And then we we'll dive deep into the Bitcoin ecosystem.
+
+So we'll look at finally, finally how the public key and private key then are transform into addresses Bitcoin addresses live bitcoin addresses.
+
+We will also go into the chain today.
+
+And we will look into different blocks and we will look into different transactions.
+
+Okay. And there will be some secret messages embedded in those blocks.
+
+And we will go. Exactly. We will look into exactly where they are hidden.
+
+You will also do this. You will also find I have to find something yourself.
+
+So get ready to, you know, get a little bit of a and so on today.
+
+Finally, we will close up with talking about consensus mining and the incentives that Bitcoin, the Bitcoin system provides uh, to participants.
+
+Why? What guys remember why incentives are really important.
+
+In a permissionless. System.
+
+It's like people do the right thing. Why do we want people to do the right thing?
+
+Everything is in order. And, you know, like if they're just great, it's like because you you trust the system.
+
+Yes, trust is very important. But how do you create trust in a system?
+
+Who who who who owns Bitcoin? No.
+
+Nobody. Yeah. So this system is set up in a way that is open to everyone who wants to access.
+
+Therefore, why is there any bitcoin uh, LCD or Bitcoin Inc or Bitcoin something which pays somebody to maintain the system or who participate to it.
+
+So are you trying to tell me that if I lose my private key, I cannot call anyone?
+
+Yes. There must be a bitcoin it supports now.
+
+Okay, good. So you were not fully asleep for the past three weeks?
+
+That's good to know. Yes. And therefore it's very important to have incentives some baked into the system.
+
+Because without incentives for people to participate into this permission open system, there will not be any Bitcoin.
+
+You need to set up incentives that are provided that are that are advantageous for people to participate.
+
+Otherwise, there is nobody who is on payroll on Bitcoin payroll.
+
+Pay for Bitcoin doesn't have any payroll doesn't have any.
+
+Anyone behind if not their participants.
+
+Okay, so, uh, we know that there are three very important questions that need to be answered in order to justify the creation of digital,
+
+uh, over, uh, representation of digital money. This big question is, is this digital money in question authentic or can be easily fake?
+
+Reproduce? Can digital money only be spent once that the double spending problem.
+
+Remember the blue bike, the red bike? How is ownership proved.
+
+And we know that how? Digital signature, you see.
+
+I mean, were you able to divide those questions before the week one, two and three?
+
+No. So we we see that this is actually and we're not wasting our time, only partially wasting our time.
+
+Okay. So on that. So in this case, in this scenario, uh, what is the Bitcoin uh network really doing is mostly currency issuance.
+
+So it's creating digital money settlement transactions and validation of those transactions, making sure that those transactions are secure.
+
+And. Jen. Okay.
+
+Exactly what you were mentioning earlier. Uh, we know that the Bitcoin, uh, protocol is pretty much based on four key innovations.
+
+Uh, the first and foremost is very much it is disciplinary. That's why it was a bit difficult, particularly for academia,
+
+to put Bitcoin into one basket because of course is finance of course is money, of course is, uh, economics.
+
+But it's also software is also cryptography. It's also computer science.
+
+So it's also philosophy, game theory.
+
+All those uh, disciplines kind of merge into one, uh, initiative, which is Bitcoin.
+
+And we have those four key innovations that are, number one, a protocol.
+
+What is a protocol? We know that is an open network of nodes.
+
+So a decentralized peer to peer network, what does it mean to peer that each node can freely communicate with each other.
+
+Why the communication is important. For too many reasons.
+
+Number one, if you are setting off a note today, what do you do?
+
+The first thing you do is to ask. Another node.
+
+For what? The full serial transactions.
+
+Exactly. And you can clearly, you know, you can only do that if it's P2P.
+
+And obviously there are dedicated nodes that are more, uh, appropriate for that.
+
+But anyway, there are a number set of nodes that are really good for helping you setting up a new node.
+
+Number two a public transaction ledger. So that's the chain of blocks.
+
+Number three, a set of rules for independent transaction validation,
+
+currency issuance and agreement on the state of the ledger, which is exactly the incentives that we mentioned there.
+
+Okay. And finally, a mechanism for the creation of new valid blocks.
+
+Clearly creating new blocks and appending those few blocks on the chain of blocks is fundamental, because just that,
+
+that's the way in which Bitcoin move moves forward and transaction can actually be securely, uh, approved.
+
+And therefore who valid? Who creates those blocks that are miners?
+
+They are very important. They are very important aspect of the network and we will see what is compensating them.
+
+Okay. So we all know that if somebody is telling you that he has bought Bitcoin in 2007, 2008 is either stupid or is a lie a dirty liar.
+
+Okay. Because Bitcoin did not start until the 3rd of January, 1919 was 2009, the 3rd of January 2009.
+
+So. But before that, in October 2008, we have the paper that emerged and where that paper emerged.
+
+That paper was published on a superstar top high quality journal, academic Journal on nature, or the Journal of Finance.
+
+That is, like all review by those cross academics who are always trying to shut down for different new, innovative ideas with their peer reviews.
+
+No. What did he emerge? Sorry.
+
+Yeah. What was posted the first time? In here on this obscure little known cryptography mailing list.
+
+Call method dot dot com. Would you believe that?
+
+So he. And this is exactly the message from these these Satoshi.
+
+On the on Friday 31st October 2008.
+
+I've been working on a new electronic system that's fully peer to peer with no trusted third party.
+
+So this is was basically like a block. Okay. It was a mailing list.
+
+So people were sending each other emails and everyone to everyone would receive them on things that they're working on randomly.
+
+And this guy has been working on a can electronic cash system.
+
+Okay. That's interesting. Fully peer to peer.
+
+We know what peer to peer means. We know trusted third party.
+
+And we also know that no trust don't talk.
+
+No, no, no need for a trusted third party means the paper is available here, which is the one that you are going to, uh.
+
+Read for the seminar next week. And I also think I uploaded a Gen Z friendly version of a.
+
+It's very fun. Uh, because, uh, honestly, guys, I'm pretty sure you will not be able to understand.
+
+80% of it, okay. Because it's very technical.
+
+It's not written in a way that is accessible to students. Even I would struggle to work while reading the entire thing.
+
+Okay, but that's why I put like aside the Gen Z version of it.
+
+So the main properties of these Bitcoin, uh, these electronic system called bitcoin, uh, double spending is prevented.
+
+No meat, which means no meat means no need for a.
+
+And what? What would be that to a party typically in normal financial systems.
+
+They say the central bank. So no need for a central bank.
+
+No. No mint. Nobody can issue money and will.
+
+Participant can be anonymous. Okay. And they can.
+
+And they can prove their identity with that digital signature.
+
+New coins are made from hash bash style proof of work.
+
+We know what is a hash now? Now as a hash.
+
+Hash cache style proof of work? Not yet, but at least we know the first one.
+
+You'll see where we'll get by the end of this lecture to understand the rest.
+
+But for the time being, at least, we are able to understand one, two, three and four and half of the four.
+
+Not bad for three weeks. Why? Not bad for three weeks.
+
+Good. So we know you know that there is our friend here, Dorian Nakamoto, which is not really a Nakamoto, but I definitely love this meme.
+
+That's a breaking news. Bitcoin CEO, which of course doesn't exist to increase prices.
+
+I'm not really sure what that means, but um, Bitcoin in our hand is forced.
+
+But yes. So the Bitcoin network you know it launched it on the 3rd of January 2009.
+
+Satoshi Nakamoto guys disappeared completely in April 2011.
+
+So just three, not even three years after. Uh, the the the surface of the the the three years, uh, was a three years.
+
+Three years. About two and a half. Yeah. Sorry. Not even able to count anymore.
+
+So two and a half years following the publication of the white paper.
+
+In October 2008. And okay, so you have the kind of the creator defunded the proponent leading this project to who?
+
+For a bunch of weirdos,
+
+for a bunch of very strange cryptographers and programmers that most of them were very much into the anarchist movements or cryptopunks.
+
+There were various distrust, distrustful and suspect, and very much untidy establishment.
+
+They wanted to make sure that you and all of us would be freed from, uh, but we are economically free,
+
+not dependent on any third party, not dependent on the government, and so on and so forth.
+
+So we have a bunch of those, uh, a bunch of those, uh, group of volunteers.
+
+Those were all volunteers. Okay. And by the way, from April to 2011 for, uh, forward, we had no trace of Nakamoto.
+
+So if somebody the same guy who is telling you that he or she or they bought Bitcoin back in 2005 or 2006,
+
+is also telling you that he or she or they has the what the Satoshi Nakamoto WhatsApp probably is not the right person to talk to.
+
+Okay, so there are a number of those. So there is one, which is Gavin Andresen, which is they call the call, the co-founder of the Bitcoin Foundation.
+
+He's one of those that frequently exchanged emails with Satoshi Nakamoto is the one that took over Satoshi Nakamoto first.
+
+Okay. Uh, and then at some point you diverge and, uh, moved on and kind of, uh, uh, moved away from the Bitcoin community.
+
+And then we have, we have Peter Will, which is us as a, which is a one who implemented a very important,
+
+uh, uh, reform within the Bitcoin system called SegWit.
+
+So segregation witness why don't what is it. So technical stuff.
+
+But the point is, is again, another co-founder of a lot of organizations that were supporting Bitcoin.
+
+Then we have Vladimir Wonderland, which I believe for almost ten years was the main.
+
+From 2013 to 2023 was the main the developers uh, Bitcoin.
+
+Uh, the Bitcoin founder information man, a member and one of the main, uh, developers behind Bitcoin Core.
+
+What is Bitcoin core? More on it on an inner circle.
+
+Okay. Don't worry. We'll get to that.
+
+But I mean, uh, he was uh, I think he was paid by MIT at MIT for just working on Bitcoin on an open source project.
+
+Okay. Then we have Adam back, which is a crypto cryptographer, very famous cryptographer, crypto punk.
+
+Uh, he's the founder of cash is like, you know, he's very much a tech person, and, uh, uh, and, uh,
+
+and then Luca Dash here as well, another very important developer and member of the community.
+
+And finally we have Hal Finley. Finley. So this guy over here.
+
+Is very important because apart from being an excellent cryptographer, a very famous American.
+
+So, uh, most of them are either British or American, by the way.
+
+But, uh, with some, you know, Vladimir Putin is Dutch, so on and so forth.
+
+But, uh. How?
+
+Excellent, brilliant, brilliant, brilliant cryptographer. Uh, very much in the cyberpunk movement.
+
+He's the first one who received Bitcoin in the first place.
+
+Now. I told you that I was going to give you my favorite guest in terms of who is Satoshi Nakamoto, I think is how.
+
+The reason why I'm saying that is, of course, is the first one to receive Bitcoin.
+
+That goes without saying it's a big, strong proof. He has been in touch with Satoshi multiple times and crucially, he.
+
+Unfortunately, he died in 2014. Of cancer.
+
+So. And there is also a very strong popular theory, uh, which basically says,
+
+I don't know if there is anyone here who reads Japanese, uh, any Japanese speaker now.
+
+Okay. So popular theory within crypto is that the name Satoshi Nakamoto can be transformed in a Japanese language.
+
+And this is how you transform the, uh, the the language.
+
+Look at this. These look pretty much if you're trying to read it in an English way, it's pretty much have been very, very, very close.
+
+So this is the A the H these the A this is the L this b and e and y.
+
+So uh so those are my best guess.
+
+Uh, the, those are the clues that provide me with my best guess being, uh, b b b the Bitcoin founder, Satoshi Nakamoto.
+
+But again, nobody knows. And for sure we cannot ask.
+
+All because he passed away in 2014. And uh, and but there are many theories around who is Satoshi Nakamoto.
+
+If you want to watch something very a very entertaining documentary, uh, on HBO.
+
+It's money electronics electric is a Bitcoin mystery.
+
+So in modern Electric you have feature over and over again.
+
+Adam back is one of the suspected persons and there are another couple.
+
+But I don't want to spoil too much. Uh, the documentary, if you want to watch it, is very into theory.
+
+They were trying to, um, do what they are trying to. And this relatively recent, this 2024 just came up, uh, while, uh, one and a half year ago.
+
+Okay. So. Whoa. Who who are those side of cyberpunk?
+
+So what do they care about? This is the philosophical aspect in a second then, because, I mean,
+
+after bombarding you with all that cryptography and stuff, I guess you deserve a little bit of philosophy as well, right?
+
+So who are those cryptopunks, the early Bitcoiners?
+
+Well, number one, what do they care about? Number one, they care about privacy.
+
+They don't like that. Any government. They don't like government surveillance phones in general again.
+
+I'm trying to explain to you their point of view. I'm not sharing their views.
+
+Okay. Just to make sure that I'm not. I'm not Anna. And I'm not an anarchist.
+
+I'm not anti-government. And this is on record. I'm not.
+
+But you see what I mean? I'm just trying to put my crypto punk hat on and try to explain in plain English to you what these guys are all about,
+
+so they very much distrust government.
+
+Very much for privacy. Um, they are also very much into technology.
+
+And they saw in the internet. A revolution.
+
+Remember the gap? The very first lecture.
+
+The one of the few. The first slides where I mentioned that every type of technology came as a as a consequence of filling a gap in society.
+
+So they are very much for technology driven solutions to those gaps.
+
+And they saw the internet as the basically the new a new revolution.
+
+That's why they started in the early, uh, early 90s.
+
+From the late 80s to the early 90s onward.
+
+They started to build those on those new technologies because they saw the internet as a the free world, the open world.
+
+And at the same time they saw technology and technology and finance technology not having the same impact on finance yet.
+
+Uh, so decentralization and crypto encryption technology.
+
+Uh, against government surveillance. Uh, uh, fighting for freedom of expression and freedom of information.
+
+Again, guys, for those of you who are from countries where you don't have any problem with, um, you don't have massive problems with the information,
+
+you may not be very important to you,
+
+but some of you come from countries where freedom of expression is a little bit treated a little bit differently.
+
+There are certain very delicate topics that you are better off not touching upon.
+
+And again. If those countries are run well, not a huge problem.
+
+But if those countries become captured by elites that do not have the best interests of their citizens at heart,
+
+you know that is where you start feeling it. It's not when things go well that you're feeling.
+
+The pressure is when things go wrong. Uh huh.
+
+And what else? Yeah. And they want anonymous systems and being able to, uh, be, uh, organized accordingly.
+
+So what is which questions from the philosophical premise of Bitcoin.
+
+In order to do that, you need to have a sufficiently robust decentralized system.
+
+Remember. Which means that you need to keep.
+
+Uh, barriers to entry at the bare.
+
+Minimum, the lowest possible. There is a very important concept for you to know in terms of any type of crypto system.
+
+Okie dokie. So what is Bitcoin.
+
+So effectively is a decentralized payment system. We know uh we have the nodes.
+
+We have the digital currency. The digital currency of Bitcoin is called BTC.
+
+Now uh you can also call it Bitcoin is okay.
+
+But in a certain other crypto system, for instance in Ethereum the currency is not called Ethereum.
+
+The currency is called ether or eath. Okay.
+
+And that works on the Ethereum platform. For Bitcoin is BTC.
+
+Uh ba ba ba. Finally, you know that there is no physical version of Bitcoin.
+
+Now, this is a true Bitcoin ATM. You can find them around the world.
+
+Uh. But you don't you know not going to get a physical bitcoin.
+
+So if somebody is telling you let's go to the Bitcoin ATM I'll give you some bitcoins.
+
+It probably thought the same guy from 2005 asking you don't follow that person to
+
+the ATM because it's probably going to pour into you and take away your wallet.
+
+Okay. Uh. So the key pass is the identifier.
+
+We know that already. We have repeated the ad infinitum.
+
+Now one one quick thing before starting jumping into the chain.
+
+Is that, um. When it comes to.
+
+This the community itself because is a community which is a self government.
+
+So there are no rules around who should determine or provide a clear direction.
+
+What happens is that over time, you may have different opinions within the system, and those different opinions can form and can become very strong.
+
+So what can you do? What can you do with that?
+
+Welcome. Well, there are two ways that there are two ways of dealing with this, uh, different uh uh, um, perspective in terms of the community.
+
+One way is to find an agreement, a middle ground, and move forward together, or you just split or in blockchain terminology is call forth.
+
+And Bitcoin has multiple forks over time.
+
+So obviously the bitcoin you know is this one.
+
+But you have different types of bitcoins that share a lot.
+
+And they have a lot in common with bitcoin both for 1 or 2 elements that over time to where split with the rest of the community.
+
+The vast majority stayed within the Bitcoin and kept the local and whatnot.
+
+And then you had Bitcoin cash and then Bitcoin Cash and Bitcoin SV which stands for Satoshi Vision, Bitcoin Satoshi Vision or Bitcoin Gold.
+
+Don't worry we'll we'll call the each of them later on.
+
+For the time being where you have a where your where the the where different type of bitcoins.
+
+So. Yes or no? Okay, good. So.
+
+And finally we will I will also show you how, uh.
+
+I will show you the good, the bad and the ugly of Bitcoin in terms of you will see how a great philosophy and great idea works in principle,
+
+but then in reality may eventually, uh, become much less decentralized,
+
+particularly if you are looking at the different layers of Bitcoin and you look at protocol development,
+
+mining activity or even wealth distribution, it may not be as decentralized and as distributed as they would like to be.
+
+Even those Bitcoin maximalist say now Bitcoin is the future.
+
+Well, the bitcoin is the future. Very much looks like the past.
+
+And you will see in terms of concentration of wealth, power and one.
+
+Questions before we start. Okay.
+
+So guys, let's start from. Well, from the beginning.
+
+From the Genesis block. The Genesis block is the first block of the blockchain.
+
+Any blockchain has a genesis block. This block is zero or block one.
+
+So here.
+
+Uh, in, uh, in the very first, the political reason and the, you know, philosophical perspective was very much inscribed into the very first block.
+
+In fact, in the 31st poll, you you saw that there is, uh, uh, one clear.
+
+Quote, and the quote is from the times of the of dated 3rd of January 2009.
+
+Chancellor. Unbreakable second bailouts for banks.
+
+So this is the front page of the times on the 3rd of January 2000.
+
+Nine. So you can you can really see that that's the that's the title there.
+
+And uh, um, now this is clearly a message whereby Nakamoto wanted to reduce the power of banks and governments,
+
+and therefore he was protesting the fact that there was so many bailouts that the government orchestrated we taxpayer money.
+
+Oh, what are you really lot? Well, there are there is one thing that I love about this front page,
+
+which probably not even Bitcoin Bitcoiners would have anticipated, and one which I deeply eight I'll beyond this one.
+
+So these are this one is brilliant. Of course it's it's here the one that I absolutely love because aged beautifully was this one over here.
+
+It's out for from £5. And now you can probably buy a pint of beer for £5.
+
+Less. Certainly you cannot eat off a wife for four £5.
+
+So we shows you how the pound has really fallen over the over the years.
+
+And the second one, which is the one I hate, is Israel prepares to send tanks and troops into Gaza again because this was 56 years ago.
+
+Uh, I'm not pro. Pro is not pro Gaza. I'm just horrified by the war.
+
+Okay. Just to make sure that we are clear on that. Uh, so, yes.
+
+And this is great because it shows you how the same philosophical basis upon which Bitcoiners were opposed to.
+
+They are reflected on the first page inflation.
+
+Devaluing the currency. War. War is started.
+
+By who? By governments.
+
+It doesn't matter if it's Gaza, uh, going into Israel and, uh, killing people or if it's literally going into Gaza and wanting to take over.
+
+Whatever. Always a centralized entity.
+
+Is always a centralized entity that decides at some point.
+
+This is my land. It's not yours anymore. Or this is.
+
+Oh, yeah. I remember that you took over my land and I have to take it over from you.
+
+So centralized failures. Inflation.
+
+And. Government bailouts.
+
+Again, three different, very, very different occurrences.
+
+One single denominator centralize bad intention governments doesn't matter.
+
+Left, right, up, down. Whatever.
+
+Not doing the benefit, not producing any benefits for the government, for the, for the, for the country, for the citizens.
+
+Not looking after the citizens. Okay.
+
+Now, if I'm still around the next week and it's been good, it means that the Chancellor is not to kick me out for making those remarks.
+
+Hopefully not. But yes. Uh, another thing that is important to notice is that the Bitcoin network is processing transaction 24 seven.
+
+Again financial freedom. If you want to send money from London to New York or from New York to Hong Kong,
+
+the major or Tokyo, whatever the major financial centers of this world.
+
+It's Friday night. There's no way you can do that.
+
+The money will arrive on Monday. Proposed Bitcoin arrives, arrives.
+
+The money arrive after ten minutes. Doesn't matter what time of the day.
+
+Us Eve or Christmas or Easter or whatever it is.
+
+Okay, so now enough about, uh, and now about the all.
+
+So that's, uh, let's go and, uh, have a little bit of fun on chain.
+
+So it's very easy if you go on a blockchain.com/explorer, you could very clearly explore the blockchain, the actual blockchain.
+
+If you copy paste that hash what is a hash.
+
+It's ours. Lovely string. If you copy paste the hash of the very first block.
+
+Mine. Can copy and paste it and you will get this one.
+
+This is the Bitcoin block zero. Also called the Genesis block.
+
+Okay, so what is interesting is that inside this block there is only how many transactions.
+
+There is only one transaction. Okay. And what is this transaction?
+
+How big is this transaction? So there is one block inside the block.
+
+There is only one transaction. That one transaction is a 50 Bitcoin.
+
+Bitcoin's going from an unknown and not specified address.
+
+Because this is a been actually created by the system to who.
+
+But someone most likely. Theano. Satoshi.
+
+Roxanne Leo Santos. Okay. So.
+
+This gives you the very, very first insight inside the Bitcoin world.
+
+Number one, every time you create a new block, you have one.
+
+The first transaction which is called Coinbase transaction, which basically.
+
+Provides a reward for the miner.
+
+In this case, the first of all, that there were no transactions because there was no no chain.
+
+So the very first block is just we create the first block, we create the hash of the first block we create we.
+
+And then I assign me as a system. Automatically I give the person who created the first block 50 Bitcoin.
+
+The first transaction on the block is always called Coinbase transaction.
+
+That's why Coinbase the the action the crypto exchange takes its name from.
+
+From the very first. From the first transaction on the block.
+
+But remember what I say to I told you, uh, okay, so there is this message hidden in the first, in the first, uh, block.
+
+But you don't have to trust me. I'm a centralized entity.
+
+You know we are here. I'm the lecturer. You are the students. So this is a very centralised system.
+
+You don't have to trust me. You want to tell? You want to go and check it yourself?
+
+As. As a good distributed system would do.
+
+They will not trust me. Unique point of failure. So show us.
+
+Okay, okay. I'm fine. Yes, fine. I'll show you. Every single transaction.
+
+According to our lecture. The lecture three. What happens to every single transaction?
+
+It's harsh. Where is the Hashi bum?
+
+These ones. Action as an ID. And this is the idea of the transaction.
+
+So you see the block as a unique identifier which is a hash.
+
+And the transaction is also a single hash.
+
+So we can very easily look inside that particular transaction after having looked inside this particular block.
+
+So you're starting to see how helpful it is to pass rusher.
+
+Sha sha sha sha everything. Asia is everywhere.
+
+Everywhere you look. So you click on the hash of the transaction.
+
+And this is the. Detail provides you with the details of the options action.
+
+So block reward from zero.
+
+Two. Satoshi one is one of the two Satoshi wallets.
+
+You have 50 Bitcoin in here. Fine. And then you are asking me, Francesco, I really don't see where these, uh, these title of the times.
+
+Uh, 3rd of January is. Can you please show us?
+
+Yes. Of course. If you click on the Json part, you just click over here and you will have this nice script.
+
+Now, if you look at this, uh, signature script over here.
+
+So you take this one. This one is a hash again.
+
+Is a hexadecimal data, right? If you copy and paste it on any type of decipher.
+
+Uh, could be it could also be GPT, whatever.
+
+And you ask. Can you please tell me?
+
+Okay. Decrypt this going from hexadecimal to the text.
+
+Now, remember, in normal situations, can we do this?
+
+No, because it's very difficult for you if you don't know the input to get to the hash.
+
+But in this case, if you have an idea, I say, okay.
+
+I think Satoshi Nakamoto was using the title of the particular time, uh, uh, the particular, uh, newspaper, that one.
+
+Let me try and write this. If you put that one, that input into the, uh, encoding mechanism, you will see that those two are exactly the same.
+
+And therefore, because we know what was the.
+
+So basically, bottom line, if you're if you you're telling me, look, I've used this, uh, grumpy pet cat picture, uh, and I know that you have used it.
+
+I can then ask my system. Hey, this hash can be it.
+
+Is this hash the hash of this grumpy cat picture?
+
+And you can do the same here. And if you do that, the machine will return you.
+
+The times of January 2nd 19. So unbreakable. Second grade alphabets.
+
+So that's it. What is it now? I don't think you would have been able to spot it by yourself.
+
+But this is what's something to look into the nitty gritty.
+
+This is chain these on chain one. Chain work. And the transaction is just this one over here.
+
+So if you copy and paste this in your, uh, in your on your Blockchain.com explorer,
+
+you will be able you will get here if you click on Json on the Json form part of it, you look at this, this is going to be or you can get.
+
+Questions at this point. Exactly how you all you browse the how you consult the blockchain right now.
+
+Now, guys, let's take another, uh, block, because block of zero is a little bit of an old block, which is just one Coinbase transaction.
+
+That's it. So let's take another one. Um, and let's take another one transaction.
+
+So I don't know how many of you here, uh, questions but you know, in and I don't know if you know by in Christianity.
+
+The number 66664656 is typically sorry associated with the death.
+
+Now why am I mentioning this? Is because.
+
+Bitcoin is not evil. And somebody.
+
+Wanted to make sure to leave a trace on the beach.
+
+The Bitcoin is a force for good. So how do you do that?
+
+Well, you pick the 66. 600,660 666,686 six.
+
+The block. Okay. And what do you do?
+
+You are here. You have a transaction. You have a 0.01 bitcoins that are split into into basically two.
+
+So these transaction, these this, uh, address is sending money to these address and this address.
+
+And by the way, can you see the initial of those two addresses?
+
+This is one God and this is one Bible. It's just just it's just amazing.
+
+You cannot make this stuff up. So what happened?
+
+We want to see if in the JS and perhaps there is some hidden message here because this looks are pretty.
+
+Pretty all the transaction right in a very specific block.
+
+So let's see what's going on here.
+
+So if you go on there Json and you and you look at the uh script, what does it says and you and you, we are able to decrypt it somehow.
+
+You will see that these are all the extra extra decimal data is do not overcome.
+
+Do not be overcome by evil, but overcome evil with good.
+
+Romans 1221. So this is basically a cryptographer who like to oh,
+
+was able to leave these encrypted message in block 66666 to make sure that there are no doubt that,
+
+you know, there are forceful goods at play within the Bitcoin ecosystem.
+
+Now enough about the religiosity of it.
+
+Now is your time to shine. Find this. Come on.
+
+Come on. So they find this is message on block 262999, which is May 11th, 2020.
+
+Are you able to find it? We'll see. What do you have to do first?
+
+Get on lucky. Yes.
+
+Get any you can. You can get any explorer that you like.
+
+Blockchain.com is just one of them. I'm not paid by them. I'm. I don't have any.
+
+Any relationship to it is just a very, very isolated and historically relevant exposure.
+
+Frequency of. That was fast.
+
+It's on the. Let me see. Yes.
+
+But yeah, that is the one. Translate to the right. You have to find the one that Jason.
+
+That's right. That is already being decrypted for you.
+
+You have to do the decryption. This is what you found?
+
+Yeah. Looked.
+
+You can very easily copy and paste the something like any of the Excel decimal five.
+
+Copy and paste on some GP or something and ask the. What is in you.
+
+Can you help me? The question, please. So that simple, uh, being from Bitcoin, this is from blocks six through nine.
+
+Or just copy and paste the entire Json and say, can you help me find in this?
+
+In 600. I just want.
+
+I just didn't.
+
+Yeah. It's actually. Yeah.
+
+So you found it? Yeah. Where we got it from? Just. Yeah.
+
+This one where we the some. Which portion is it?
+
+Don't have to. The. It? Uh, yeah.
+
+Okay. So which one was the.
+
+Oh, it's this one, right. Oh I think what do you mean you show that this one on the Jason.
+
+The meal plans. Oh.
+
+Very good. We have a winner. Well done. You.
+
+Yes. They were able to find it in the sig script with the signature script, right?
+
+Yes. Perfect. Well done. You. Congratulations.
+
+Good. So we are starting to get familiar with the blockchain.
+
+That is actually that blockchain. The Bitcoin blockchain.
+
+There is no filter between you and then. No, because obviously, even if you just have the Glock, there will be the, you know, like here.
+
+Uh, you know, here, if you just type block zero, you will get the east.
+
+Okay? And you will said that there will be at some point.
+
+Uh, so here. Uh, yes.
+
+January 3rd, blah, blah transaction. I want to study this, but you want to know exactly what he said.
+
+Ah, you could find in the signature script the message.
+
+And the message is New York Times, nine of April 2020.
+
+With 2.3 trillion injection phase plans far exceed 2008 rescue.
+
+So again, Bitcoiners are very much focused on this problem.
+
+Continue, continue and continue spending by centralized authorities.
+
+With taxpayer money. And believe me, guys, you really don't want to go and.
+
+I mean, you can go and check what is the current well, the trajectory of the US government that if you really want to have fun.
+
+And see the US deficit.
+
+So which is how much the US government spends versus how much the US government earns?
+
+You will be blown away by Elon Musk, recently mentioned in one of the famous interviews.
+
+And I know you don't make fun of the method, but the idea is he thought,
+
+it's all very clearly there is a million and 1,000% chance that the US government will.
+
+Will not be able to repay the debt. It's just just numbers.
+
+The only option and this is what they are really betting most of their money is that robotics robot robots and I will skyrocket from that will
+
+skyrocket productivity in the economy to a level that will hugely inflate their economic growth rate and therefore will deflate adapt over time.
+
+That's the only way. Anyway, those are a few milestones for bitcoins that you can see,
+
+but what I wanted to show you is the complete 360 degree, 480 degree change in the narrative around Bitcoin.
+
+So this is how it started, right? Fool's gold.
+
+Bitcoin is a Ponzi scheme. The internet favorites gone I see will collapse not make or will collapse.
+
+China's war on bitcoin just hit a new level with its latest crypto crackdown.
+
+And I think, you know been to believe yes last week declare every single crypto, even crypto related activity illegal in the country.
+
+Let's see how will that play out. He has done that probably 3 or 4 times already.
+
+Let's see how this one will play out. Tech and Science News Week Bitcoin mining on track to consume all the award energy by 2020.
+
+Not some all the all the more energy.
+
+Don't buy Newsweek, please. After this. Uh, well, at least don't don't read Anthony Court.
+
+There have been some. R.I.P Bitcoin.
+
+It's time to move on. And you behest chairman Bitcoin currency will fail as no lender of last resort.
+
+This was 2015. And this is how it's going.
+
+So this is the final, final call 20.
+
+Observe the dates. This is the same person, Blackrock CEO Larry Fink.
+
+I think most of you know who, but what Blackrock is. And Larry Fink is the CEO of Blackrock.
+
+Bitcoin calls Bitcoin an index of money laundering 2017.
+
+Fast forward 2024. Blackrock Larry Fink says Bitcoin ETFs are just the first step into the technological revolution of finance.
+
+The same person. Exactly the same person. But I follow you forward.
+
+For the Bitcoin was an index of money laundering, and now is the first step in the technological evolution of finance.
+
+Meanwhile, Blackrock files to spot Bitcoin ETF with Coinbase as the crypto custodian.
+
+Oh, okay I see. As long as Blackrock was not profiting from Bitcoin, it was an index on money laundering.
+
+But now that Blackrock is pushing their Bitcoin ETF and can make some money off of it.
+
+Is that that is the next step in the technological evolution of finance.
+
+And that's why this is a beautiful, brilliant meme I think is great.
+
+So these big curvy Latina here is what Bitcoin.
+
+You are the pope. A priest is a Blackrock.
+
+Uh this is to counteract my in my, uh, role my my citation from the Bible before.
+
+And this is the SEC, which is the therefore the financial regulator in the US is a little bit, uh, shocked.
+
+Anyway, one thing is, sure, the price dynamic of Bitcoin is clear.
+
+Uh, we got, uh, we go from one, uh, old timey tool to another.
+
+It was a bumpy ride. Was, as you can see here, there were ups and downs, but the trend is clearly up.
+
+And also the Google trends have been clearly up as well.
+
+This is, uh, as of a couple of weeks ago.
+
+Uh, this shows you I probably took this screenshot ten days ago to a couple of weeks ago,
+
+and now I think this morning's Bitcoin was trading another 91 by 68 or something.
+
+60, 65. And and obviously always, always happen during my Bitcoin lecture.
+
+So I think there is a correlation between the two thing.
+
+So next court I would like to ask a short bitcoin before my lecture.
+
+And then by the deep you know and uh and make money out of it.
+
+But I mean it doesn't really matter if it's 1.5 trillion, 2 trillion talking about a very big market.
+
+Yeah. Okay, guys, I think you deserve a break now.
+
+Ten minutes, 12 minutes actually, because you are really good.
+
+And we will reconvene accordingly.
+
+Okay. Wow.
+
+Oh. By you guys.
+
+Yeah. Yeah.
+
+Yeah. Yeah. Yeah.
+
+Yeah yeah yeah. Where are you guys so ready to roll?
+
+Yeah. Because now with that, will, you will, uh, with this bit of the lecture, you will be learning a lot.
+
+You will start this. We will start to see Bitcoin handle the book.
+
+Well where we started to navigate the actual Bitcoin blockchain, the Bitcoin blockchain.
+
+Now now we're trying to get into the nitty gritty of how the network is really created or assembled.
+
+So we all know that Bitcoin is a collection of nodes.
+
+It's uh, those nodes can talk to each other. And this one is called peer to peer.
+
+And that's the architecture used in the Bitcoin network.
+
+Now there is no hierarchy within the participants. Well are all equal.
+
+And there is nobody who is gatekeeping the access.
+
+Everyone can uh, can access. You can literally download and set up your Bitcoin nodes today if you want to.
+
+I is not even massively big again. The entire chain is around 350 megabyte gigabytes.
+
+Megabytes is gigabytes. Um, uh.
+
+Then, uh, there are different protocols, but we're not going to talk about them in.
+
+But what we what we are focusing on is very much what is, uh, what and what in no means because, you know,
+
+running a Bitcoin node can mean different things, and you can be any one of those four or you can be all four in the Bitcoin network.
+
+Meaning depending on your capability, not everyone is able to run at the same time a wallet, be a miner.
+
+Uh, the full blockchain, the chain of blocks, the full transaction history, and also, uh, running a routing note.
+
+Therefore, you can just have your wallet.
+
+And for in terms of, you know, the full blockchain will be proxy by you know, that is in charge of that has also the full blockchain.
+
+Or you can be older for once, but most people really just have their own their own wallet.
+
+Right? And then those who are just focusing on money.
+
+They are. They are the miner. Obviously, if you are mining, you are going to receive a reward for it in the form of the coin based on action.
+
+And therefore you also need to own a wallet. If you don't have a valid wallet to send the money to, you don't get anything right.
+
+So this is how the architecture is. Um uh uh uh uh, split among the different components.
+
+So again, we have. Wallet.
+
+We have the full blockchain, we have the minutes and we have the nodes and where we have our fit round facing up.
+
+And then we have our P2P network. So other nodes that could be either like this or could be just this,
+
+or could be just this and this, or could be 3 or 4 combinations, different combinations okay.
+
+So in order to. What is important is that in order to access Bitcoin you need a client application.
+
+You need to know that accounts application more often than not is called Bitcoin Core which is that one over there.
+
+So what do you download first? You go online or you download the client, which is what allows you to communicate with the chip.
+
+And that is the client is called Bitcoin Core.
+
+Bitcoin core is the most popular software that is used to connect to the Bitcoin network and to run a node.
+
+And the reason why so popular is because it basically is based on the original reference implementation from Satoshi Nakamoto.
+
+That's it. There's no preference. And by the way, you can set up your own client.
+
+You don't need if you want to. There is no hierarchy even in terms of creating a communication, obviously,
+
+because why people tend to converge to Bitcoin Core because there are more Bitcoin core and has a higher amount of.
+
+Developers, most of them volunteers who look after Bitcoin Core and therefore is the one that has most developers.
+
+Being the one that has most developers is also the more secure.
+
+Uh, but as you know, any type of wallet should be following best practice.
+
+And what are the best practices? We have looked in the previous lectures by P32.
+
+VIP 39 VIP 3044.
+
+Those are, you know, the heart elevation. How the the the words.
+
+The most are multi-chain accounts. As long as the elliptic curve is the same.
+
+Then you can have that between 44. So on and so forth.
+
+This is a, uh, as long as that, you know, really this is the picture of all the nodes of Bitcoin nodes that are currently available.
+
+Uh, or currently online is about 20, I think is now is 22,000 by January 2026.
+
+And you can you know that most of the nodes are in locations that are not available.
+
+But what does it mean not available? Uh, we don't really don't know.
+
+We don't even know. How come we don't know? They may be using a VPN or something else.
+
+They may be using thought so certain dedicated, uh, piece of software that allow them to shield or to,
+
+uh, to provide, uh, not to not provide a certain location,
+
+but you can have an idea that is pretty much well distributed, even those or even just by looking at the nodes that are okay in revealing their,
+
+their own location, uh, assuming that those are the right location anyway.
+
+Uh, yes, they are very well distributed. And what does it mean that if there is a problem in Europe, there are plenty of nodes around the world,
+
+particularly when you have nodes with a full blockchain and the capacity capacity to mine,
+
+as long as those two are online and these one are happy to, you know,
+
+spreading the information about the new transaction and some stuff is absolutely fine.
+
+Now, uh, these these graphs look very different from the one that we had last year.
+
+Last year, Bitcoin core represented around 98% of all the nodes one.
+
+This year. Face change year by year.
+
+Right. So you see, in 2025, 2020 to 2026,
+
+we have the a decrease in Bitcoin call finally because you know for for the vast majority
+
+of the past the seven years then it's almost this is the total amount of nodes.
+
+And this is the amount of nodes that were using Bitcoin coal.
+
+So basically let's say that 99.9% 99.5%.
+
+Last year, they finally introduced me going nuts.
+
+Uh, that these another competitor as a client is not really a competitor, is one of the guys from Bitcoin.com who created the new one.
+
+Okay. And by the way, is this guy I think is this guy.
+
+So this guy who was with Bitcoin Core cause, hey, you guys, guys,
+
+we look really bad because Bitcoin Core is basically the only client that there is is use that we use.
+
+We need to find a way to diversify. How do we diversify.
+
+Don't worry I'll look I'll look into it and I create mine.
+
+So that's that's pretty much it. Uh.
+
+Oh, okay. And another.
+
+Another mystery that we need to solve now is when I show you.
+
+And now we have all the okay, all the, um, we are ready to address this when I show you initially.
+
+The addresses. You may think you may look at those and say, hey, hold on a second.
+
+This is not something that I recognize. It's not X or decimal is not A2562256.
+
+What is it? Because yes these I can recognize this is this Excel decimal 64 digit which is the result is a way in which Asia ash 256 is typically
+
+uh uh presented because computer sciences that are weird those they think this before the 64 a decimal is better than 256010101.
+
+Anyway, same with the hash here. So this is something we recognize.
+
+This is something we recognize. But those dots are look a little bit weird.
+
+Well, the reason why that looks a bit weird is because.
+
+The, uh, Bitcoin blockchain.
+
+Uh uh. The entire alphabet that is used within the Bitcoin blockchain.
+
+Apart from the Exodus, Malan and associate hashes called base 50.
+
+So quick recap. Computers, they think in binary system.
+
+010110111111100001.
+
+This is us human will typically turn to reasoning decimals.
+
+So numeral numbers between 0 and 9 cross on numbers to zero from 0 to 9.
+
+And combination of those numbers. Right. Then we have our dear hexadecimal which is numbers 0 to 9 and letters uh, law.
+
+Uh. Lowercase a to f, which is typically how the the sj 256 uh output.
+
+The ash is represented uh everywhere in in blockchain.
+
+Blockchain. And the Exodus. Email is also what is used for our season keys.
+
+Okay, I'll have it then. We need. We need a way to move from keys to the bitcoin.
+
+Uh, Bitcoin addresses and the bitcoin addresses are using are encoded in a base of 58.
+
+Now base 58 is. Uh, is uh, is the entire alphabet of base 58.
+
+Uh, those characters over here. So numbers 1 to 9, and then we have a bunch of letters as a consequence.
+
+So lowercase capital letters A to Z a numbers without therefore easy to confuse symbols, which is zero capital O uh and capital R.
+
+So the total number of characters in here is 58 characters.
+
+That's why it's called base 58. And that is again, weirdly, according to.
+
+So computer science is making it compact, easy to read, and easy to detect errors.
+
+Don't ask. But yeah this is what use is used for some bitcoin addresses.
+
+And that is where you will see. You are a person.
+
+So it has one and all, but it doesn't have zero and I or they don't have all four together.
+
+No. Zero, no or not. Here. You see there is no zero.
+
+This one. Oh, yeah. No, no, no, this is the one.
+
+This is L. This is lower. Lower.
+
+Uh, yeah. It's, you know, lowercase l, and this is capital.
+
+I know, I know, it's bigger, but it's not a movie, so.
+
+No. I'll hear. Good.
+
+So we finally know. Why are they the way they are?
+
+Well, now we need to get to them. Right.
+
+And that is where the fun starts. Because we already have covered the first bit here.
+
+In our lecture last time. So we need a random number generator.
+
+If you already booked on your Amazon.
+
+Your Valentine's gift. The beam splitter.
+
+I mean, no, no, you have to. You have to very, very politely and discreetly slip that into your boyfriend or girlfriend DMs and say,
+
+hey, I saw this fancy was a smart and that's it.
+
+And then you see what your partner replies based on the reply.
+
+You make your decisions whether or not continue the relationship.
+
+Pause it all straight away, then department and say I don't think we are compatible.
+
+Um, if you don't even know, why am I sharing with you a beam splitter?
+
+Um. Bling bling, bling bling. You know, like, uh. And it's Valentine's Day, and we need a random number generator here.
+
+That means that he's not the right person for you anyway.
+
+So we need a, uh, and sufficiently random string of 010101 that they are mapped into one of the how many words.
+
+2000. 2048 words.
+
+So 000 is so they are sliced up.
+
+Remember guys? Yes. Okay. Well want me to show you again.
+
+No. You don't want to see that again I understand, fair enough.
+
+I understand why, but I have to. So remember guys here.
+
+We. We have our generator, and then we slice it up into, uh, 12 segments or 24 segments of 11 bits each.
+
+So 00000000 is abandoned, 000001 ability, so on and so forth.
+
+And we do exactly the same with what we have here.
+
+Uh, so we map those. 0101012 12 for different words.
+
+All 24 different words. And that's just the beginning, because then we have to go through our 2048 rounds of hashing.
+
+Hashes everywhere, I told you. Now I've got a question for you.
+
+Then what? Don't. Don't bother. Those are different wash functions, but they are just as functions.
+
+Okay. It's nothing. It's just that just code described in a different way that h.
+
+Um, h a c is actually I don't even remember what it stands for.
+
+But I want to tell you precisely is hash based message authentication code.
+
+Oh, yeah. Oh, that must be his message. Authentication code. But anyway, it doesn't matter.
+
+Hash functions. Okay. Why is 2048?
+
+Why do we need 2048 rounds of hashing?
+
+Is no one enough. At the end of the day, those of us function are one way functions.
+
+What does it mean? That one way functions. The ones you have? Unless you know where this is coming from, is very difficult for you to recover.
+
+So why do we need to 2048 over.
+
+Know a good try. Super.
+
+Try to guess. Come on. The computer science is in the room.
+
+Why do you need 2048 rounds of action?
+
+Assume you try to break into. Assume you try to derive from your seat.
+
+Assume I out. I'm able to break into your seat. We all hope.
+
+Of course, it's going to be difficult for me to be able to retrieve your seed from your 12th of 24 words.
+
+Fun! But how can I make it even more difficult?
+
+By just by hashing 24 times what what is known about the difficulty?
+
+Wise is about the timing. Why not 2000 or 2005?
+
+Well, the 2004 2014 is also the number of wars that you have in in here dictionary in the dictionary.
+
+Right? Uh, remember, uh, what is it?
+
+Here we go. Yeah. He's also the number of words in VIP that the nine.
+
+So let's see.
+
+Okay, fine. So now we have, uh,
+
+we started having an understanding of how our actually how it is for anybody
+
+who even wants to remotely clock into your account to actually make it work.
+
+So we go to the seed and the seed is again hashed because why not?
+
+And we get to the public key now.
+
+So yes. So we get to the master private key.
+
+Private key. So the private key which is a small key.
+
+The private key. What do we have? Once we have that private key, can we drive the public key?
+
+Yes. How do we drive the public key? Using what I call the cook, the cooked, the electric, the elliptic curve.
+
+Absolutely. So we use. We use the private key to derive the format of the public um master key using elliptic curve multiplication process.
+
+So which is small k multiplied by the generate the point the generator g.
+
+What does it mean? Is that a strictly sweet multiplication?
+
+No. What type of math application is this? And by the way, I actually I forgot to, uh, I forgot to mention one thing.
+
+So 2048 drums, right? How many combinations there are.
+
+Of if you if I give a list of 2048 boards that I don't know, but.
+
+It's ten to the power of 77, which is more or less the same amount of items were in this room.
+
+In this room, you know, in the old world or the universe, in a universe.
+
+So it's a big, big, big space. And the fact that you pick one or the other collision is very, very, very unlikely.
+
+And with all those strong slashes, it will be really okay for us.
+
+So then in terms of the multiplication, what is the is it is an action multiplication.
+
+Or what type of multiplication is that? Uh, let me see if I have it here.
+
+So that is, uh, that is a scalar multiple. Is a scalar multiplication, right?
+
+The scalar multiplication is a double multiplication, which basically tells you remember when I show you the the graph.
+
+Let me see if I have it. Uh, do I have it here?
+
+I don't even have it here. Oh, no. Sorry, guys, I don't have it here.
+
+Uh, I can very easily show that to you here.
+
+And take all. Here you go.
+
+So basically. Uh.
+
+So if you see. This one right.
+
+So this is an ethical when we are multiplying effectively what we're doing is assuming that the disease points for that.
+
+This is our product key. What we are doing by multiplying the product key for the motive for the for the point g is we start from here,
+
+and then we take a number of steps along the curve until we get to the public key.
+
+If you only are able to observe that from the point of the public key is very difficult for you to run back and understand, where are you coming from?
+
+If you only are given the place where you land.
+
+Okay. That's that's I understand is very complicated and Walmart very high level.
+
+You don't need to do that yourself. But for in order for you to understand where the discount comes from.
+
+So it's basically a number of steps that you take on the on the curve.
+
+And you will see there is a compressed version and uncompressed version, just because any point see on the curve as one.
+
+One point in terms of the x axis, but two points instead of the y axis.
+
+Correct. Because you have, I don't know. Here you have both the point this is going one of the four and you have minus five and plus five.
+
+Okay. So you have two points on this axis and just one on this one.
+
+Correct. So you will have the compressed version of the public key and the non compressed version on the public.
+
+You will show that. I'll show that to you in a moment. I just take advantage of the fact that I have the, the, the figure here in front of me.
+
+Uh uh. Okay, so you have we do our multiplication, scalar multiplication.
+
+So we take a number of steps on the on the curve we get to the public key.
+
+If you know where I land on the public key, but you don't know where I come from, it's just very difficult for you to tell.
+
+So that's the, uh, preserve.
+
+And then once we have our public key, we do another hashing, uh, exercise, and then we get to the bitcoin address.
+
+And how do we get to the Bitcoin address? This is exactly what I mentioned.
+
+Now theoretically in practice. So you have. 24 words.
+
+Also, the 2412 used to be 1224.
+
+To make it more even more complex, you have to 1040 times.
+
+You get this, which is your seat, and you'll see these A512 bit number.
+
+Which is shown in one two, eight hexadecimal.
+
+Because A256 is show a 64. So if one two is shown as 121 and 28.
+
+And then you have our hash again and we get that our private key.
+
+The private key is A256 uh 256 uh uh hash.
+
+And then from the private key you do that more the scalar multiplication here and we get the public key.
+
+Now this is the uncompressed public key, which is because it includes two point the two points of the y axis and just one x.
+
+If you just got enough you just take 11. Then you will have 64 and two, five six.
+
+So half of it is the compressed version of it.
+
+Now. Uh, this is how you get to the actual Bitcoin address that you saw that you kind of saw earlier.
+
+So you have on the one hand. Forget about the top.
+
+Okay? Forget about the top for a second. Just focus on this one first.
+
+This is our public key compress. So that is half of the uncompressed one.
+
+We just use the base 58 check encoding and we get our normal Bitcoin address.
+
+Now this address 128 is kind of it does resemble.
+
+Finally those one over here. Yes.
+
+That's it. I know it was difficult for you.
+
+Difficult for me. But we got there. That's how you get to the public key of your.
+
+That's why you don't call it public key. You call it an address.
+
+Why? Because it's not actually your public key.
+
+What you are showing you on what is shown on the blockchain is the compressed base, 50th encoded version of your actual public key.
+
+You see a very good question. But why are you glad?
+
+Because that's a good question. I know that comes from not a place of curiosity, by place of frustration, which is absolutely okay and normal.
+
+You are human. Absolutely. Why?
+
+Why do you think that's the case? Shorttum.
+
+Nope. Your heart is making heart to heart somehow.
+
+That is very good. So for sure security has a place here you can actually seat.
+
+Let's say that one day, let's say that one day there exists some sort of mechanism that allows you to derive your public,
+
+your private key from your public. You don't want your public key to be exposed on chain.
+
+Those are visible. Everyone can see this on chain.
+
+In fact, I just show you a couple of transactions. You don't want this, so you don't want to expose your public.
+
+And that's why when people in the media. What you yo yo this your public is all your public key on Bitcoin.
+
+The Bitcoin blockchain is core address and it's a call address because it's an encoded base 58 check encoding version of your actual public key.
+
+And therefore this is again a one way function. So you have one way function number one.
+
+Then you have one wave function number two. Then you have one wave function arbitrary.
+
+Then you have 2048 uh, around so hashes.
+
+And then you come to your memory code, which is what you need in order to recover all your wallet, the entirety of your wallet.
+
+Now you understand why. As long as that 24 words are well hidden, the probability of anybody being able to reconstruct from your Bitcoin address,
+
+you'll see the your, uh, your 12 rewards is possibly unlocked.
+
+Now. I think you understand. After.
+
+Mhm. 12 hours of lectures but okay.
+
+But I'm always very, very uh proud of that because this stuff is what 99% of students,
+
+even at business school, even sometimes in computer science, doesn't.
+
+And I'm happy to show that to you. Illegal. Because let me tell you guys, coding is easy.
+
+You want to do anything. Once you have this understanding, just go make sure you're in charge of this.
+
+So how do I do this? I'll go do that. But if you don't have the time, if you have no idea about what this is.
+
+Coding will be almost impossible because you like. Okay, what the [INAUDIBLE] is.
+
+What the [INAUDIBLE] is base of the base 58.
+
+You don't even know the alphabet list. You now know the alphabet. Okay.
+
+So you have the base and you understand why.
+
+So in Bitcoin you have addresses that look like that.
+
+And where are they from. Okay.
+
+So. So those are just the other synthetic version.
+
+But summaries of what I mentioned to you earlier. So public key public key is compressed.
+
+You have a double dash public key encode.
+
+And Bitcoin address is exactly like a simplified version of what we mentioned.
+
+And same here from public key to Bitcoin address.
+
+Just see if there is a checksum and blah blah blah. And this is the uncompressed version and this is the compressed version.
+
+So. As you can see, the uncompressed piece is double the size of the compressed one.
+
+Nothing to see here. Okay, so the good news for you is that there is not much more of cryptography.
+
+I promise you, no more cryptography. I think we covered everything.
+
+Or you will see something with the smart contracts and what not. But what is interesting now is.
+
+I will present to you something again. Completely new.
+
+The Bitcoin set up. From scratch.
+
+So which is a way in which transactions. Uh, actually do actually work on Bitcoin.
+
+Now, you may be used to the normal way of on which transactions are conducted.
+
+What is the normal way? Approval from other than.
+
+Bank transactions. Regular bank. What do you mean, transactions?
+
+What do you have in your bank? Take you from one place to another.
+
+Okay, but. But what do you need in order to transfer? You transfer from one from where?
+
+To where you want to go from one account to another.
+
+So this is an account based system, the one that you are used to.
+
+Bitcoin doesn't work on an account based system. I know I switch.
+
+What do they have instead is a system which is called unspent transaction output for Utx.
+
+So. So what does it mean?
+
+Well. Let me show you.
+
+Uh, let me show you eye level and then.
+
+Oh, sorry. Let me show you. Let me tell you eye level. And then I'll show you an example.
+
+So whenever you have to spend money. He said, I'll be sweating and say to the machine, hey!
+
+Take one Bitcoin out of the ten bitcoins that I have on my address and send it to my colleague, your colleague over here.
+
+The Bitcoin system doesn't really work that way.
+
+If you want to enter a transaction, you have to spend the entirety of your amount in that transaction.
+
+And now you may ask okay, but I just want to send one bitcoin not ten Bitcoin.
+
+So what do I do. The one where you have a address on this and you have your own.
+
+This is exactly right. You're already thinking like an early Bitcoin.
+
+Well well done. You are a crypto fan. You don't know that you are crypto boxes.
+
+So instead of spending just one and keeping the rest, I would have to spend the old ten and lost all do.
+
+Then one will be going to your colleagues address.
+
+Another nine will be going either to my address or to another address that hopefully is in my control.
+
+Because if is not in my control. Bye bye. Chao. I'll see you later.
+
+Oh. See you. Never. Right. So this is an example.
+
+Let's say if Bob has a UT so often Bitcoin and he wants to pay one Bitcoin to Alice, the transaction must produce two outputs.
+
+And this is one Bitcoin going to Alice and nine Bitcoin going to Bob.
+
+No. Uh, Harris receives on his, uh, address one vehicle from Bob plus 0.1 Bitcoin from her.
+
+That 0.1.2 Bitcoin from her sister.
+
+Whatever. And she say that. Let's say that she has to spend money or spend.
+
+Let's let's assume she has to pay an employee 1.3.
+
+Or in this case, the entirety of Alice account will be spent on that employee because it's 1.24 would have been 1.1,
+
+then you would be 1.1 to the employee and 0.2 to herself somewhere else.
+
+Okay. So, as you can imagine, uh, here we can structure all the old types of input output,
+
+and we will see why we need these input output structure in Bitcoin.
+
+Okay. It's very interesting why we need these are very very clever structure.
+
+But you don't know it yet. For the time being you're like it's a bit odd.
+
+It's a bit strange. But you can clearly set up and secure a situation like the one between Bob and Alison with me and your colleague.
+
+So Bob is sending one Bitcoin to Alice and the rest itself.
+
+Always 1 to 1, always one to many, always many to one with some to some.
+
+Right. So all possible transactions types of transactions are covered.
+
+Okay. Let's see if, you know, if I split lunch and I pay.
+
+You can send me all your bitcoins, or you can send me all your bitcoins regardless.
+
+I'm always happy to receive bitcoins. Uh, I'm joking, but.
+
+Okay, so now, uh. Let me see.
+
+Do I have, uh. Okay, so let me ask you. Let me ask you a question now regarding this, uh.
+
+Yeah. So? Why you guys think that these type of.
+
+Uh, why do you think Bitcoin is setting up a consumption base and spend an unspent consumption based system other than an account basis?
+
+Okay. That's good. I like that. Yes. When? Which way?
+
+You are absolutely on the right track. Baha.
+
+That's. Something that.
+
+No, but yes, you're right. At the same time, in the sense that.
+
+What is going into the block. I don't like working from everything that like it's a what if.
+
+I want to know what's happening? The transaction and I don't know what was happening.
+
+We might just go back to it again.
+
+It's incorrect, but you are on the right track in the sense that what you guys are trying to say is we need a way to prevent double spam,
+
+but that way needs to be easy to check.
+
+I don't want to go back on every single account and check whether or not you, all of you have overspent or not.
+
+There is no credit system in Bitcoin. There is no overdraft.
+
+In Bitcoin. You cannot go negative. How do you how can you prevent that?
+
+How can you prevent double spending. Yes. H block it.
+
+You've got to like the history. Metal is exactly very very close.
+
+Yes. So basically if you have to spend everything that you have on that particular address.
+
+So if you have to spend everything, you are being nervous.
+
+Let's say that you have a blog. Okay, so you have a bunch of transactions coming in.
+
+Right. And then you are the block. The block has two parts the blockchain and the Coinbase transaction.
+
+What is a Coinbase transaction? Is all much that a minor is rewarded.
+
+Let's say give me a number. How many bitcoins and two bitcoins?
+
+Okay, well, because you're stingy. All that you say is.
+
+Okay, let's say ten G's. You're saying.
+
+All right, so we have the block. We have the Coinbase transaction and then you will have say that we have.
+
+20 big coins coming in from all the addresses.
+
+How many bitcoins? It should be after the block?
+
+Uh. Can you easily check this base?
+
+Okay. As long as there are 30. Which means is 20 plus the ten that is being created.
+
+How easy is for me to prevent double spending and understanding that there is no.
+
+There is no beef, and there is no being any funny business going on here.
+
+Eastern. That is much better than checking every single account.
+
+It doesn't matter what you do. The address needs to be fully spent.
+
+Because this way I know exactly how many bitcoins are coming in and how many bitcoins should be coming on the other side.
+
+That's number one. Number two. Even if there is any even one modification.
+
+What happened to the filter? The hash will change.
+
+Obviously, because the transactions are all here in the block.
+
+There is no other way you can move money. So the blogs are literally providing that security,
+
+that everything that is being transacted as being either earned in the form of Coinbase
+
+transactions or reward the rewards for the miners will be transacted in court.
+
+Okay. Very powerful, very simple.
+
+Very elegant solution. Very clever.
+
+Make it super simple for who to check immediately for all the notes and the minus, so all the notes can easily be checked.
+
+You could catch in error. Minus can do that too.
+
+And that's why. And that's how you can actually create a block.
+
+Everything means. You want me to repeat?
+
+Absolutely. Fine. So let's say that you are three people.
+
+We three are. Well, let's say that you are. Four accounts with five bitcoin each.
+
+Okay. Sorry for my audible five but I think this was in Exodus.
+
+You you see basically eight. So you have four addresses because we know that we are there for addresses with five Bitcoin each.
+
+Let's say that this is giving these two and this one is giving this three okay.
+
+Effectively what they have to do is just to send two of the three.
+
+But effectively what they do is they send three here and two to another wallet, to another the address.
+
+Why instead of just doing this. Because.
+
+If you want to send justice to the block, then the amount of bitcoin coming in it will not be 25 will just be five, right?
+
+It will be three and two. But those are the bitcoins that are being transacted between.
+
+Bitcoin doesn't know if you are just sending money to yourself.
+
+All holy are. The only thing the baker knows is that there are four dresses.
+
+The one, two, three. And I don't care if this is.
+
+We could all be you. Those may be four addresses that belong to Francesco.
+
+Belong four addresses belonging to four different people.
+
+There is no way Bitcoin nodes could know whether or not there is you or someone else behind it.
+
+So that's why beacon thinks in this way. Say, hey, you know what, I don't care.
+
+What are you doing here? You spend the entirety of the 20.
+
+You bringing 20 to the block and may end this way.
+
+I can just. I just want to make sure that that 20 coming up.
+
+I don't care if one has 20 and the rest have zero.
+
+I don't care if one is one, one, one and the rest is, uh, 70.
+
+All I want to know is 20 or 20 Bitcoin.
+
+Both addresses are coming in and I don't.
+
+I don't care about how many addresses coming out of the other way.
+
+As long as the top is 20 unfunded is equal.
+
+So each block can have a different number of transactions. Yes.
+
+Could be one 1000 toward the top of the, um, the largest,
+
+the highest number of transactions that you can see in the block is about 2600 every ten minutes.
+
+So it's every ten minutes of the block. Yeah. I'll show you the exact time is on average.
+
+You will see it goes up and down, but it's on average. And. And why is this important if, if if a blog from 2019.
+
+If some if someone wants to do some funny business and either create small.
+
+Who creates more bitcoins, assigning them some more bitcoins automatically.
+
+The hash of that 2019 2020 block will change and or the future.
+
+Good. Very good that you know whether something has changed or the hashes have changed.
+
+Uh, yes. So. Well, all the time. That's why only those that are coherent and consistent form the actual official change.
+
+And by the way, guys, the chain can, can change.
+
+So every, every ten minutes there are multiple chain of Bitcoin that that are created at the same time.
+
+There is a rule which is called the longest chain that typically is the one the main one,
+
+but is because it's simply the one that has been validated by the highest among the highest number of nodes.
+
+It's a very dynamic and fluid situation.
+
+Potentially, if tomorrow China or the US wants to able to take over and can well take over the the mining mechanism,
+
+they could easily create that part of the chain that becomes so powerful, that creates and creates,
+
+uh, blocks so efficiently and fast, that can overtake the actual Bitcoin blockchain.
+
+But obviously if you do that and then anything changes.
+
+The entire Bitcoin. Bitcoin would collapse. And probably I'm assuming copycats of Bitcoin will either be created straight away,
+
+or the point at which the chain was compromised is chopped off, and these created a new one from their own.
+
+That's why they don't do it.
+
+China, China or the US or Euro or even the UK government can can can destroy bitcoin in its in the matter of with a few billion dollars.
+
+Because it's all about hashing. Oh, you don't know that.
+
+Sorry. Well, you know that. But very good question.
+
+So in terms of how you track transactions, you already are familiar with Blockchain.com.
+
+And because I said that they are not paying me for anything or anything, whatever.
+
+So you can always use other blockchain explorers that are basically like search engines for with for transactions like you,
+
+like you use Google for the internet or you can use those to inquire.
+
+Um. About the different, uh, uh, uh, the different, uh, transactions in between.
+
+Now, let me show you. Let me show you. Hold on.
+
+We just have 20 to 30 minutes left. Guys!
+
+My room. Time flies when you're having fun anyway.
+
+Don't worry. Give me. Okay. Do you want to have a little break or commercial break?
+
+I know you have to finish. You have to finish ten minutes early anyway.
+
+Okay, so if it's okay with you, let's push through and I'll finish a little bit.
+
+Okay. So, uh, this is a single transaction.
+
+Again. What do we have? Transaction. I mean, what's the hash?
+
+We have this one option. This one. This transaction is within the block 600,000.
+
+There are no hidden messages over here, so don't worry.
+
+So as you can see, when I checked these. So this is more you will get in the end.
+
+Transaction number one you will see in which in which block the transaction is included in this case 600,000.
+
+Then you also see something interesting which is the confirmations.
+
+What are confirmations. Confirmations are the number of blocks that have been created since the block 600,000.
+
+So is there. So this is the last block block in 2026.
+
+This is our block and this is the Genesis block. So how many blocks are between that block and the latest book in this case back in,
+
+uh, what I check it was probably, I don't know, remember I check it on.
+
+Yeah, probably 3 or 4 years ago. The number of companies, the number of blocks were 1100.
+
+What? Uh. You are the weight. The weight is just how much weight is.
+
+Weight is, uh, is a number that has been set up to be 4,000,080 669.
+
+4 million is equal more or less to four megabytes. So every block it was released.
+
+This was a six. It was a four megabyte.
+
+And this transaction alone has a weight of 6669.
+
+What's happening here? This is a simple transaction going from this Bitcoin address.
+
+What is the format of this Bitcoin address. Basically things we know.
+
+And this we can address is the 58th encoded of what the public key guys can just walk you walk out and become the visual.
+
+Now yes the award is yours. So we have one Bitcoin address is sending spending the entire funding that the address has 4.27887989.
+
+Because otherwise why the [INAUDIBLE] would you send that? Well, now we know why.
+
+Because there is that unspent transaction in the case and we are sending one bitcoin to someone.
+
+And 3.27871189 who are most likely to ourself unless.
+
+Well in this case this is for sure ourselves because this address is exactly the same as this address.
+
+But it could have been a different address, right?
+
+In fact, that Bitcoin encourages changing Bitcoin addresses every single time you make a transaction.
+
+To make it difficult for people to track who you are.
+
+Now, in this case, even if you change the address. Is highly unlikely that someone that you own somebody 3.2787118 not okay.
+
+And you're selling yourself one Bitcoin but still. So this is basically the same.
+
+But showing you the the and the transaction with the type of transactions that I showed you earlier.
+
+So going from here to here to here to here. And this is how the blocks are chained together.
+
+But. So you have the hash. And the signature.
+
+Okay. Okay. So now finally consensus.
+
+Which is basically man. How do you how does the.
+
+The the the the nodes within the network are able to.
+
+Confirm that a certain transaction is often okay.
+
+So in this case, again, pay Bob's address.
+
+Now we know there is no public address signed by Alice.
+
+So what do we need here? So we need number one.
+
+We have. [INAUDIBLE] is having money.
+
+Then we have. Bob is sharing the address.
+
+So I'm sharing my address to you guys. You can send me money there.
+
+You prepare the transaction, you sign it, and that's pretty much it on your end.
+
+But what what what needs to be done is the actual process of putting all the transactions together and creating the block.
+
+And that is what mining is for. So then time mining.
+
+Uh. So the mining in Bitcoin is based on the cash.
+
+Cash. To show you.
+
+Is based on the hash cash methodology.
+
+That's why this guy. Adam. Adam. Back. So. Adam.
+
+Adam back is one of those crypto punks and whatnot who came up with a very similar version of the harsh cash.
+
+And so all the hardship, uh, of the mining algorithm that is kind of used by Bitcoin.
+
+And that's why also people think that he's one of the potential Satoshi Nakamoto in a money electro electric.
+
+So and remember what it says here.
+
+And this was the last, last piece of work that we were still not sure.
+
+These new coins are made from a hash style proof of work.
+
+So basically he had in fact, on the third premise is a code.
+
+If you want to earn bitcoin, you need to prove me that you have done sufficient work for it.
+
+Okay. I like to be like when you are dating somebody, and that somebody is a little bit of a princess.
+
+Doesn't matter if it's a guy, you have to work hard for it. Right. So what's happening?
+
+So in this case, Bitcoin is the little princess requested.
+
+Uh, so what's happening here? I think this is very clear.
+
+So we have six steps. Number one. We have new transactions announced by the users, right?
+
+User, users and users send the transactions to something which is called the Mempool.
+
+The Mempool is where all the transactions are waiting, processing and up.
+
+And in fact, you can see here.
+
+What is Mempool is one of the is one of the components of the miner?
+
+No. So they are all sent to miners to process.
+
+Now, you could, you could, uh.
+
+Sorry. You could. Include the transaction fee.
+
+You don't have to, but you can include the transaction fee.
+
+A tip for the miner to make sure that your transaction is prioritized over other transactions.
+
+Why? Because there are a fixed number of transactions that can fit into one block.
+
+As we mentioned earlier, it's about 2500 2600.
+
+Therefore, if there are like 5000 in the queue, you can keep that miner in order to make sure that your transaction is prioritized.
+
+And then so the miner goes through the Mempool grabs 2500 transactions.
+
+They order by that priority. And what happens next?
+
+Well, um, after that, that is where the hashing starts working, because the miner needs to, uh, provide a nonce.
+
+Which is a number only use once.
+
+Uh, let me see the license. You mentioned that. Yes, yes.
+
+And my master pen. And also the mind must compute trillions of ounces per second to find the one, the one nonce that the meets the difficulty targets.
+
+So basically there is a guessing. There is a guessing.
+
+Um. Yeah, I see that.
+
+So I guess it a race, a race to find.
+
+Then that particular number, which is a very long number.
+
+The only way in which you can find that particular number is by computing, by trial and error.
+
+So computing that a trillion times. That's why it's a hash of something.
+
+So the hash of that number needs to be presented in order to as the key to say, okay, I've done my work.
+
+I've at the trillions of times the nonce and I present the right nonce to you.
+
+Right. So by presenting the right nonce, minus proof that they have done the necessary amount of work and they can create the block.
+
+The. Another important part is that mining. Mining difficulty is based on the amount of hack of the hash passing power that the network is using.
+
+Which means that the more miners come in, the more powerful miners can be, the more they need to perform in order to get to the nodes.
+
+And the difficulty is readjust automatically by the system every two weeks to reflect that.
+
+So if they. That's why in the early days, you could very simply mine your bitcoins on on your laptop, which is what Nakamoto did.
+
+And then over time because Bitcoin is become so, uh, valuable.
+
+That that, that that, uh, difficulty has incrementally increase.
+
+So. The solving the puzzle.
+
+Meaning finding the nonce. Finding that number that is only used once is very difficult to find, but once you find it is very difficult,
+
+it's very easy to check that that is the case a little bit like the hash hash function.
+
+So once you know that the grumpy cat is that hash, you can very easily check that that is the hash of the grumpy cat.
+
+But if you don't know that that actually is a grumpy cat for you. Reconstructed that grumpy cat from the hash alone is almost impossible.
+
+Okay. That is why you get the proof of work label.
+
+And then finally, once you present, so you collect the transactions, you perform the previous hashes to try and match the norms.
+
+Once you get to the result, you append the result you as a proof that you have done your work.
+
+And then once you have done your work, the network receives your block checks that everything is fine and then the block is appended on the chain.
+
+This is how mining works. As you can imagine, uh, one of the problems is the mining is incredibly concentrated.
+
+So there are just a few players that are able to put together the, the,
+
+the hashing power or capacity in order to match their the required difficulty in the puzzle.
+
+And some of them are very well known and all. You know, what um, is found is a massive financial conglomerate in China, part of Alibaba.
+
+Um, financial. Foundry USA is a big US company.
+
+Uh, Binance fool, guess what it's from? From Binance.
+
+You know those those are the main, main players.
+
+And sometimes when you have smaller players, they just pull together and you have a pool manager which force uh,
+
+actually resources hashing is just a number of computation.
+
+That's why you have those miner mining companies that have those massive, uh, uh, massive computers that generate a lot of heat.
+
+They are typically in Iceland or in Russia or whatever, and they need a lot of energy.
+
+That's where a lot of energy comes from. That's the only part that Bitcoin spends a lot of energy on.
+
+And most of the mining is done in the US anyway, with Kazakhstan and China and the rest in Russia.
+
+Guess what one one China. The moment China banned mining, Bitcoin mining Kazakhstan, which happens to be next to China, went from 0 to 50%.
+
+I'll say dry. Who knows, maybe those are Chinese miners who moved to Kazakhstan.
+
+Or maybe just me. So this is the as you can imagine, all this is done because miners get rewarded in Bitcoin the higher the price.
+
+There is sort of a there is a sort of relationship between a higher price of Bitcoin leads to you need higher and more difficult higher yields.
+
+Why? Because the reward is more valuable. If I receive one half a million worth of bitcoin, if I assemble a block, then I will be a miner.
+
+I will go and try my luck in my in the mining business. This is how much it cost of mining one bitcoin around the world.
+
+But those are just the I will say take those numbers with a pinch of salt.
+
+Um, but what is true is that in Europe is prohibitively expensive.
+
+Why? Because there is a big it is based on the cost of energy.
+
+A country with a very, very low cost of energy has much higher chance of being able to mine bitcoin.
+
+Because mining bitcoin is a is a number game. So you need power, cheap, reliable accessible power.
+
+And unfortunately Europe for many strategic reasons to go from net zero policies to renewables and whatnot went down the path of very high.
+
+But one other path of energy dependence from Russia and in other countries, and one down the path of very high energy costs.
+
+Okay. Uh, this is how much you can, uh, you could power 61 homes for a year with a single bitcoin confirmation times.
+
+Uh, you are asking me. So this is how much it takes for a block to be made from 2013 up to 2025 or 26.
+
+So, as you can see, the average is not always ten minutes, but it's more or less per minute.
+
+So on average it's ten minutes. It could be eight minutes, it could be 12 minutes.
+
+But more or less is in. That has been always in that range.
+
+And in terms of exactly like $1 can be split into 100 cents, or £1 can be split into, um, 100 pennies is Poppins hence.
+
+Tens of thousands pence 100 pence.
+
+So $1 100 cents. £1 one pence.
+
+One, Bitcoin can be divided into 100 satoshis.
+
+So, so 100 million satoshis. So basically you want Satoshis 0.00000001 Bitcoin.
+
+And that's why some people think that in the future we will not be having an exchange in dollars.
+
+Why like one Bitcoin equals $100 or one number. We will have one Satoshi equals $1 which will make one bitcoin $100 million.
+
+So untrue. So so this is not. This is all financial advice.
+
+But why. It is why it is important. Uh, to know that because.
+
+So, as you can imagine, it's not just sense, but you are a hundred million suns, satoshis or suns.
+
+Okay, so this is more or less that you need another thing that you can, you know, we are ready to address this.
+
+Okay. We are talking about mining. We are talking about the um we're talking about mining.
+
+We're talking about the Coinbase transaction. How much money do they actually earn in the Coinbase transaction?
+
+Well, it's very clear that at the beginning, the in the end, we have seen that in the Genesis block we got a reward of 50 Bitcoin.
+
+So every time a new block was assembled the miner was receiving how much money.
+
+50 Bitcoin after four years.
+
+And every four years there is a secret which is called how the heartbeat is.
+
+When the reward of mining a Bitcoin block goes is how is this divided by two?
+
+So we went from 1529 to 20 5 in 20 12 to 20 12.5 in 2016.
+
+Up to now, which is currently the reward for a miner is 3.1 Bitcoin.
+
+So every ten minutes there are approximately, let's say this hundred K for the sake of argument, although today the price is 70 K.
+
+So every ten minutes there is $300,000 that you can make by mining Bitcoin.
+
+You understand why so many people are invested into it. But you can also see that it goes down very quickly.
+
+So what is going to happen when, when?
+
+And this is the question that I often get asked is what happens when you have a very, very small or zero reward?
+
+And this is actually the full, um, block subsidy way.
+
+So you know that in 2028 we will go from uh, 3.1 to something.
+
+That is one point something. Right? So we will have 1.50 56.
+
+And this is all the way you can see in 2080.
+
+In 2018, we will have 0.000190373 as a reward.
+
+So the point is at some point you will have zero. And the last.
+
+The moment you will have zero is the moment when the last coin will last.
+
+Satoshi will be mine. And what happens next?
+
+Well, number one is this is offering 2140.
+
+So I will hopefully be long gone by then. So not my problem, but.
+
+Huh. Number one. Number two.
+
+Transaction fees. That's why. That's why users can provide transaction fees to miners.
+
+That probably the miners will have to be okay with be paid some transaction fees for transactions
+
+or users will be will have to accept that they have to pay transaction fees for making miners,
+
+uh, creating blocks. Now you can see that there is a lot, uh, almost every four years there is a half.
+
+But actually Bitcoin doesn't have a notion of time.
+
+But what does Bitcoin can count? Bitcoin can count blocks.
+
+So the whole thing operates every 210,000 blocks, which is more or less every ten minutes is one block, 2000 210,000 blocks is around four years.
+
+What? So for you, it's easy to remember for years for machines is used to be number 210,000 blocks.
+
+This is the price. Uh, the, uh, the price, uh, behavior of Bitcoin after every single thing that has been happening today.
+
+So 20 1216, 20, 20, 2024.
+
+So as you can see, most of the time after the housing, there has been an increase in price, although at different levels in different situations.
+
+So this is the price behavior of the price. Uh, uh, but and also in terms of Bitcoin price cycle.
+
+Is a great example this week because you know that Bitcoin went down from 122 to 70 K right.
+
+And a lot of people are still saying oh this is a bubble is going to go down to zero and blah blah blah right.
+
+Or rapid Bitcoin uh see you later and blah blah blah.
+
+Well, but if you look at if you observe the previous cycles,
+
+you have Bitcoin going up by multiples and sometimes three digit multiples like 600 x 100 x 21 x and then collapsing 93%, 84%, 83% and 77%.
+
+Which means that if it was 100 K, it would be very easy for us to see a 20 K Bitcoin on another cycle will then go go up to 200 K.
+
+Who knows. But this is what we have seen so far.
+
+So if Bitcoin is down 90%, 80%, 70% and you are not comfortable with it probably is not the right answer for you.
+
+Now. Now we are. I give you away my own secret for when to invest in.
+
+Because I'm. I guess we that we can close in the best way possible.
+
+I promise that to you. I always keep my promise. Here you go, guys.
+
+So if you can see one of the most reliable, uh, uh, uh, unreliable signal of uh, uh,
+
+being be very bullish on bitcoin is when McDonald's announced the return of the McRib.
+
+And if you can see McRib. McRib announced.
+
+Spy. Spy. Super spy. Spy.
+
+Spike in spy. I'm not joking. So if you are the people, when the people ask me why, when should I buy Bitcoin?
+
+I always reply when one is the McRib back in on the menu.
+
+Um, McDonald's. This is a joke, by the way, just in case some people really take it seriously.
+
+Uh, no. It's nice. It's not confusing. You know, don't buy Bitcoin based on the McRib.
+
+Uh, okay. I'm just aware of the time.
+
+Yeah. Here is just showing you the nonce. You see, this is the nonce one B.
+
+You have to guess these number. So the minus leads to gas 1,660,642,855.
+
+Good luck with that. And the mackerel.
+
+So you see how this is the actual. How how does the block looks like.
+
+So you have the nodes that you have to open. Then you have the macaroons which is the hash of the previous block.
+
+And then you have the, uh, the. So sorry, the macaroon is the hash of all the transactions.
+
+And then you have the hash of the previous block. And this is how you go ahead and you see that the next nonce is going to be completely different.
+
+Number two guess. Uh that's it.
+
+Uh, Bitcoin is very slow. As I mentioned. Uh, we just have 2500 transactions.
+
+But Temenos, which accounts more or less from 4 to 7 transactions per second.
+
+And just to give you an idea, these are today processes around 2000 transactions.
+
+So is way way faster than Bitcoin.
+
+So Bitcoin is probably better for large transactions. And these are much better for small transactions.
+
+Different blockchains are optimized for different ways. There are blockchains out there that are much faster than Bitcoin.
+
+Clearly here is the slowest probably. And if you ever heard about the Bitcoin Lightning network, I don't know if you have heard about it.
+
+But this is very, very easy. It's basically like creating a payment channel.
+
+So instead of relying on bitcoin a blockchain you open this bit.
+
+This channel you bring in like ten Bitcoin.
+
+You trade a million times or whatever times you want. And then at the end of it we have I bring in 1 million.
+
+You bring in 2 million at the end of the hour past the million trades, we are left with me with one Bitcoin and you with 2 million.
+
+Okay. Because you want. And then once we have that we set.
+
+The final, the final set of consumption.
+
+So instead of near you having 2000 transactions between me and you, we do the 2000 transaction in the payment channel that we both set,
+
+and then we just have to settle on Shane,
+
+how much how much money came in and how much the distribution of the money won once we are on the other side of the payment channel.
+
+Again, try to be as fast as possible. This is something that you can look at.
+
+Look for yourself, but the numbers are pretty much clear.
+
+98% of the, uh, addresses have less than one Bitcoin, and 2037 addresses all the 37.5% of all bitcoins in circulation.
+
+That's why I say not exactly the type of distribution and, um, inequality they want to, uh, avoid.
+
+That's pretty much the same as the real world.
+
+And who owns bitcoins? Well, mostly governments and companies.
+
+In fact, if you if you are this is a US is number one.
+
+China is number two. But China just banned bitcoin and other crypto.
+
+Yes. Uh UK and one other. And then there is a lot of companies but mostly America but also some Chinese companies.
+
+Um Japanese one that are investing heavily in uh, in Bitcoin.
+
+If you see here there is also Trump Media Technology Corporation.
+
+Yes. Uh they are Coinbase global and one and bull that's bullish double bullish right.
+
+Transform bitcoin solid treasury metal plumbing in Japan and Nakamoto Inc as well.
+
+So you can have a look at that uh. Final final slide and I'm done.
+
+Sorry guys for being a little bit uh. Rush.
+
+But I just want to show you what forks means. Remember, forking is when the community split into two.
+
+What was the big thing? Did somebody slept with someone else?
+
+There was some drama. K-drama? No. No K-drama here.
+
+This is purely 100% the geek drama.
+
+The geek drama in question is whether or not. How big is the block size?
+
+I know it's silly, but if you think about it, larger blocks will allow for Bitcoin to process more transactions.
+
+But what is the problem if you increase the size of a block?
+
+More time. No more time for us anymore?
+
+No. No more action.
+
+If you have larger blocks. Larger blocks are heavier blocks.
+
+Heavier blocks means. And no more one liners.
+
+More storage. And therefore, their entire transaction history will not be any more 350GB as today benefits.
+
+Just if you double the size of the blocks you would have, it would have accumulate faster.
+
+Will probably be over one terabyte today. So basically the larger the blocks, the heavier the blocks, the heavier the chain becomes over time.
+
+And why this is not desirable for the Bitcoin purists.
+
+The BTC gods. If you go from a few hundred gigabytes to a few hundred terabytes, who can host a full node with less people in the service?
+
+So if you have less people that can, uh, that they can actually host one node, you will have much less nodes.
+
+And if you have less nodes, you have a more concentrated network.
+
+If you have a more concentrated network, you have a less resilient network.
+
+They don't want just Google, IBM and Ansible, though, to be able to have the entire entire history of the block robots.
+
+And that's why they they, they were fighting really hard and they fought really hard.
+
+The vast majority of the community split.
+
+So they want the Bitcoin Cash Tribe, which was a small minority who went on to Bitcoin Cash and increased to eight megabyte and then again to 32.
+
+And then they split again with the Satoshi vision because according to Satoshi Vision people,
+
+they think that Satoshi vision was the interpreter of the Satoshi vision.
+
+They thought, oh no, we need even larger blocks. So they went 120 Mega Mega.
+
+Now is 512MB while Bitcoin stayed a full megabyte.
+
+And finally Bitcoin Gold did something similar.
+
+But instead of they were not, uh, addressing the size of the block, but they were addressing the difficulty in mining.
+
+They didn't like the concentration in mining that I showed you earlier.
+
+And they thought the Bitcoin should be you should be able to mine bitcoin with your laptop.
+
+That's why Bitcoin gold is has changed the algorithm for mining making sure that everyone can mine still Bitcoin gold.
+
+So it's cheaper. And that's pretty much it guys I know you have to you have to run.
+
+Uh you have five minutes to transition. Thank you again for showing up.
+
+I hope this dive dive deep into Bitcoin didn't leave you unsatisfied.
+
+Uh don't worry, because next week we do the same with you.
+
+Uh. Me?
+

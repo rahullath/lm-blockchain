@@ -1,0 +1,1721 @@
+[Auto-generated transcript. Edits may have been applied for clarity.]
+Okay, guys. Welcome again. We jumped from one according to the other.
+
+Uh, so remember, this is the crypto foundation of cryptography.
+
+What? We're going to look at computer security.
+
+Then we're going to start with symmetric cryptography, which is much more much simpler than asymmetric cryptography or public key cryptography,
+
+the one that we just mentioned in the previous lecture.
+
+Finally, we are looking at the building blocks of crypto systems, which includes hash functions, market trees, and arch pointers.
+
+No, Mega trees are not like Christmas trees. They are different. Okay.
+
+And I have probably heard about hashes. Ashes, ashes everywhere.
+
+Well, we'll try to find a way of make making sense of all this.
+
+So first and foremost, a little bit of computer security is always good to start with this.
+
+So this is all IT security look like in the 90s.
+
+Uh, yes. It's, uh, very strong, very robust.
+
+I'll have, uh, I have to say this is pretty.
+
+This is not as bad if you think about if you think about the fact that those floppy disks are not connected to any network,
+
+so they're pretty much off line. At least nobody can reach them from the other side of the planet.
+
+So you need to be physically close to it.
+
+A steal, particularly if you leave the keys inside.
+
+You know the that the lock maybe is not the best.
+
+What's wrong with you, sir? You think you don't want me to help you?
+
+Computer. Computer security. Happy to help support.
+
+So I know you. And you may think. Okay, but that was the 90s.
+
+So Typekit kind of a my decade. You know, you are much younger now.
+
+Much smarter. Think some things are much better now.
+
+Well, I'm not sure about that really, because as I mentioned,
+
+the word has become really complex and nobody is actually, uh, fully protected from cybersecurity attacks.
+
+In fact, in recent years,
+
+we had a number of very high profile companies and governments who have been hacked with millions and millions of data that have been completely,
+
+uh, become that have been stolen or, um, that have been stolen and copied.
+
+Some of those very high profile include pretty much everywhere in the world.
+
+So from Microsoft to in the Indonesian, uh, SIM cards to to Facebook to the Shanghai police,
+
+uh, literally everywhere you look, you have massive data breaches and acts.
+
+And, you know, some of the data breaches, uh, they are relatively mild in the type of information that they are able to retrieve.
+
+Perhaps, you know, in LinkedIn, what are they going to look at?
+
+My you know, when I well, when I went to school, uh, not a big deal.
+
+Oh. Well, maybe my name. I see the other one, the city where I live or what I claim I live on LinkedIn.
+
+Uh oh. My very beautiful picture with glasses.
+
+Looking smart. That's that's something. That's something pretty cool that you get.
+
+But obviously we go from this type of low level, uh uh uh uh, low relevance.
+
+Well, not low relevance, uh, data to something which is incredibly sensitive, such as, you know,
+
+the Shanghai Police Act, where full sensitive details and backgrounds on, uh, people have been retrieved.
+
+So those are very sensitive data. I'll think about, uh, spam bot with the health and personal, the personal data about health.
+
+Those are very important. Sensitive, uh, data.
+
+Now, you think about crypto is centralized crypto is this crypto is that.
+
+And that's true. In fact, crypto itself is decentralized.
+
+But not all the crypto. Uh, not all crypto companies are decentralized, in fact.
+
+And the crypto industry overall is full of companies, and companies are.
+
+Centralized systems are not decentralized. And here you go.
+
+What do we have here? Oh February 2025.
+
+North Korean hacker group Lazarus.
+
+Those are the good guys. Lazarus. Very good guys. They were able to act by bit by bit is a very famous crypto exchange.
+
+They were able to, uh, crack a hack in their system and retrieve $1.5 billion.
+
+And you would think, like, every time I see those big titans, I, I always ask myself, how is that possible?
+
+These people spend so much energy security.
+
+How is it possible they were able to, you know, those North Koreans from North Korea?
+
+I mean, I mean, if you see a I don't know, but all due respect for North Korea, but if you see North Koreans,
+
+uh, uh, you know, in uh, with the Pentium two type of also big screens and whatnot, how is that possible?
+
+Well, actually, they are pretty smart, and they're able to exploit weak points in the chain in the system.
+
+So in this case, for instance, they were able to infiltrate into, um, uh, one of the suppliers to buy bits.
+
+And they altered the digital wallet address of the exchange.
+
+So the exchange thought he was transferring money from is money not has nothing to do with consumer with the clients of Bybit.
+
+This is by bit own money who was transferring from one account digital wallet to another digital wallet.
+
+They were able to infiltrate one of the suppliers and just change one the owner, one the receiving wallet.
+
+So instead of sending them to themselves, they literally sent them to the hackers.
+
+Something. Again, super simple, but that is what actually proved to be very, very successful.
+
+And why did I mention that with this from lecture two, not from lecture one.
+
+From before lecture two you can start making money with this module is that they put
+
+up a bounty program and there are bounty programs for all the types of hacking,
+
+the adoption in the crypto market, in the crypto system whereby instead of, uh, you know,
+
+instead of going after the bad guys themselves, they are like, okay, you know what?
+
+You give me? You if you are able to locate my funds, I will give you a price, a reward.
+
+And they already paid $4 million in rewards to 20 people.
+
+That's a lot of money. So do you want to start making money in crypto?
+
+Stop trading meme coins. You know, like fart coin or burp calling or whatever other stupid or pizza coin, and start studying cryptography,
+
+like tracking transactions and I care some, uh, uh, malevolent hackers for the internet.
+
+And you can join one of those bounty programs so you can make money.
+
+That's a smart way. And then you can say, I went to my, uh, my, I did my master's in fintech.
+
+They obviously Birmingham. If you're making a lot of money with the.
+
+Paper, which is a frog, an actual like the meme, the meme of the frog.
+
+Don't say that you came here to study. Okay? Anyway.
+
+So lots of money stolen from crypto exchanges.
+
+Lots of money stolen from people in the past as well.
+
+Q coin, another beautiful job from our North Korean friends.
+
+Uh, a Lazarus group. We will have some people from Lazarus coming to speak to class and.
+
+I'm joking, of course. Um, I mean, no, I mean, no way.
+
+Links to North Korea? Not much less than Lazarus group.
+
+Okay. Uh, but it's always there. I mean, I don't know, but, you know, in the past that, uh, there was also very high profile, uh, um,
+
+another high profile, uh, at Mt. Gox, which at some point was a very, very important, uh, uh, crypto exchange in Japan.
+
+All right. So a little bit of about computer systems. Okay.
+
+First and foremost why should we care. Why should we care about this.
+
+This this stuff. You all you will probably agree on the on the importance of data.
+
+No data is then the number one source of value for 99% of digital businesses, particularly, uh, social media platforms and whatnot.
+
+So data is the most valuable asset for those systems and, and stats that probably, uh, many of you are not aware of is the once a breach.
+
+Happens a little bit like the by bit, uh, according to the supplier of, uh, by bit for the digital, for the digital wallet.
+
+The average time to identify a breach in 2020 was about.
+
+Eight months, 228 days.
+
+Seven eight months. And containing the bridge once it is located is another couple of months.
+
+That's a lot of time is on average and is also super expensive.
+
+And the average cost of a data breach in the US is around $8.5 million.
+
+It could be much more. In fact, could be 1.5 billion.
+
+So this is just the average. So you see why.
+
+North Koreans are very, very much into into data breaches because it's very profitable.
+
+Very profitable. And that's why you need to set up a system which is robust.
+
+So how do you create a system which is robust and doesn't fail?
+
+You know, it's protected from to the best of our abilities from those hackers.
+
+Well, we have those fundamental principles.
+
+It comes from a study of the University of Toronto. So we have confidentiality.
+
+So we need to make sure that. Only, uh, the information that is.
+
+The information. That is circulating around our system is only this close to authorized individuals, not to unauthorized ones.
+
+Okay, so you need to make crystal clear who has authorization to access the system, who has access to what type of data.
+
+And can someone discuss data with other parties? Yes or no. Then second is integrity.
+
+Integrity is linked to uh, who can uh uh who can change or change the state of the system or can make any sort of manipulation on the system.
+
+And, uh, and only those only and only those that are authorized to make those changes are allowed to do those changes.
+
+So integrity. Number three is availability.
+
+Availability is crucially important. How many times you you open your digital, uh, your bank account up and you say sorry service unavailable.
+
+It doesn't look good, doesn't really look good.
+
+So ensuring that the system works promptly for their intended purpose and the service is not denied to authorized users.
+
+You are an authorized user of your banking digital banking app.
+
+You should be able to use it 24 7 to 365 days a.
+
+Okay. Okay, so those are the, uh, the this is the those are the fundamental principles.
+
+So this is the framework. Then we also have some design principles.
+
+You know, we need to make sure that, uh, we balance, uh, uh, security, efficiency, usability.
+
+We can create like a million different checks, check points to make sure that only and only he only someone,
+
+somebody who is effectively allowed to use and monitor certain data should do that.
+
+But if it takes you an hour to open your digital wallet, you're not going to use, uh, I actually you're going to be pretty mad at the bank.
+
+So you have to balance that, that, that, uh uh uh, the different, those different elements.
+
+Then we have the principle of least privilege and the principle of open design,
+
+along with the principle of separation of privilege, the principle of separation of privileges.
+
+It's easy. So the system should not grant permission based on a single condition, but multiple.
+
+So say that in a company, I can spend up to £200 or £1000 by myself,
+
+but anything above 1 to £1000 needs to be approved by at least another person in that company,
+
+along with me, and then above £20,000 we need a third person and then about £100,000.
+
+We need four people to approve the.
+
+That is a multi-signature scheme. Principle of open design systems should undergo public scrutiny to check security flaw.
+
+The open design principle is super important.
+
+Uh, very, very effective, not just for open source, uh, projects, but also for private one.
+
+There is always some genius somewhere in the world that is able to crack into your perfectly designed algorithm and whatnot.
+
+So you want to make it public not because you want to, you know, uh, not because you're good,
+
+but because people around the world have different approaches and will try to attack your idea or your scheme or your algorithm,
+
+and we'll really put it to test. I think that open design is very important.
+
+That's why typically open source software works better than close.
+
+So close. Uh, close or not? Not not open source software.
+
+Even if it comes from Microsoft. And by the way, Microsoft was, uh, asked to write.
+
+Facebook, YouTube, and those are all engineers and they are paid a lot of money, so they are no better than good ones.
+
+And finally that principle of at least privilege. A user should be given all the privilege needed to complete a narrow task.
+
+So if you are. But those are like eye level logic design principles.
+
+Now, if finally, what I'm trying to communicate to you is that you can implement all those.
+
+Fundamental principles and design principles correctly.
+
+But all are we doing here is not aiming for perfection.
+
+Is literally increasing or decreasing or minimizing the risk of UX.
+
+There is no secure system. In those words, even the US government can be asked, does it matter?
+
+Why? Because risk is the intersection of information that for us is asset threats.
+
+And threats. By the way, is not just the it's not just North Korea.
+
+And so with larger group threats, includes natural disasters, technical failures, unauthorized actions like human mistakes.
+
+Those are all things that even the best the system cannot foresee.
+
+Coming. On top of that you do have vulnerabilities.
+
+So vulnerabilities as those are weaknesses.
+
+That's all by design. A threat.
+
+Like, you know, if there is a third quake, a mega earthquake and destroys the service, I means I'm not supposed to know that, right?
+
+So it's said risk is the probability of something happening.
+
+And what I'm going to lose if that probability, what is at stake.
+
+The loss from that particular. But then so we have an attack is clearly an attempt to exploit that.
+
+The vulnerability occurred is a person is able to penetrate the computer network.
+
+We have white and black actors because to some of your more like on the walk side, the white and black, you look like a little bit like a racist.
+
+We actually we change it to criminal versus ethical. Okay.
+
+But the point is the same. So you will have criminal and ethical, uh, hackers.
+
+So there are hackers who are literally actively trying to break into systems.
+
+And once they do and if they're successful, they don't steal the money.
+
+They just inform the company. And typically the company pays them really well in return, which is fair enough.
+
+And those are criminal.
+
+And then there are the criminal ones, like like the North Koreans, like Lazarus, although Lazarus sometimes claims that they are now the ethical.
+
+And so now we're doing this, this and then, okay, what is the money? Um.
+
+I'll see you later. So I'll see you in North Korea.
+
+Come to North Korea to take them on. So, uh, this is basically this is basically it.
+
+So threats, including the interception, modification and fabrication.
+
+We'll see why fabrication interception interruption can be used in cryptography.
+
+Okay. And, uh.
+
+Finally. Cryptography. Crypto. What is cryptography?
+
+I think we are. Yeah. We can just transition directly into an auction.
+
+I think this is this is important.
+
+So cryptography is a form of preventive control in computer security doesn't really mean much for the time being but will make sense later on.
+
+But this is an important one. Encryption uses mathematical algorithms to establish security requirements.
+
+To protect system. So encryption is effectively, you know, when you're trying is a way to scramble data.
+
+Making it difficult for people to realize what's inside is like.
+
+When you are cooking for somebody who you deeply the test and hate, you will still feed the person well because you are a good person, but you will.
+
+You will put in the soup so many different things. That and disgusting things that you will not, the person will not be able to recognize.
+
+And the person was like, oh, this is, this is this is good. So.
+
+Huh, so the pigeon, you like the pigeon? I put it right. So scrambling the data, making it unreadable to attackers.
+
+Right is exactly like that. Okay.
+
+Where is the. So where is our Myanmar, uh, cooking?
+
+Uh, what? Where are the cookies? Number one and number two.
+
+When are we doing the Myanmar? Uh, the dining experience.
+
+I'm looking forward to it. Good.
+
+All right. Questions so far. So is that clear, guys?
+
+We need to be careful. How do we design IT systems?
+
+Because it's important to data. Equal wealth.
+
+And therefore we need to know how to protect data. Uh, systems are connected.
+
+So we need to make sure that we have all sort of, uh, uh, uh, communication controls in place.
+
+So what is cryptography? Cryptography comes from the word Greek crypt.
+
+And if Greek, a Greek reading person, use this.
+
+Uh, we have a couple. I think we had a Greek guy last year.
+
+Was, uh. Yeah, of course I'm Greek. So that's great. So this is crypto.
+
+Uh. Fair fees.
+
+See something in the end, I don't remember then.
+
+I used to be able to read the brick. Not anymore anyway, it means the secret hidden writing.
+
+So cryptography is not. It's nothing complicated. It's just a way to scramble the data.
+
+I'm hiding something behind something. And so only me and the person.
+
+And I want you that I want to understand. What I'm saying is capable of decoding that.
+
+So it's the study of communication and computation in the presence of adversary.
+
+So I don't want my adversaries to read.
+
+So I need to find a way to communicate with my counterparty, hiding what the real meaning from anybody who is not part of it.
+
+So is a foundational tool for system security.
+
+Is typically used to having massive hiding messages and is the base for crypto primitives,
+
+which includes digital signature algorithms, elliptic curve cryptography, and hash functions.
+
+Oh wow, was it looks like something that we have heard perhaps in the past.
+
+Digital signature. Um. Well, now, this is not nonlinear yet.
+
+Azure functions okay okay okay okay.
+
+Unfortunately for you, they are rooted in advanced mathematics.
+
+Now don't worry, I'm not going to ask you to become an expert in number theory or probability in one of.
+
+All right, so don't worry. But for those of you who are into the mathematics, you will also find the mathematics in here.
+
+But what is important for you to understand is that crypto cryptography is everywhere.
+
+Is there a way in which when you see on your WhatsApp, you open WhatsApp?
+
+Most of you use WhatsApp on a daily basis and at the very top and of every single chart, it it says end to end encryption.
+
+What do you what do you think that means? That that message that I'm exchanging with someone else is protected.
+
+So only me and the other person in the chat is able to read what I am reading and what the person on the other side is reading.
+
+And of course the US got. So.
+
+And why. Because they use some sort of cryptography in particular curve.
+
+25519 and four for what's up.
+
+And AS256 for anagram.
+
+You see, this is stuff that you use every single day.
+
+So what is cryptology? Cryptography. Cryptology is the science of cryptography, cryptography and cryptanalysis.
+
+What is cryptography? The design of cryptographers. Cryptosystem.
+
+Very simple. I know those are circular definitions like what is a b?
+
+What is b a. But we'll get there. So what is cryptanalysis is the testing of security level of a cryptosystem.
+
+So cryptanalysis is testing whether or not the cryptosystem is robust.
+
+And a crypto algorithm is a mathematical functions that used to encrypt and decrypt.
+
+So basically the the algorithms you are use in order to convert.
+
+Hello into something else. And then I used to convert that something else into hello.
+
+On the other side. Don't get.
+
+Don't get confused. So.
+
+This is a very, very simple way of encrypting.
+
+So we're not even thinking about anything else. We're just looking at a system of encryption and decryption.
+
+So we have the plain text is the original message. Hello.
+
+Then we we apply to the to the our message some sort of secret key which is a parameter or an information which we can use in the encryption process.
+
+And then we have once we apply these and well, I'll give you an example in a second.
+
+You will understand immediately. Hello. Modified becomes.
+
+Pizza. Oh, what a becomes a huge.
+
+Then h h h is decoded decrypted with the same key, and therefore we go from h h h to.
+
+Hello. Easy. So those are just the terminology.
+
+Plaintext is encrypted. We have the cipher text.
+
+Cipher text is decrypted and we get back to our original plaintext.
+
+Nothing complicated so far. So this is a simple symmetric key cryptography conceptual framework.
+
+So Alice we're always going to use Alice and Bob.
+
+Don't ask me why. It's just a convention if you are not if you are not if you are not that much into Alice and Bob, you still have Charlie.
+
+And if you don't like Charlie, I mean, come on. Uh, well, what do you want for me?
+
+We only have Alice Melbourne. So you pick one. So Alice wants to send, uh, a message to Bob.
+
+So Alice but wants to encrypt. Wants, um, wants to make sure that the communication is secure.
+
+And he's hid it. So at least he's selling.
+
+Is selling to Bob that. Uh, Charlie.
+
+Is nasty. So Alice is applying some key.
+
+To. I encrypt the plaintext into the cipher stacks.
+
+Charlie Nasty becomes in the cipher text.
+
+Charlie is good looking. Charlie looks at the server text and said, Charlie is good looking for him.
+
+I don't think Alice is telling me that I'm good looking because I'm not good looking.
+
+So I'm trying to use cryptanalysis to decrypt without knowing the key.
+
+He may be successful, and if successful, he will be able to read the actual the actual messages.
+
+Uh, Charlie is not good looking. So let's say that in this case, what will be this?
+
+The key. Every time I say something that is, uh, yes is actually no.
+
+So Charlie is very good looking. The key.
+
+The key is everything. Every time I say that something is, it isn't.
+
+And Bob knows that every time I say something, that it is.
+
+It isn't. That's the way we should decipher the ciphertext.
+
+Now, if Charlie understands these. He's able to decipher the cipher text as well.
+
+Otherwise is not. Now, to give you the very, very famous example of a of a secret key is the Caesar cipher.
+
+Do you know who Julius Caesar is? If you don't know, I think you should stop here.
+
+Go back to school. Get a proper history lessons from the Julius Caesar in the Roman Empire.
+
+It's one of the most important Roman emperors, uh, who ever existed.
+
+He developed a simple transposition cipher named the Caesar cipher.
+
+And guess what? It was very complex. Very complex.
+
+The the key is three. What does it mean? That you pick the alphabet?
+
+You rotate the alphabet by three position and that you have the letters that, that that correspond.
+
+So let's let's have, uh. Uh oh. So, so so the alphabet is shifted by three position and then.
+
+Right. So basically A becomes d, b becomes e, c becomes f.
+
+If you know that the key is three, you receive the text,
+
+you move the letters and you back and you you are able to read what Caesar as been sending you.
+
+Easy. This is an example with a sort of the Caesar.
+
+Key. The key is 19, so you move.
+
+You move by 19 positions. The letter of the alphabet.
+
+So hello becomes. AC.
+
+XY xy. And then the cryptid comes back to a low.
+
+Easy. Difficult. Is that okay with the for crypto?
+
+Cryptography would have been more difficult. And that's it.
+
+I mean, if you learn something new already. What is cryptography?
+
+What is the point of having cryptographic things? Is just the heat hiding communication.
+
+Now, obviously it's not that it's that simple. I'm not trying to be giving you some hope.
+
+But. What is the problem with symmetric key?
+
+This is simple what it is exactly. Because it's simple.
+
+It's also it's simple with the modern tools by the way.
+
+Because imagine back in the Roman times 2000 years ago.
+
+Wasn't that simple to try and try and try every single position in the, you know, in the alphabet.
+
+And even you didn't know that you may have different type of secret keys.
+
+But now with the computing power that we have, we can very easily break these type of, um,
+
+a cryptography because we can there are a number of tools that we can use with our powerful computer.
+
+We can run frequency distribution letters, for instance. So we can try to infer based on the frequency of the letter.
+
+We superimpose that on the ciphertext. And we can try to decode that, uh, that uh what is the message.
+
+And that is called brute force attacks. So we have 26 possible keys since the English language has 26 letters.
+
+And there are ways in which you can shortcut the, the, the system.
+
+But you see, it's quite easy to break into or to break this type of, uh, uh, cryptography.
+
+And that is where we get to asymmetric cryptography.
+
+Okay, now things start to be interesting, but we need to have a little bit of a look of, you know, of the history again.
+
+Now we jump 2000 years from the Roman, the Romans to the Second World War.
+
+And. Obviously. Think of.
+
+Things have changed. One one thing have not change. We are still dealing with symmetric key cryptography.
+
+You will be surprised.
+
+Yes, there was no asymmetric key because obviously up to the 70s from the 70s on where we have the development of symmetric key.
+
+Up to the Second World War, we had pretty much, uh, symmetric cryptography.
+
+And, uh, what happen is, um, that it's like the Second World War really showed all the difficulty of symmetric cryptography.
+
+What is immediately for you in your mind? Look at the Caesar.
+
+Think about this. Caesar. Uh, cipher. What is the main problem with the Caesar cipher?
+
+Same key. Okay, perfect. But still. Do you see any other problem?
+
+Assume you are sees a UX are role and you are you know, the back.
+
+Then you know the Roman Empire was up to Scotland. Okay.
+
+So the entire UK, the the entire England was part of, was governed by the Romans for 500 years, more than the current king.
+
+Not many people realize that, particularly those, you know, that have this sort of idea of a British ethnicity.
+
+But anyway, so. You see, Joe was governing from the lower, the southern part of Scotland.
+
+Not even the Romans were able to conquer the Scottish, by the way, but so from the lower, from the lower parts of the south of Scotland up to Egypt.
+
+Do you see a problem? What is the problem there?
+
+Communication. The key to all the generals. Everywhere.
+
+Key communication and sharing the key. Is very difficult.
+
+Also is very dangerous. So you have a logistical problem and you have a security problem.
+
+A little bit like. Basically passing on this key from Rome to Scotland to Egypt in the road during the Roman Empire.
+
+Not easy. The moment you have the key, the moment you know that the.
+
+The moment you know that this is the. The keys. Three.
+
+The entire communication. Uh. Uh, apparatus of the, uh, of the Roman army is gone.
+
+So the entire secrecy is gone. And this is exactly what happened to the Nazi.
+
+So they had obviously the distribution mechanism was very, very sophisticated.
+
+The private key was changing every 24 hours was much more complex.
+
+But luckily one of ours, one of, uh, Alan Turing.
+
+And his team were able to break the machine.
+
+Break into the machine who was creating the keys?
+
+And they were able to uh uh uh, break into the machine means that they were able to decode, decipher, decrypt the communique.
+
+Not all, but most of the communication. The Nazis were starting to exchange with each other.
+
+Therefore they knew where the Nazi war would be. And that led to eventually the defeat of the Nazi.
+
+Oh, on that, on this front. Thanks, God.
+
+So. Uh. And that's why Alan Turing is so famous.
+
+And that's why we all should be very grateful to to to him.
+
+Despite the fact that we sterilized him because he was gay. But, uh, that was the 60s or the 50s.
+
+And I remember when we were when it was likely things have changed for the better now.
+
+Uh, but let's not forget. Just just to make sure that, you know, we have all all points taken.
+
+Good. And if you're, by the way, if you want to watch, uh, a very beautiful movie on, uh, I don't know if you have watched it already.
+
+It's called The Imitation Game is with, uh. Is with Kerry Knightley and Benedict Cumberbatch.
+
+It's a very beautiful movie on the life of, uh, of, uh, of Alan Turing.
+
+Uh, if you watch anyone a couple. Yeah. I think is really good.
+
+Right? You can confirm. Right? Very, very sweet movie as well about the human character.
+
+So that behind the, uh, the historical figures.
+
+Okay, so we have seen so far we had enough about symmetric cryptography.
+
+We have seen that. Have you know that the distribution problem is too big to overcome.
+
+So from the 70s onwards. Pretty much recently, like 50, 50 and 55 years ago.
+
+Uh researchers propose to use different keys for encryption and decryption.
+
+So before we have one key to encrypt one key, the same key to decrypt.
+
+Three and three. Now we have two.
+
+Two different keys were proposed. One for encryption and the other one for decryption, called asymmetric key cryptography.
+
+This. Asymmetric cryptography. Cryptography relies on one of these so-called public key infrastructure, what is called public key infrastructure,
+
+because we have one public key which is used to encrypt, and one secret key, which is used to decrypt these decrypt or decipher the ciphertext.
+
+Uh huh. So now we are starting to understand why we need two keys.
+
+Okay. All right. So the sender can use the receiver.
+
+Public key. To.
+
+To encrypt the message and I send the message.
+
+And then the message is this cipher with the private key of the receiver.
+
+You follow? You are. You are with me. Perfectly.
+
+And conversely, you can sign off that message that you're sending over to the public key of the receiver with your own private key.
+
+Which means that it comes from you. So you already start to see why.
+
+Where is this going? Okay, well, let's visualize it with our friend Alice.
+
+Bob and Charlie. And because if you don't like Alice, Bob and Charlie could be anyone else.
+
+Okay. Alice or anyone, just in case some people measure.
+
+Oh, no. I feel offended by Alice, Bob and Charlie. They're fine anyway, so I.
+
+By the way, I never had any, any, any complain or anything. So I'm just making this stuff up because I like her.
+
+I like teasing you. Uh, you know, with the culture war going on, it's just funny.
+
+But, yeah, I never had any problem in my students. Always been super nice.
+
+So Alyssa, Alice or anyone else can use you know, Alice uses Bob a public key.
+
+Where am I sending this to? Bob. So I need to use Bob address.
+
+And Bob address is Bob public key? I use the Bob's public key to, uh, create move the plaintext into the ciphertext, and then I send it over to Bob.
+
+Bob uses his own secret key to decipher the ciphertext into the text.
+
+Charlie needs to again dodgy attempts to decrypt without the key, and possibly replace it with a forged one, because Charlie can do two things.
+
+Number one spot on them. Number two spy and change the message or the content.
+
+This is the, you know, the mathematical visionary. But this is very much a step by step.
+
+So Bob generates a secret key, a public key.
+
+Alice applies the encryption method using public key, Bob's public key, and therefore the, uh, from that goes from the text plaintext to the cipher.
+
+And then Bob's uses that secret key is secretly to decrypt the message.
+
+Okay. Now, this is because this is a two key two key system.
+
+So we have an encryption and decryption. Uh, system.
+
+And we also have the signature. So on the one hand, we send the message.
+
+On the other hand, when it needs to be addressed to just to you.
+
+And then on the other hand, I can sign off. I confirm that that message comes from me with my own secret key.
+
+So Alice uses its own secret key to confirm to sign the message.
+
+In reality. What Alice does is Alice signs the hash of the message.
+
+What is a hash? Stay with me. We'll stay.
+
+We'll explore that in a few slides. So Alice signs off the message.
+
+Send the text to Bob using Bob's public key, and Bob can verify that that message signed by is signed by Alice legitimately using Alice Public key.
+
+So you have this double y double way in which you can.
+
+It works. It works because you send from A to B, and B can verify that A is the right send.
+
+Makes sense. So this is a bit more complicated.
+
+But on a conceptual level it's still quite easy to get.
+
+And that is exactly what I just mentioned.
+
+Uh this is another this is another figure that you can it helps you, uh, visualize conceptually what happens.
+
+You know, your, uh, the once you sign the, the hash that you sign is a little bit like a fingerprint.
+
+You know, the finger. The most important thing is that the fingerprint doesn't tell anything about you, but it is unique to you.
+
+So you just see a fingerprint. You have no idea who is that person.
+
+But if you know that that fingerprint belongs to you, then is unique.
+
+Okay. Well, and this is also a very a quick table for you to make sense of the two systems that we have seen,
+
+symmetric encryption and asymmetric encryption.
+
+Questions on symmetric and asymmetric encryption.
+
+So remember symmetric encryption. One key. Caesar cipher key three.
+
+Can you do. It is symmetric. We have two public and private.
+
+Then we have how do we protect the key.
+
+That is the most important part for us for symmetric encryption.
+
+Because once the your your key is revealed that's it.
+
+In the case of a symmetric one can we share one of the two keys all the time.
+
+Yeah. Why do we have why do we want to share the public key.
+
+So to send or to receive the to send the money to the people that will send the message to the person that I
+
+want to send the message to or to for the person who receives to check that that is actually coming from me.
+
+Okay. Now, it goes without saying that the speed of the symmetric encryption is much faster than the speed of asymmetric one,
+
+which is much slower because it involves these exchange of double keys and one.
+
+Now I'm not going to go, okay, I think I shall give you five minutes break before diving into the primes,
+
+the modularity matrix, and a little bit of math. But I promise you I will keep the math to the bare minimum.
+
+Okay? Take well-deserved seven eight minutes break.
+
+Again, sorry, typically 1015, but today we don't have enough time.
+
+Well I'm being I'm going one real good slide 30 out of 50.
+
+So we are good. We should be able to make it until then. We are not good track.
+
+Maybe I will just do a 5 to 10 minutes of your. Oh, you can take a 1015 but I will go a little below.
+
+Over. Oh no. Some of you cannot write. You have another class.
+
+Take take take take this the break. But faster you know 15 minutes faster.
+
+So it's ten minutes. Yes.
+
+You. And we are actually we are doing really well.
+
+They mentioned we are 30 just as like that just 20 slides ago.
+
+Oh well one is summary okay so is 19.
+
+Okay guys as I mentioned I try not to kill you over here with the math.
+
+But one thing is important here, which is the concept of one way function.
+
+Uh, the way of the way to think about it, uh, is the, the if you think about it,
+
+it should not be possible for Charlie or anybody else to very easily, uh,
+
+derive the attack plaintext from the ciphertext just by looking at the public key,
+
+because without saying because one element of the key is public anyway.
+
+So if it's very easy to derive the public key from the private key.
+
+So sorry, the to to derive the private key from the public key, then there is no point of having two keys.
+
+Having said that, let's take a step back.
+
+One thing that most of you have probably and not have done in school or even a university, unless you really come from,
+
+uh, uh, computer science, ah, core computer science program is the concept of, uh, uh, modular arithmetic.
+
+I don't know if you have any of you have you have done a model. Perfect one to show, I know.
+
+Come here. So I'll try to explain in the easiest way possible.
+
+So, uh, first and foremost, most of you know what prime for prime numbers are.
+
+So prime numbers. Uh, find out the prime number is a whole number with which it can only be divided by itself and one.
+
+Okay. Res. So you can only divide that particular number by one and itself.
+
+So say to seven 2327.
+
+They are all prime numbers modulo arithmetic involved performing operations instead of on a line,
+
+which is typical what a normal arithmetic is doing, not on a line, but on circles.
+
+Okay, on loops and you probably knows loops are called modulus.
+
+Now you probably are very confused. Very simple example 39 divided by seven.
+
+If you look at a calculator, it's 5.57.
+
+Okay. This is in standard arithmetic because you have five plus a little bit.
+
+Linear. But assuming that the modulus.
+
+So the circle is seven, then 39 divided by seven is five, seven, 14, 21, 28 with a reminder of four.
+
+Okay, so it's circular loops. So the notation is 39.
+
+Mod seven is equal for. Another example.
+
+An easier example if you're still confused, is seven.
+
+Mod seven is zero because you just have one loop and that's it.
+
+Not in many loops. So the reason why we use uh uh uh, crippling cryptography, uh,
+
+modular arithmetic is because it's very easy to form rings, groups and fields with those with Mod artifacts.
+
+And we'll see why this is very, very, uh, important for public cryptosystems.
+
+Oops. Uh, okay. Before continuing, another important thing that we have to take, take into consideration under our math belt.
+
+Uh, a little bit of refresher here is the integer factoring problem.
+
+So the basically it links to the difficulty in computation of large, uh, or large composite integers into their prime factors.
+
+So basically it's difficult to get the prime factors if you are very large composite integers.
+
+And now we also have the discrete logarithm problem which given a number a and b but so giving a
+
+number a and a prime number and the function f b uh a uh b exponent mod n is a one way function.
+
+What does it mean when we function? Very easy.
+
+It is very easy. Um, if you have this function, it's very, very hard to calculate.
+
+Emby. Especially if end is really large.
+
+Very difficult.
+
+Okay, but if you have some other elements, perhaps a second element, a public and private key, then it becomes very easy to compute that B.
+
+Uh huh. So, you see, we need to we are using mathematics whereby if I don't give you anything,
+
+is really, really complex for you to solve a certain mathematical, uh, operation.
+
+But if you have an extra piece of information, it becomes much easier.
+
+And guess what? Charlie doesn't have any information about the two A and B, they have two pieces of information.
+
+They have the public and private key. So you see how they abstract mathematics can be starts to become closer to our problem.
+
+We need to have a situation where if I give you something out of the blue, it's very difficult for you to compute.
+
+If I give you something extra for you is much easier to compute.
+
+And this is exactly the concept of one wave function. So it's easy to go this way, but it's very hard to go the other.
+
+So one way functions are easy to compute but very difficult to compute their inverse function.
+
+So, um, in the first, from an historical standpoint in 1977, remember, public key cryptography started in the 70s, right?
+
+So in the 70s, uh, arrive as a shammy and other one, also abbreviated as RSA, proposed an algorithm using a trapdoor function,
+
+which is a function which is easy to compute in one direction and very difficult to compute in the opposite direction.
+
+Unless. And this is the big important part.
+
+So is difficult to compute.
+
+Is easy to compute in one direction, but very difficult to compute the opposite unless additional information is provided to you.
+
+Is the concept of one way function clear. Because this is all you need to know.
+
+But if I'm giving you. If I would have ask you what is a one way function before you coming into this class, what would be your reply?
+
+I'm sorry. I didn't know that. You know, it's driving me nuts.
+
+Can I go that way? I'm sorry. I didn't know that. So that's it?
+
+That's it. So an a user creates and publish, creates and publishes public keys based on two large prime numbers.
+
+So we have two large prime members along with an extra value.
+
+So the prime numbers are kept secret. Messages can be encrypted by anyone, by public key, but only be decoded by someone who knows the prime numbers.
+
+And it's prime numbers, you know. So we have prime numbers and some auxiliary extra value.
+
+So this is a numerical example just to make clear that you, uh, your, you know, uh, all works is very easy to go through that.
+
+So this is an encryption and decryption. So we are using RSA.
+
+So the, the one from the substitution the one from the 70s.
+
+Uh, so we have two large prime numbers, P and q.
+
+We compute the modulus, which is an equal p multiplied by q.
+
+The public key includes m and then exponent e, while the private key includes an and then exponent d.
+
+And that is what we are doing. So the sender encrypts the message am converting is the converted numerical value.
+
+So we have uh sees the ciphertext ciphertext.
+
+Once we have we did the the encryption.
+
+Then we do the decryption. Using the private key.
+
+The private key is exported in the here and the the private key.
+
+The where the public key includes an and an exponent d and the public key includes an exponent e.
+
+So e is the exponent. This one, d is the exponent for the private key, and we with some more mathematics,
+
+which we are not going to go into the nitty gritty of, you can retrieve your message.
+
+Again, you don't have to understand the math. It just follows conceptually, conceptually.
+
+Can you can you hear me? Yeah. Conceptually is a clear.
+
+So we have some mathematical properties. We are taking advantage of some mathematical properties of large prime numbers.
+
+That allow you. Sorry. Stuck.
+
+Yeah. That allows you to encrypt and decrypt messages.
+
+Okay. And this is this is yet again another example for those of you wants to go into the nitty gritty.
+
+And this is there is also an example here following the page 95 of your textbook.
+
+So if you want to go even deeper you can write exactly the same logic.
+
+So let and be the product of two primes.
+
+So we have two primes two primes multiplied together giving an and then select a specific number e using the greatest common divisor g gst,
+
+and published the pair of numbers and an e.
+
+So we have one the product of the prime numbers and the greater a greatest common divisor.
+
+So the private key d is derived from p q, and so we have three elements.
+
+We can derive the product q from those three elements. Once you have the private key you can fairly easily derive those three.
+
+But if you have those three you we should be very, very difficult for you to derive the private key.
+
+Otherwise it's pointless. And now you can use them to the, uh, uh, to encrypt and decrypt.
+
+Okay, now we finally arrive to crypto.
+
+I promise a crypto currency, no cryptography and one.
+
+So why have we said so?
+
+It took so much 35 slides to get here because believe it or not,
+
+modern cryptocurrency rely on cryptography and a very specific type of cryptography, which is called elliptic curve cryptography.
+
+Now what we have see is a simplified.
+
+This one is one a RSA is a very first type of public cryptography infrastructure.
+
+And he's based on more modulus more exponent exponent mod n.
+
+Write exponent mod n. And this is using RSA encryption.
+
+Another alternative a trapdoor functions. What are trapdoor functions are functions that are very easy to compute in one way,
+
+but very difficult to compute in reverse unless some extra information is provided, and therefore.
+
+So we have RSA is exponential mod n and then we have l gamma which is another very famous I think you have done probably a gamma as well.
+
+Uh, discrete logarithms mod p. Instead of having the exponential you have the discrete logarithm.
+
+That's why we use the integer.
+
+That's why it's important to have as a background the integer factoring problem for factoring large prime numbers, and the discrete logarithm problem,
+
+which focuses on uh, the difficulty, uh, in retrieving the the the function, especially if here n is very is very large.
+
+So those all those are all the properties of advanced mathematics which are used in order to provide a two,
+
+uh, two piece of information that allows you to put it to set up in place a working public infrastructure.
+
+Now. Elliptic curve mod P is elliptic curve cryptography.
+
+So most cryptocurrencies rely on elliptic curve cryptography.
+
+Okay. Now the difference is that while the RSA is based pretty much on prime numbers, large prime numbers.
+
+Elliptic curve cryptography uses. The uh uses the properties of elliptic curves.
+
+So instead of using two large prime numbers, we take two points of.
+
+The elliptic curve. Instead of two large primes, we have point the two points.
+
+So in particular there are thousands. There are different types of elliptic curves that you can pick.
+
+Um, the one used by Bitcoin to create, uh.
+
+Uh, to create the public to, to support the public private, uh, the public infrastructure is, uh, CSECP256K1, which is a lovely name, I believe.
+
+I mean, if I had a son, it would probably be called SEC 256K1.
+
+That is, the one ecliptic curve used by Bitcoin to implement that public key cryptography.
+
+And how do you get.
+
+How do you get Bitcoin public keys with a very groundbreaking with this very difficult mathematical equation.
+
+It's called a multiplication a equal a k g.
+
+What is that. So a is the public key.
+
+So the public key equal to the private key which is k which is a large number multiplied by g which is the generator point.
+
+Uh, on the curve. That's it.
+
+Now I know it's a bit complicated, but again, that's it. So you just need to generate public private keys.
+
+You just need to make sure that if you have the normal mathematics, you know,
+
+you can very easily compute this one or this one if you have this one is ten equal to.
+
+X multiplied by five. A k is two.
+
+But if this one is a massive.
+
+Number. And this is. A part of a elliptic curve.
+
+Believe me, going from A to K is not easy. And that's the power.
+
+And that's why you can share the public key. You can know how the public is computed.
+
+Why? It's very difficult for anyone like Charlie to derive.
+
+Okay. And this is how you build the infrastructure of cryptosystems.
+
+The very, very number one thing is accounts.
+
+This is how you create accounts. Now you will see.
+
+You will probably hate for me because. Oh, I thought it was just that it's a bit complicated, a bit more complicated than that.
+
+But we'll we'll go into the nitty gritty of how you go from here to an actual Bitcoin address every single step of the way next week.
+
+That's why I say next week is the last week when I squeeze your brains that will your brains will still need to be active,
+
+but it will be much easier later on. But you will see that I feel things that needs to be done.
+
+But for the time being, conceptually you are. Okay, so that's it.
+
+That's pretty much it. Uh. Okie dokie.
+
+Now, uh, the Bitcoin is now is not the only one.
+
+Uh oh. By the way. Questions? Yes.
+
+Yeah. What do you see that these that you see from that.
+
+Yeah. It's a generator point. So is linked to the curve.
+
+So is that randomly selected? She does things like that.
+
+Yeah. No, public key is not fixed.
+
+Public key is the result of. Yeah, yeah. Yes.
+
+This is a long one which is fixed. Yeah. Select from the random.
+
+No no no. It's every single curve as a generator point to.
+
+So you. Again. Stay with me.
+
+Next week. I'll show you exactly the full the full story.
+
+So for the time being, I don't. I don't want to put too much on the plate.
+
+I think I already over abused your patience.
+
+Well, first off, Let It Be is clear that the public key is generated by this pub.
+
+The private key. Multiply by a generator of point G. And this is creating the keypad which makes.
+
+This is a tray trap fruit. Uh uh uh a trap.
+
+So a trap door function, which, uh.
+
+Is very difficult to is very easy to compute one way, but very difficult to compute that way back.
+
+Is it clear? That's what is important to me. Now.
+
+A elliptic curve. Uh. Uh, cryptography is not just used by.
+
+Bitcoin is actually used by.
+
+Many of the different types of organizations, including the U.S. government, in fact, the US government.
+
+Uh. Favorite elliptic curve is sec P256R1.
+
+Which is different from our lovely. K1.
+
+Why do you think bitcoin picture one different from the U.S. government?
+
+Because those curves is very complex mathematics.
+
+And those curves may, may, may, may have a backdoor hidden somewhere or a way in which you,
+
+as you pointed out earlier, they can be cracked, cracked, that can be act.
+
+And therefore, uh, they were very much not, uh, uh, inclined to select the same one that is provided by the US government.
+
+And you see, while RSA relies on user supplied parameters, SEC depends on at least the provided,
+
+uh, um curve, which is what your colleague was mentioning earlier as well.
+
+So you do have some. Third party is in the selection of the curve is the one.
+
+And why is that the case? Because if you select multiple curves, there is no way in which you can reconcile the the account.
+
+So let's put it this way that you can not link those two things that rely on different on different elliptic curves because they will not match.
+
+When you are trying to corresponded to. Now, what is interesting is the key length in terms of the public key.
+
+So when I, when I,
+
+when I show you there is a little bit misleading because effectively that multiplication typically uh provide you with the public key.
+
+Uh. Which is about weather and political for elliptic curve.
+
+Is about 512 digits long.
+
+It's not exactly a small number. Okay. Now, for those of you who don't know what a beat is, is A01010101010.
+
+So in this case is 512 A011, a string of 010101010100001111.
+
+Okay. This is it. But the good thing though is that in electric curve, uh, cryptography,
+
+the keys are much smaller than in RSA or in even in symmetric one one non symmetric one is more easily smaller but is very easy to crack.
+
+But you see how smaller is compared to the RSA.
+
+Why do you think that's the case? Why do you think Bitcoin picks the elliptic curve cryptography over RSA?
+
+For efficiency. Very good. Why?
+
+Why is efficiency really important? You need computational power.
+
+Yeah. Well. Energy's in. No no no no no no.
+
+But you are you are on the right track. Remember the notes.
+
+How many nodes do we have in the award? Over 20,000.
+
+If we have a very heavy. If we have a very heavy network.
+
+Is it easier to spread around the globe on or is other?
+
+Many because it's heavier. And therefore you need more storage.
+
+Do you know how big is the entire Bitcoin blockchain today?
+
+Yes. The entire history.
+
+So when you download the entire Bitcoin blockchain history, do you think it could fit on your laptop?
+
+Now? Think twice.
+
+Um, how many gigabytes do you have on that? Okay.
+
+Not wrong. Sorry. Wrong one. You. Uh.
+
+Not everybody. Come on, guys, I mean, I understand that, you know, one thing is, uh, gamma l gamma.
+
+We're talking about crypto. Advanced crypto. You don't even know how many gigabytes you have in your laptop.
+
+Come on. Okay. Someone over there?
+
+How many? How many do you have? How do you do? 16.
+
+Now we need to be more than 25, 25, 20.
+
+Not not on Ram. I'm talking about the gigabytes in your memory.
+
+I drive by one 2500.
+
+Oh, yeah. You can make it. You can. Always is around 300GB.
+
+That's one terabyte if you have one terabyte.
+
+Oh, I should have selected my wife, then. I'm sorry.
+
+I should have picked you. So is around 300GB.
+
+You can download the entire thing. Of course, if it's like a 300,000 terabyte only massively large node, would it be able to host that?
+
+But if it's like a few hundred terabytes, a few hundred gigabytes, then it is possible for many nodes around the globe even here.
+
+No. You know, you probably know. You certainly know you.
+
+Come on. Got you. Yes. So we have a couple of people here who can actually become tomorrow, uh, the Bitcoin nodes.
+
+You see why it is very important to. And you will see that the effort of the bitcoin uh, network, because it is a public open network,
+
+it's going to always be to find the leanest possible solution.
+
+The one that occupies less space possible.
+
+Why? Because you want maximum distribution and decentralization.
+
+And now obviously one of the issues with asymmetric cryptography.
+
+Well, in RSA, if the two primes are small, you can guess them if they're very large.
+
+So, uh, creating the randomness necessary to provide proof to prove, to create a, uh, accurate, uh, uh, random enough numbers is difficult.
+
+We'll talk about more about randomness next week. And obviously quantum.
+
+If you probably hear quantum quantum quantum here. Quantum they're quantum everywhere.
+
+So algorithms like Shor's algorithm could render RSA, RSA a x E the the ecliptic and elliptic curve cryptography obsolete.
+
+And in fact, you know RSA elliptic curve they are unknown quantum resistant.
+
+The the threat is real. Now there are on the on the positive side, there are a number of new algorithms that are quantum resistant,
+
+such as Ashby cryptography, la lattice basically encode.
+
+Basically these are very complicated. We're not going to go into much detail here.
+
+But what I want to show you is this. So this is a figure from this here I believe.
+
+From my report. I, uh, that Cambridge, uh, uh, put out they asked me to review that, uh, and, uh,
+
+and it was a very interesting, uh, review for me because, I mean, I provided good feedback according to them.
+
+But I want what I want to show you is that this figure is nice. So this is where we are now.
+
+And this is where a lot of the current blockchains are, were not that far.
+
+Yes, we are still and there is still a little bit to go,
+
+but perhaps we they are in one of our capacity for delivering high quality quantum computing will reach the danger.
+
+The, the, the, uh, the area of the blockchain threat area.
+
+And by the way, this is not true just for blockchain systems.
+
+This is also true for the US government systems.
+
+The the WhatsApp, anything. So when people are pointing out against crypto and say, oh, what about quantum?
+
+If there is a problem with if quantum, there is a quantum leap tomorrow, the last thing I'm going to look at is my crypto portfolio.
+
+So are the first thing I'm going to look for is if is my car still in the garage or been hijacked somehow or whatever, or like whatever he's.
+
+And I still have money on my own bank account. Then those type of problems.
+
+Uh, yeah. Everyone is talking about it.
+
+And of the next ten years in crypto will pretty much be on the race on quantum.
+
+So you can see here, uh uh, Bitcoin uh, top priority Bitcoin developers top priority is to make Bitcoin quantum resistant.
+
+The same for Ethereum. Solana recently announced that they developed a vault, which they say is they claim is quantum proof.
+
+I have no idea. But you see, this is very much in the news now.
+
+The last few bits, guys. Just eight slides ago.
+
+Plus the summary. Okay really quick.
+
+So now we hear the last bit of information here.
+
+And I'm really glad we are. We were able to make it. Against all odds.
+
+I have to say, uh. So you are positively impressing me.
+
+Or unless you are really, really good at pretending because most of you are like this.
+
+So, um. Some of you are like, you know, like the sunglasses with the eyes on it.
+
+On it. So. What wash function.
+
+We've been hearing about hash functions are functions are functions.
+
+Well. The easiest way. To think about us.
+
+Function is think about cats.
+
+And you know who doesn't like cats? Cat person?
+
+Yes. Yes. Yes. We have 3 or 4 really strong cat person.
+
+The rest of you can just go. No, it's just the.
+
+That's the. That's the door. Uh, so think about suppose you want to create a crypto hash of your favorite cat picture.
+
+This is clearly my lovely grumpy cat over there.
+
+Because who doesn't like a good old chubby, grumpy cat?
+
+So. The the a hash function is, uh, an algorithm which is able to.
+
+Uh, create from any type of input you put in.
+
+Affix output or hash.
+
+So basically transforms videos, pictures, files, whatever.
+
+My grandma's birthday, whatever it is creates. One.
+
+Fixed length. Output. Not the same output, just an output which has a certain length.
+
+In this case. The um.
+
+In this case, most of the cryptocurrencies use the US.
+
+The. Well, I'll talk about the s-h A256.
+
+So. What is this, a new. You may think like.
+
+Okay, hold on a second. Francesca. You told me a two, five, six bit is A256010101.
+
+So is a string, which is 250 digits long.
+
+Right? But I don't if I count here, I don't count 256.
+
+Right. Where is the rest? Truth is, unless you're from computer science, you would probably recognize that.
+
+But the truth is. That for some, uh, obscure reasons.
+
+Because, you know, I'll get to that in a second. So some people think that this is more easy to read than 250 01010101.
+
+Now, I would object to both, uh, just like.
+
+No, but. The two 5256 a bit of binary swing, the 010101.
+
+They are typically represented in computer science by Excel decimal numbers.
+
+So. There are 64 digits.
+
+What is the hexadecimal alphabet? We'll again we'll cover that in exa in detail next.
+
+So uh, next lecture. But for the time being think about it.
+
+And the extra decimal number here is a way for you to convert 256 digits long string into 64.
+
+So if you count all this, you will see that these are 64 either number numbers or letters.
+
+Okay. And this is done for readability.
+
+So assume that every single time you have an input, your output will be a 64 digit.
+
+Now. Why do you need to have that?
+
+So typically hash functions are really really easy.
+
+So uh, really helpful if you want to very quickly and easily check, um, data data efficiently.
+
+What do I mean? If you have 20,000 different files and you want to make sure that the 20,000 different files are present in here and,
+
+um, present in there, you create a hash of one. You create a hash of the second.
+
+If the hash is the same, you can be sure that every single one of them is exactly the same.
+
+Every single one of these two. If even one of the 2000 or 1 2 million different elements is different, the hash will be different.
+
+In fact, you can see here, if you put in the out, the input is hello, the hash is this one.
+
+Okay using as a tool to, uh, two, five, six.
+
+You put it in again? Hello? Hash is exactly the same.
+
+But if you put in hello without the exclamation point mark.
+
+Look at that. Look at the hash. Completely different.
+
+They the idea obviously again, this is not this is not (256) 010-1011 is instead expressed as an x additional number of 60 for this digits.
+
+Again. You can see, you can easily have like a capital letter here.
+
+It would have been completely different. So you start seeing why it is so difficult.
+
+So it's so easy, far from why it is so helpful to have these at our disposal as a tool.
+
+Think about the thousands and thousands and thousands of transactions.
+
+If we create one ash for every single transaction.
+
+We have a very well ordered system with unique values.
+
+Every single transaction that happened on our network.
+
+Instead of having to reconcile some weird, uh, uh, account management system and blah, blah, blah.
+
+Like, like a normal bank would do. Here.
+
+This is a very easy tool for us for helping.
+
+So what are the properties of our function? We are highly deterministic.
+
+The same inputs will always produce the same hash. Avalanche effect.
+
+Even a small change in inputs will produce a completely different hash.
+
+So if we take. One on 1000 files.
+
+We hash it well, we create a copy. We make one little change and we hash both.
+
+The two hashes will be completely different. There is a fixed up size which is also really nice and easy.
+
+The hashes always the same, the same size regardless of the input length.
+
+Always 250 256 bits or 64 hexadecimal.
+
+Uh pre-image resistance. So finding an input that produces the specific ashes computationally infeasible, requiring just brute force.
+
+Meaning there is no way you can tell me from this hash that this is my grumpy cat.
+
+Very simple. Okay. Uh, and, uh.
+
+Yes, I said she two. Uh, I said she. By the way, I apologies.
+
+I haven't mentioned that I should have. Asia is the shore.
+
+I hate when people use, uh, uh, acronyms without explaining them.
+
+So Asia is secure. An algorithm is just the mathematical formula that converts your cat into a hash.
+
+There are many different types of ash. Because those are rules.
+
+Uh, but they are very they are very complicated. This is more like beyond the scope of this module.
+
+Okay. But this refers to the set of cryptographic hash functions considered secure by the I and I SD,
+
+which is the National Institute of Standards and Technologies in the US.
+
+Basically the best algorithms that provides you with the strongest, the one way function functionality.
+
+So those are really, really tested and those have been tested a million, billion times.
+
+Nobody's been able to retrieve the, the, the cat from that particular input.
+
+So giving you the the output, there is no way for you to know what the input.
+
+In fact. Although they created more sophisticated ones, they are cool as a three family.
+
+So kind of the upgraded version, despite the fact that we still don't have.
+
+There was no there was no, uh, a certain, uh.
+
+Uh, certain attack on us, too. But we we created some more complicated one regardless.
+
+And the more complicated one, regardless, is adopted by the Ethereum network.
+
+Because they came off they came out in 2012. So as H8 two came, I think early 2000.
+
+That's why he's used by Bitcoin. And then I say three is it came in 2012.
+
+When was the Bitcoin uh launched in 2009.
+
+So uh was already out and about one was Etherium launch 2015 really good.
+
+Okay. So effectively what we're going to do next time we are basically done just
+
+the two slides and we are I honestly I can't believe we were able to make it.
+
+But I want to tell to finish up telling you just three more things.
+
+Number one. Uh Bitcoin employs employs the state of 60.
+
+So you will see s 250 256 everywhere.
+
+Every single thing in Ethereum is hash rehashed, rehashed, rehashed again.
+
+Because again, the idea is if you use one hashing algorithm, once is very difficult to go back to the grumpy cat assume what happens if I.
+
+If I do this and I take the hash of this one and they show the other one, and that's like 75 times.
+
+It's going to be difficult for you to know that that is the hash of a hash, of a hash of hash, of a hash of a cat.
+
+Okay. And if you find out that this is my grumpy cat, then you know you have wasted your time anyway.
+
+And, uh. And it's typically represented the next to decimal 64 digits.
+
+And the double action is used in block hashing address generation transactions.
+
+You will see everywhere in transactions block hashing address generation.
+
+And in fact we're going to look at hash immediately straightaway for for the block.
+
+This is literally just the last bit. It's very easy. Who doesn't like trees?
+
+Are you into sustainability? Oh, you think it's a scam?
+
+We are. We love trees. And everybody loves trees.
+
+I'm just Merkle trees here. So what's the difference? So I feel like I'm doing this five minutes from the from the end is difficult.
+
+So. Okay, guys, believe me, this is the last one, I promise you.
+
+Stay with me. In blockchain. Blockchain is a chain of blocks.
+
+We just mentioned that hash hashing is everywhere.
+
+Why? Because it makes it easy. Standardize and neat and light.
+
+Right. And unique. Yes. So we have in the Bitcoin blockchain we have a bunch of transactions.
+
+These bunch of transactions are hashed.
+
+Every single one of them. Then groups of transactions are hashed.
+
+Groups of groups of transactions. Are hash again, and then they create a marker route, which is their hash of all the ashes of all group hashes,
+
+that internal ashes of ashes of every single hash of transactions.
+
+And I can't believe I was able to say that continuously without having any problem.
+
+This shows you how many years I've been spending doing this.
+
+Now. The block the block had.
+
+So the one that you have at the top. So in this we just have done hashes of ashes okay.
+
+The hash of all ashes is called the market root.
+
+The these hashes attach inside the block header.
+
+So the block header has four different four different elements.
+
+The hash from the previous block, which is what makes the continuation is the chain of the blocks,
+
+is that is a chain, uh, linking together the different blocks.
+
+So that's why if I change something here, the hash of this block, which has nothing to do with this block, will still be different.
+
+Why? Yes.
+
+You see. You see why hashes are really important. If there is any funny business, you can spot it straight away.
+
+Straight away. You don't have to even go back all the way.
+
+You just know that if this new block header, the hash is different from the one that you should supposed to be.
+
+Then we know there is some funny business going on. And by the way.
+
+If the hashtags until here are correct, it means that the problem is in this block.
+
+So immediately you can identify the block in which the problem is.
+
+Beautiful magic. That's the magic of hashing.
+
+And therefore also you have the market root, which is the hash of all ashes, of all hashes, of all ashes.
+
+You have the, uh, the previous, uh, the hash of the previous had the, the timestamp when it was and the nonce.
+
+Now I the nonce is also the scope of this lecture. We will look at what is the nonce next lecture.
+
+But the nonce I'm giving you a little bit of a spoiler alert.
+
+The nonces that unique number the Bitcoin miners needs to get or guess in order to make that block in order to have the right to assemble the block.
+
+Okay. And that's it, guys, uh, I'm 59.
+
+Honestly. Applause to myself. The summary don't. What are you going to sell?
+
+One for one last. The ones last chance to go. Summary for today.
+
+You guys have been incredible. I have to be honest. Uh, cryptography.
+
+What is cryptography is a mechanism for maintaining the integrity of computerized record keeping.
+
+Is that clear? Awfully. Hopefully.
+
+It's clear now that it was at the beginning of this lecture.
+
+We look at symmetric cryptography and asymmetric cryptography.
+
+Asymmetric example is also called public key cryptography, which says that pairs operate on a key pair.
+
+Um operate operates a key pair paradigm public and secret um for transactional purposes.
+
+A digital signature is the main instrument that we use in distributed public ledger, uh, systems, where there is nobody checking your ID,
+
+but the way in which you affirm, uh, some serve the control over your offense is by signing digitally.
+
+And we have seen the building blocks, uh, based on cryptographic, uh, uh, uh, elliptic curve cryptography and hash functions.
+
+Uh, functions are everywhere in Bitcoin. They are used mostly.
+
+I saw you, I show you they are very much, uh,
+
+fundamental to keep consistency in the system and spot any possible possible corrupt corruption in the data of the blockchain.
+
+Guys, thank you so much. And I'll see you next week. I promise you, next week will be not easier.
+
+But we want more, more time. And then from the following week you will be so fun.
+
+Thank you so much for following until now.
+
+You are really good. If you have any questions, please do feel free to ask.
+
+I'm going to stay around stick around until 8 p.m. Does anyone have.
+

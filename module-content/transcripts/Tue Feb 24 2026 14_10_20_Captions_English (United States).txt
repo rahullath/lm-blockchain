@@ -1,0 +1,2853 @@
+[Auto-generated transcript. Edits may have been applied for clarity.]
+You need a coach. Coach. Coach Corso. I'll go with the coach.
+
+So you have to still check the coach track.
+
+The coach is. Here you are.
+
+Yeah. Then.
+
+Sofa. So, first and foremost, welcome back.
+
+Uh, today or today, about this week is a special week because first and foremost, we have, uh, new students over there.
+
+I don't know if you recognize him. That.
+
+Join us for today's lecture, and we are honored to have him.
+
+Welcome back in, uh, in the class. Come on in. Uh, he will be joining us for today's lecture.
+
+Uh, so in terms of the module, what?
+
+First of first things first, today there is no cryptography, no computer science stuff.
+
+So luckily for you guys, there is no more suffering with the, uh, numbers and whatnot.
+
+But today we are actually going to go into the nitty gritty of the financial side of it.
+
+Meaning after all, the module is this titled blockchain Financial Application and Cyber Security.
+
+You know, we have seen a lot of the security things, a lot of the what what constitutes a crypto system, a blockchain based system.
+
+So then we are looking a little bit more in details into the financial application aspects also.
+
+And in particular we are looking at stablecoins. We are looking at decentralized finance.
+
+We are looking at central bank digital currency.
+
+Finally. So three very, very important financial applications of blockchain.
+
+Finally, I will also provide you with the guidance of the group of some.
+
+I know that you, uh. Uh, looking for, uh, advice, and you're forming new groups and you're setting everything up.
+
+So we will go over the group assignment as well.
+
+And then in particular, if you have any questions, you can you can raise that.
+
+We'll also provide you with a formal guidance that you can use to structure your, uh, videos in your site.
+
+All right. Okey dokey. So first and foremost, let's recap where we are at and where we are headed.
+
+So how is how is this lecture placed in the larger context of as much as you know, we are starting with the very basics.
+
+We have built all that we have composed to assemble and analyze together all the different pieces that compose a blockchain based system.
+
+So starting with what is blockchain? Why do we care about it?
+
+How come you can you well, uh, blockchain being a subgroup or.
+
+Come on in. Coming back from here.
+
+So a blockchain being a, uh, a subgroup of DLT distributed ledger technology.
+
+And, uh. And then we move on and look into how you create open systems, permissionless public systems.
+
+How do you, uh, prove your identity in those systems?
+
+And that is where we explain in details. What is public?
+
+Private key? What is public key? How? From public and private key.
+
+We move into the, uh, realm of addresses or accounts or addresses, depending where we are.
+
+And how do we struct transactions?
+
+Um, uh, and how can we be sure that the person that is sending us the money that they give them in order and vice versa?
+
+Finally, we started to dive deep into the king and queen of the crypto market, which is Bitcoin and Ethereum.
+
+And we have seen that those are two very powerful, uh, platforms, but also very different, very influential,
+
+but very different in nature to the point where they could be considered almost as the two polar opposite,
+
+whereby Bitcoin is in the simplest possible way, interpreted as electro and electronic payment system.
+
+And that's it. While Ethereum, on the other hand, is a computer is a computer that can run code.
+
+It is also can also be used as a payment system, of course.
+
+But the cryptocurrency underpinning that you platform,
+
+which is ether either is very much used as a currency within the ATM planet rather than just a way for us to exchange value.
+
+Because you can buy gas, you can pay for transactions, you can or you can create business logics behind it.
+
+And we'll we'll see how that is the case today.
+
+Come on in. You know, you're a little bit late. Usually you come earlier and you're getting lazy over the weeks.
+
+I can see. No, I'm joking and joking. That's fine.
+
+Welcome, welcome, welcome. Um, so that is, uh, that is where we are at now.
+
+It again, as I mentioned to you earlier,
+
+understanding the first few weeks will serve you really well from today on from because we are basically approaching,
+
+we just pass half of the module and the second half is going to be building on the first off.
+
+If you don't, if you and if you don't have any understanding of the first half, you will struggle a lot with the second one.
+
+That's why I dedicated a lot of time, uh, building on that.
+
+Okay, so so far. So again, we start from where we left off.
+
+The context now is the follow. We learned of one of the theorem.
+
+We know that only theorem.
+
+You can do a lot of things and that and you know we know also that Bitcoin was uh proposed as an alternative to the traditional financial system.
+
+Now all those things are great. But we have one problem.
+
+That. Empirically we've seen that volatility particularly.
+
+Highs and lows without very distant from the average are incredibly common in crypto markets.
+
+And that is okay as long as the trajectory is upward.
+
+Uh, but it's not for everyone because as you can imagine,
+
+if you ask your grandma to hold an asset to buy Bitcoin based on your advice and then within a couple of weeks is down 40%,
+
+your grandma will probably have a heart attack or something. Okay, so this is a very, very strong, high, uh, highly volatile environment.
+
+And in general, this is not just your grandma.
+
+Everyone here will have another time navigating such, uh, ups and downs in order to to move this.
+
+The the the the, uh, friction that can also incentivize people to come on the crypto financial market.
+
+Bitcoin, uh, stablecoins.
+
+So we're basically emerging from the need to have some sort of a stable anchor to that particular, uh, volatility.
+
+How do we create an anchor within a system which is which is set up in a way whereby, uh, uh,
+
+is set up in a way that the wants to break free from traditional currencies like fiat currencies such as the dollar or the, you know, the, the euro.
+
+Well, we'll see how that can play out.
+
+But one very important thing that we can start seeing here is that the the introduction of smart contracts, particularly with the,
+
+with the standard E, R, c 20 that we discussed last week, already offers us a very important starting point.
+
+Why? Because what is NERC 20 guys we remember.
+
+What is it? Yes.
+
+It wasn't comes from. Yes, you need to do more for the nation.
+
+Blockchain? Yes. What is the ERC 20?
+
+We have two dedicated slides on that. This is a stunner for.
+
+But what type of tokens? Fungible tokens.
+
+Exactly. Very good. So fungible talks and why and why?
+
+Give me an example of a fungible token. What is the difference between fungible nonfungible?
+
+One is. Yes. One is unique.
+
+So non-fungible tokens are every single token is has a unique identifier, while nonfungible tokens one equal one.
+
+We don't need to distinguish them. $1 is equal. $1 is fungible.
+
+If you give me $1 and and I give you another, if I give you $1, you give me back another dollar is the same thing.
+
+But if I give you a year, I can get this.
+
+If I give you, uh, a pen which is pink, and you give me a pen which is black, those are not the same one.
+
+If a one is a pink pen and the other one is a black pen.
+
+Thank you. So that is nonfungible or is that not the same?
+
+Okay, good. Now, as you can imagine, stable coins needs to serve the purpose of.
+
+Not avoiding speculative, uh, transactions because for speculation, typically you want to.
+
+You would prefer to stay within the realm of crypto crypto.
+
+So if we're speaking meaning Ethereum piece of, uh, Bitcoin and whatnot.
+
+So what they buy. So they are not really good that I would you would not invest in stablecoins to make money.
+
+Right. But you would need the stablecoin in case number one, you need them to facilitate the trade of other cryptocurrencies.
+
+So instead of having a currency pair whereby you exchange it for bitcoin,
+
+it's much easier if you have an anchor stablecoin or an anchor uh, currency in between that can help you help you set up the exchange rate.
+
+So say bitcoin changing to a stablecoin backed by USD.
+
+So it's basically as if I'm changing that for USD. And then that USD can be exchanged for eath or in other currency.
+
+Does it make sense? It makes you much more easier because most of us think in USD or British pound.
+
+So we don't think, you know, how many bitcoins do you exchange for eath or vice versa.
+
+So facilitating transaction in crypto markets is number one.
+
+Number two allowing kind of exposure to off of uh, off chain real assets is like you don't probably price your real estate property in in Bitcoin.
+
+You price it in USD or you know, GBP.
+
+Finally serving as a store of value. This is particularly true now so far.
+
+We've seen we've often criticized uh, uh, fiat currency for not really being a store of value.
+
+I showed you how much money you could, but you could, uh, well, uh,
+
+how much money you needed to eat a meal ten years ago and how much money you need to eat a meal today.
+
+And you could see that probably as double and therefore inflation and one of, uh, play an important role.
+
+However, it is a important sort of value could be even in the short term.
+
+What does it mean that if Bitcoin is going from 20, $20,000 to 100,000, perhaps you could consider.
+
+I know that the crypto maximalists will say, no, you never sell Bitcoin.
+
+You just keep it. But you may consider cashing out. Keep your keep your, uh, keep your gains in, uh, in stablecoins.
+
+And then when Bitcoin goes back to 50 K, 40 K, one could decide to go back and buy or simply cashing up.
+
+I believe in Bitcoin. I want to move on.
+
+I want to trade other assets.
+
+I sell my bitcoin, I park my liquidity in USD or in USD linked assets and then I can go in and buy ETH or something else.
+
+I'm finally which is crucial is number four is providing liquidity.
+
+Again, if you want to do any type of sort of transaction,
+
+it's very difficult to do that if you don't have a very simple, relatable token which is mimicking what we are.
+
+Currency is as in USD or Euro of GBP.
+
+So there are two ways in which we can classify stablecoins.
+
+So there are three types of stable possible. Coins do not come in all sort of different flavors.
+
+One is the three are macro groups.
+
+Number one is centralized. And that is key.
+
+You know very well the difference between centralized in decentralized buy now.
+
+That's why we spend so much money in the first few weeks. Centralized capital intensive, fiat or commodity collateralized stablecoins.
+
+Don't worry we will have plenty of examples. All right. So this is well as usual we first set the scene.
+
+Then we look into the theory. And then I provide you with uh case studies or examples.
+
+So number one centralized capital intensive uh fiat commodity collateralized.
+
+Okay. So am I recording this. Yes, yes, he's recording and the mic is on.
+
+Okay, good. Uh, yes. So that is number one.
+
+Number two is decentralized or crypto over collateralized.
+
+Um, stablecoins. And again, you perhaps don't understand this as of yet, but what I'll show you, including numerical examples.
+
+You will understand.
+
+What does it mean to have a crypto over collateralized, uh, stablecoin, which is decentralized and, and and very capital intensive.
+
+And number three is again another decentralized stablecoin.
+
+But this time a is not backed is is not backed by anything is algorithmically created.
+
+And again this is a little bit even more complicated.
+
+But we will look into that because you know your master's students. So you should know this stuff.
+
+And you are very much on financial tech. So you need to know these rules.
+
+Okay. So I'll show you three, uh, three slides just to give you an idea of different snapshots.
+
+Okay. So this is just up to 2022.
+
+Then I'll show you 2024 and then 2026 okay.
+
+So to understand what how the difference uh, what how fast is this, uh, space moving?
+
+So this is the very beginning, the eve of stablecoins.
+
+Sorry, 2018 to 2022.
+
+What you will see is that there are the top five, uh, stablecoins by market cap with tether USD coin, Binance USD, Italians, the, uh.
+
+Bye. That. Okay. Now all of these.
+
+Five. Only three survive. The other two do not exist anymore.
+
+One was a scam. Another one was uh, was, uh.
+
+So imploded. Another one was withdrawn for regulatory purposes.
+
+Okay. So but the market the point is the market cap grew very, very rapidly, as you can see.
+
+Uh. The market cap grew align with the surge and explosion in crypto related trading activities that are linked to a number of, um.
+
+Uh, a number of different crypto verticals that were developed, such as decentralized finance and such as NFTs and so on and so forth,
+
+that needed that particular currency anchor that they need, you can use in order to make trades at ease.
+
+And you can see they grow from zero to a few billion dollars, plus a few tens of tens of billions of dollars.
+
+Man. This is 2024.
+
+And what happened is, is that, as I mentioned, a few went bust.
+
+We had a colossal failure of, uh, Terra USD, uh, which is a very interesting case.
+
+I remember that then I had one of my students.
+
+Well, actually, because the little ecosystem probably you have not heard about it, but the third ecosystem was a very big one.
+
+It's like Cardano today or Polkadot today. So it's my top ten, top 20.
+
+And I had blessed I had one of my students who picked Terra very enthusiastically for his individual assignment.
+
+And then it turns out to be a scam.
+
+And what he was like, super sad is, uh. And I told you, look, it's fine.
+
+Keep keep Terra for the individual assignment. Tell me why it imploded.
+
+And he made a he made a very, very interesting individual assignment.
+
+So this is also a good, good, uh, uh, good tip for you or your individual assignment.
+
+Don't don't be shy.
+
+Don't be surprised if you see some of those projects collapse, even very high profile with billions of billions of dollars in market cap.
+
+Um, so and then and then there are also some others that were strongly affected by regulatory uncertainty.
+
+So for us, the seat circle, which is a very prominent US based stablecoin issuer, went through a rough time.
+
+Around here, as you can see.
+
+So went up and then went down first because of a lot of regular entry are those and also because it was impacted by guess what.
+
+The train was not loaded. Not on the reverse.
+
+Something else is, is, you know, for the despite the fact that we will we will get into that later.
+
+But just to give you got just to give you a quick, uh, uh, a quick overview.
+
+Typically, the crypto markets are considered the Wild West, and the financial traditional market is robust, a solid one.
+
+Well, it turns out that. UCC had most of its USD reserves in a bank in California, which used to be called Silicon Valley Bank.
+
+I don't know if you heard about Silicon Valley Bank Silicon Valley when it collapsed and because USC was overexposed to Silicon Valley Bank,
+
+the crypto market was fearing that for good reasons that Usdc, uh, reserves were compromised.
+
+Why? Because of traditional financial corporations such as Silicon Valley Bank, which is, by the way, is not like it more than was.
+
+I think that in the top 15 or 20 in the US, based in California, who Silicon Valley Bank backed,
+
+Facebook backed Oracle backed, a lot of those big companies collapsed.
+
+Uh, so point is it's long story short, we are in 2026 today, and this is where we are.
+
+So those are the top ten stablecoins by market cap. As you can see further.
+
+And Usdc are still very much there as the same is done I think all over the world financial is the Trump,
+
+uh, Trump uh, backed um, something venture PayPal, you probably all know what is it.
+
+And ripple uses the one that was used also by the by the guys that came in first.
+
+Unfortunately today they are not here. They apologize uh, because uh, one of them, uh, had a pool in there.
+
+So what is in hospital or something? But they hopefully I was I know my students are thirsty.
+
+They are hungry. They are waiting for your for your snacks and one and they want to experiment with digital wallets.
+
+So make sure you come next time. So there will be adventure.
+
+Uh, okay. So this is where we are. And if you see the market cap market cap is staggering is very impressive.
+
+USD see that there USD has almost a 200 billion market cap.
+
+This is big numbers. It's not it's not small.
+
+Uh, all right. So, uh, and that's why I was saying this is no longer niche.
+
+And we'll try to put the stablecoins, the transactions that are, uh,
+
+happening on with stablecoins in context and compare that, say, with the ones that are using, uh, tether with visa.
+
+And as you can see, stablecoins adjusted on last like unadjusted, uh, even already moving more than the visa network is doing, which is incredible.
+
+Just insane. Even the adjust number nine figure, it's really, really strong and has been growing exponentially since 2018, 2020,
+
+where it was the beginning to the point whereby this is the main number of mentions of civil coins in the in the regulator U.S regulator filing,
+
+which skyrocketed. And those are some of the extra.
+
+Extra. So for some people, stablecoins are a pivotal part of our mission to advance global commerce by directly,
+
+directly addressing pain points our customers face today.
+
+And all the type of language and everyone now is on that.
+
+This year is the year of stablecoin. Everyone is talking about stablecoin.
+
+Okay, so back to our classification. We have fiat commodity collateralized stablecoins.
+
+Then we have the two decentralized one crypto over collateralized an algorithm.
+
+Let's look into those. Okay. So let's start with the simple one.
+
+The simple one is the fiat collateralized stablecoin. What is this?
+
+And this is, by the way, the most common of the largest. So those are any issue coin.
+
+Should be. It says that you have an issuer, a coin issuer.
+
+So a coin issuer is an entity, a company which is in charge of doing what?
+
+Of receiving your money and issuing that particular token on a particular blockchain.
+
+Very simple. So we have to.
+
+We have to two main. Uh uh uh, let me see if I have it.
+
+Uh, yes. So what do you see immediately?
+
+I already gave you. I gave you one sentence. What can you really tell me?
+
+I'm surprised that anyone that no one here raises as the franchise goes on.
+
+And he. Sure. Why centralize?
+
+I don't like that we are in the crypto world. Why? We should like, rely.
+
+Why should I send my money to somebody? Are you crazy?
+
+This is old financial system stuff, right? And you will be correct.
+
+Yes, that is exactly how it works. So this is a general model for how most stablecoin issuers work.
+
+So let's follow. Very simply the graph.
+
+We are the stablecoin. Sure deploys a smart contract.
+
+Smart contract, but it is owned by the stablecoin issue.
+
+Who is the stablecoin issued a company? Francesco, then Francesco as a bank account.
+
+Conveniently located in the Cayman Islands. You never know.
+
+You know, somewhere nice. Somewhere. Somewhere where there is this sun.
+
+Every day. And what you do is you from your HSBC Lloyds and what will you send?
+
+My bank. You send me money on my bank account.
+
+What am I? Maybe could be the UK. Could be the king. Okay, okay, so once I receive your money, say $100.
+
+What do I do? I install this, I.
+
+I confirm with the bank that you receive the money, and then I issue.
+
+I create a mint out of thin air. $100 100 tokens.
+
+100 Francesco USD. All my smart contract and I send it to your wallet.
+
+You have a wallet? Your MetaMask, non-custodial wallet.
+
+So your wallet is just yours. Nobody can take it.
+
+Can't take the money away from you. I have no visibility on your wallet.
+
+All I know is that you have sent me $100 and I have produced.
+
+You trust my my company to keep that $100 safe.
+
+And therefore backing the My tokens on my smart contract, linking the tokens on my Smart contract with the bank reserves that I have in my own bank.
+
+And then you can go around the crypto world. And as long as people trust me.
+
+To keep that $100 safe. You can basically use my tokens that would be otherwise be worthless.
+
+As if there were dollars.
+
+Now I know you have many questions. If you have crypto.
+
+If you're really much into people, number one. Who the [INAUDIBLE] this.
+
+Francesco. Why would I? Why him?
+
+The money. I mean, number two. How can I trust him?
+
+A number three. Why do I pay $100 for tokens that are digital and are effectively worthless?
+
+So there is a lot of trust involved. This is very much a centralized system.
+
+Now what is that? What is the upside of that? Is that as long as I have third party.
+
+Audit auditors certify that effectively, the money coming through my bank is not like the quadriga in Canada.
+
+That is useful for its own purposes and accounts.
+
+And I go and di mirror suspiciously in India. Okay.
+
+Uh, so the third party auditor can audit their reserves.
+
+I can say yes, this Francesco Ltda effectively has $1 million in the bank and has 1 million token, uh, tokens out there.
+
+Again for the time being is very basic. So if I have my audit, I prove to everyone that I did.
+
+I do have that the fonts and whatnot. It should be okay.
+
+Now the question for you is how the [INAUDIBLE] do I make money? Why?
+
+Why would I do all this? If you gave me $100 and I issue $100?
+
+There are some costs for me of compliance and whatnot. What do I make?
+
+Well, that's very simple. Remember all the money that I have on my bank account?
+
+Now, I have a lot of money on my bank account because I receive, like, $10 million worth of, uh, liquidity, liquid money from you.
+
+So what do I do? It is true that I'm not going to go in and gamble this money out.
+
+However, what can I do is I can go on the money market and I can buy very, very short term of very, very secure bonds such as US T-bills.
+
+And what do they pay me in interest?
+
+And that is what? How I make money. They are basically considered by the auditor as if there are there is cash.
+
+It's just because if you buy it the six months or three months government,
+
+the US government bonds with the US is not going to go bankrupt in three months.
+
+Coming. You know, I don't know, but you see what I mean, right? And therefore that's the case.
+
+Now question. Another important part for you to understand is this blockchain smart contract with.
+
+Assuming this this blockchain is Ethereum. But you could also issue that your tokens in on any blockchain that allows smart contract to be deployed.
+
+And one of these smart contract is effectively.
+
+Is a one year ERC 20 token standard that you literally there isn't much coding to do.
+
+You can copy and paste the standard. The standard is called standard for that reason, and you can deploy the, uh, you can test it on your MetaMask.
+
+Uh uh uh, different nets, whatever it is.
+
+Sometimes it's in my visibility. Um, I'm sure I've shown you which ones check that everything is fine, and, uh.
+
+And then what happens? This smart contract is simply another ledger which sits on top of.
+
+Is it another blockchain? So the smart contract is literally a sub ledger whereby I know that you have $1 million,
+
+1 million F Francesco dollars, you have another million, you have another million.
+
+And then if you saw a tragedy, what will be happening within the smart contract?
+
+We need a smart contract. You will have that. Those tokens that I have issued within the smart contract being being exchanged between.
+
+Different. Accounts. So young you are seeing right now why it is important for you to understand what what is a blockchain?
+
+What is a what is a blockchain element of it? So this is the way in which you link reality.
+
+To crypto markets. That there is no such a thing as a dollar on a finger.
+
+There is only as a artificially created token, which should cease to live within a smart contract,
+
+which tracks all the ownership of that particular token within the confines of the smart contract.
+
+And then there is the real word with the bank account, the t-bill that makes me money and that motivates me to issue you the token.
+
+Is it clear now? Uh huh.
+
+Okay. Great. And on the other side, now we have moved from the fifth Ward with additional financial markets into the crypto world.
+
+Now we have our our USD linked Francesco USD tokens on on our MetaMask.
+
+And you can go around the shop around the crypto, the crypto world.
+
+With that money you could have not done it with your normal fiat wallet.
+
+Okay, now that now you are, we're doing the same things in reverse.
+
+What happens once I'm sick and tired of the crypto market?
+
+I want to cash out of the crypto market and park my money into my HSBC and Lloyds account.
+
+Well, you know the same thing in reverse. You send the $100 100 Francesco USD to me.
+
+I instruct Francesco. He instructs the smart contract to burn the $100 tokens that you send me and instructs the bat,
+
+my bank, Francesco, to the bank to send you to your HSBC.
+
+And then a law Lloyds account. The money.
+
+So assuming I am not to, uh, suspiciously die in India, of course.
+
+Right. And this is what happens in the all the audit.
+
+The audit makes sure that effectively you burn this hundred that these those hundred are taking out of the supply.
+
+Because if not, then there is a mismatch between your reserves and your effective, uh, defective issue of supply.
+
+Clear? Yes. Ready to say what part of the market this is from?
+
+I mean, theoretically at the beginning, you can also just have the money sitting for account as long as they pay you some interest.
+
+Some banks, if you bring if you if you tell the bank, look,
+
+I'm bringing you in one account with under $1 million, they typically give you some interest anyway.
+
+Now the, the the, uh, the devil is in the details from your perspective.
+
+It's a win win situation in the sense that you don't have any way in which you can have stable.
+
+Currency or in crypto markets. On the other hand, you are not earning any interest on your cash.
+
+So the trade off is I, I, I renounce the interest.
+
+In order to have tokens that are linked to the to the US, to the value of the USD or the value of the of the Euro in crypto markets.
+
+That's. Doesn't make sense. Questions.
+
+Okay, now you got the easiest part. Uh, what what are the very famous, uh, centralized stablecoin issuers?
+
+Theater and circle. You probably have heard about them. Those are centralized companies.
+
+Those are normal companies. Binance is based on that.
+
+That is based in El Salvador. Now they have a tower in Salvador.
+
+Unsere colleague is based in the US. Uh, what is interesting is.
+
+When they when they ask you why the US has strongly changed.
+
+Their stance on stablecoins. And as all of this sudden, they are the champion of the crypto world.
+
+The full story is that they are not really very fond of the crypto itself.
+
+Yeah, Trump or the Trump family may have some interest in that one, but it doesn't really matter.
+
+What they have figured out is that 99.9% of all stablecoins are backed by USD, and they have figured out that this, this those are very, very large.
+
+Holdings of USD, and then figure out that those holdings can be translated into what into demand manifold their own.
+
+Not just currency, but. That currency doesn't sit in the account.
+
+What do you do with that? You go and buy T-bills, so you go and buy government bonds.
+
+And guess what? You create high demand for government bonds.
+
+So what happened to interest rates? There you go.
+
+So then the next time you hear the US is all into crypto, the US is all in for you, the US.
+
+And what is that? What is best is you create demand.
+
+Very strong demand to the point that today stablecoin holders have more, all the more USD,
+
+um, U.S government bonds then entire countries such as Saudi Arabia or South Korea.
+
+Those are big things, so they are worth more than countries in terms of demand.
+
+Okay. Interesting. The UK is the second largest holder of USD, the US treasuries and the Cayman Island is number four.
+
+Going back to my point, the why should I why should I base my Francesco bank or maybe the Cayman Islands?
+
+All right. Great. So this is all actually, uh, data, uh, works.
+
+I'm using exactly what we mentioned.
+
+So you put, you know, fiat, you deposit the deposit in the central limit and bank account that they're issued, uh, us to you.
+
+Then the user, you can transfer exchange. And so you agree on whatever, um, whatever supply chain is supported.
+
+Not all stablecoin supports all chains. In fact, very few.
+
+Uh, tighter is one of those that supports the most, I think, support of like 7 or 8 different chains.
+
+But on certain chains you don't have that.
+
+On other chains you will find other stablecoins. So that's why I say every blockchain is a planet.
+
+Not all the animals are available to all in all plants.
+
+Okay. And then when you want to cash out, you send the money back to attached to that to send the money back to me.
+
+All right. Now you may think like, okay, that's that's cool.
+
+Yeah. That's smart, that's clever. This is not just clever.
+
+This is billion dollars worth for profit private type of club.
+
+And you could be part of it.
+
+You may not be able to issue a USD backed stablecoin because that is difficult, but there are so many GBP backed stablecoins.
+
+It could be an opportunity for you guys. And the system is the same as in you are a centralized entity.
+
+You are very much a company. You set up a company in the UK. You offer your your your service to UK, um based investors or whatever.
+
+Global investors. You are regulated. Uh, you are audited.
+
+And one simple doesn't make more money than JPMorgan.
+
+I believe in 2024 just in terms of profits. Okay, this is the level we are looking that we are talking about.
+
+Uh, yes. So one of the advantages can be used to perform any transaction in the crypto world.
+
+Advantages it provides stability. Disadvantages it needs to trust the coin issuer.
+
+Why? You need to trust the centralized entity. And there are obviously transactions involved.
+
+They don't do that just for the they don't earn only on the cash the they the cash and the money market.
+
+They also charge a little bit more, as you can imagine.
+
+Uh, this is the fiat collateralized centralized. So now you can do exactly the same.
+
+But instead of having. USD. You have gold, so you pay.
+
+So there are two main uh uh uh uh uh commodity.
+
+Well, gold backed stablecoins, one is past gold and the other one is tether gold.
+
+Guess what that their goal is. It's like our friends.
+
+So they they remove the USD cap and they put the gold cap on.
+
+Hey, it's still us. So this is same thing, but with gold.
+
+So in terms just to not repeat the tether, I focus on the Pax gold, which is a US based company, fully, uh, regulated.
+
+So Pax gold, um. He's a crypto asset backed by gold reserves introduced in 2019.
+
+So what happened here is that what they do is that their token they have one token or the token mirrors the price of an ounce of gold.
+
+That is fully redeemable. You need to. You need to have some thresholds like you know, you cannot just go there and grab one one bar of gold.
+
+You need to think at least 20 of something about who does and who doesn't want to have 20 physical bar of gold, right?
+
+So you just go that and why do they store it?
+
+So they have a fully certified physical gold in the long and gold in the long run Bull Market Association, which is in central.
+
+Location is on this coast for obvious reasons, because, I mean, there are big revolts in the central.
+
+Don't don't try and going to them is difficult.
+
+People have tried um, so box can uh can can be exchanged 24 seven obviously they the company makes money by charging
+
+fees for the creation or the destruction of the token in the tune of 0.1 or 1% to 1%.
+
+They also make money by charging at super low trading fees, which is 0.0 2% of every year of each transaction.
+
+And the, uh. And the and the, uh, gold.
+
+Uh, the gold are they all is audited every month. Okay.
+
+Now, as you can imagine, exactly the same. But instead of sending money, you send money and that money is converted into gold.
+
+And they all or they buy the gold on your behalf. All right.
+
+Good. Now we are venturing to something a little bit more complicated.
+
+But don't worry, we will just cover it eye level and then we'll show you an exact example after the break,
+
+because you need a little break in five minutes.
+
+But just to give you an and give you an example to straight away, uh, crypto collateralized stablecoins, uh,
+
+as the word would suggest, they are not backed by uh, USD or gold or any commodity, but they are backed by other crypto.
+
+So you have. A token which is backed by cryptocurrencies that should have should keep, in theory, the same price of a US dollar.
+
+So the U.S. dollar pricing is locked by the over collateralization of the banking, and I understand.
+
+It's not. It's not easy. But I promise you, we have.
+
+We have an entire segment on this, this one.
+
+And this is an actual example. So do not worry. We will go into the nitty gritty.
+
+Okay. Uh. Yes.
+
+So in this case, you know, the, the the the token is pegged to an asset,
+
+which is a distinct which is different from the, uh, the, the representation of the token itself.
+
+So the token represents a unit of USD, but it's backed by another type of collateral.
+
+So an example is there is a decentralized stablecoin pegged to the USD, backed by a basket of assets locked in the maker protocol.
+
+Typically this is these asset these eath. So it's a bunch of eath backing a stablecoin which is pegged to the U.S. dollar.
+
+Uh, okay. Yeah. This is an example. Bob blocks.
+
+This is just like an artificial example. Bob logs $100 worth of fees and receives $5,050 worth of Alice USD coin.
+
+So called a Usdc. So Alice Alice USD coin.
+
+If the price of is declined by 10% of the the the that token is still very well collateralized.
+
+Why? Because if the price. So you put in $100 worth of eath.
+
+Are you? Get out $50.50.
+
+Use the code. So in this in this subsample you have an over Collateralization of $50, right?
+
+If the price of eath goes down 10%, that's if the collateral now will be will be reward for 90, not 100 anymore.
+
+And that will still mean that the $50 of fully backed still fully.
+
+But then there will be a certain threshold which is not going to be 50, obviously,
+
+for obvious reasons, is going to be something I say 60 or 70 in this example is 75.
+
+Once eath goes down in price to the point where by that initial 100 worth of eath is now worth 75, then what happen?
+
+There is automatically a margin call and the the ether immediately liquidated.
+
+So you will receive the $50 USD coin conversion in dollars.
+
+Plus the whatever it is and, uh, whatever it is, that is,
+
+the additional amount that is left by you will never go below the threshold because going below the threshold will going to be low.
+
+The collateralization means that one token, it will not be worth $1.
+
+So you want to be over collateralize here. What is the advantage here is that you don't really need to trust any anybody, anyone.
+
+And we'll see how that's the case because you can create recreate that with a smart contract,
+
+a smart contract whereby I send to the smart contract $200 worth of the smart contract as the threshold set already.
+
+The smart contract will give me back the you as this year will keep in that smart contract without leaving my money.
+
+So I don't have to trust the bank. I don't have to trust the coin issuer either.
+
+I only have to trust that the the smart contract is is properly set and programmed pre-programmed.
+
+Okay. So that's the advantage.
+
+Full transparency. Fast conversion 24/7.
+
+You don't have to wait or call Francesco. What is. Francesco is in India.
+
+[INAUDIBLE] call you back once he's back. If he's back, right.
+
+There is no such a thing. You just go online on the on your on the Ethereum blockchain or whatever it is that is deployed.
+
+You you start chatting with the smart contract.
+
+You click on your wallet and you get back your money.
+
+These are advantages that underlying assets are volatile, like Eath is not as stable as the T-bills.
+
+Right. Uh, and being over collateralized means that it cost you more because you have to lock in more liquidity.
+
+More, more value needs to be locked in in order to receive.
+
+The same amount while in the US.
+
+In the US, the case you have $100 coming in, $100 being issued to you in the form of a token on chain in this case is overqualified.
+
+So you have to bring in $200 to have $100 worth.
+
+So you have to lock in to one, forgetting the one.
+
+And therefore it means that the scalability is going to be limited.
+
+If you have $100 million, you can have 100 million tokens.
+
+But if you have $100 million worth of it, you can only have 50 million other.
+
+Okie doke. Now I'm finally, uh.
+
+And finally the non collateralized or algorithmic stablecoin.
+
+This is a little bit more complicated.
+
+Uh, but I think is very, very interesting because it's completely different from what I would have wherever you have been used to in the past.
+
+So, uh, what does it mean algorithmic stablecoins.
+
+Those are they are not those are non collateralized.
+
+So there is no collateral backing them. The only thing that that keeps them in that keep that that keeps their value is the it's
+
+sort of like a predetermined algorithmic expansion or contraction of the supply and demand.
+
+So basically saying looking at the market,
+
+looking at the demand and the supply and then smart budget tries to and the algorithm makes sure
+
+that depending on the demand and supply issues more or re draw more of that particular token.
+
+Stay with me. I don't need to be like counterintuitive. So there is the issue.
+
+If you think about it, the algorithm really acts as a central bank.
+
+The central bank is in charge of injecting liquidity in the market or increasing interest rate or whatever it is.
+
+Right. Uh, in this case is not exactly the same, but it's similar in the sense that.
+
+You can you can set up that algorithm in many different ways.
+
+I'll give you an example just to put something real in your head.
+
+So you have Ampleforth which is ample.
+
+Okay. They use this is a non collateralized algorithmic stablecoin.
+
+So it's a stablecoin that aims to uh keep the peg with the US dollar without being collateralized or backed by anything.
+
+The. The catch is that. Uh, when you.
+
+Whenever, uh. The catch here is how can you expand innovation in a way that you can understand?
+
+Think about it. If you, you know, don't think about how much, um, amplify any player or amplifier,
+
+you don't think about the percentage of the total supply that you own.
+
+Because in percentage terms,
+
+then what happens is that the algorithm can increase or decrease the supply based on the demand or for that particular asset,
+
+and doesn't matter how many there are out there, because the the objective is always to keep the parity with the dollar 1 to 1.
+
+So what the what is the going to do is that even if your supply goes up, if your supply goes up, is because the price is going down a little bit.
+
+If the supply is, the supply goes down is because the price is going up a little bit.
+
+So we want to basically keeping the prices stable.
+
+And therefore there will be an injection if the price go up.
+
+If the price goes above one you will be there will be an injection.
+
+So more liquidity means more tokens, means that the token will lose value and will go back to one.
+
+If it goes well below one, you will have some of some of the supply will be withdrawn or will be burned,
+
+and less supply means that the price will eventually go back to one.
+
+And but what happens is that you will be holding on a certain percentage of the total supply, so you will not be impacted as such.
+
+It's a very clever structuring, and this is not like a scam when one of the few so is not so.
+
+And the reason why I'm saying is on this is this is going on for six years and they have been remarkably successful.
+
+It's not easy to create a an algorithmic stablecoin, believe me.
+
+And they've been able to keep the price relatively stable.
+
+For again, there is no collateral here. No, you're literally creating the entire pegging algorithmic.
+
+And it's very complicated and they're being very successful, you see.
+
+Yeah, of course they got like a couple of spikes.
+
+But the spikes are actually in the positive not in the negative, meaning they they never had a situation where they went almost to zero.
+
+They were actually have a few situations in which they were so conservative that the price was well above $1 instead of being below.
+
+So I think this is a very interesting case. If you want to pick this for the individual assignment, go for it.
+
+Okey dokey. Questions before we.
+
+Yes. Can you explain this? Okay.
+
+So what? That. What is not clear? You see the idea?
+
+Yeah. You come up immediately.
+
+But it's all algorithmically going up or down, depending on the price that he's showing.
+
+So if the price is above one, what do you do? Assuming you are the smart contract.
+
+You're those one control. The price is supposed to be one.
+
+Now it's above one. What does it mean? So you can, you can, you shouldn't, you should.
+
+You inject more tokens or redraw some of the tokens in order to make the price go up or down?
+
+You will redraw tokens because if you read the series of tokens, what happened?
+
+The price will continue to go up or down. The price will go up.
+
+Less supply. Higher price. Higher supply.
+
+Lower price. So based on those two mechanisms, you can, if the price is above one, is not good because it should be one.
+
+So what what would you do?
+
+The smart contract knows that the price should be one, and therefore the smart contract will increase the supply until it goes back to one.
+
+Then, because you are being increases the supply, that obviously goes below one.
+
+What happened then? The smart contract will know that the price is below one and they will stop burning burning tokens until the price go back to one.
+
+Um. UPS and downs and ups and downs. In fact, that's the reason why is.
+
+Because. Like this. Is that similar to the fixed exchange rate?
+
+It is. No, no, because in this case the fixed exchange rate is some you cannot go above a certain.
+
+The fixed exchange rates system is based on the fact that you are backed by some.
+
+Yeah. It's not backed by anything. There is no collateral.
+
+Just mathematical rules that try to make sure that, look,
+
+we are going to burn tokens or increase the supply or reduce the supplies or increase the supply or reduce the supply based on the price.
+
+And the price is typically determined by supply and demand.
+
+So as long as there is some sort of demand, you can always reduce the supply almost zero.
+
+Or you can stop burning tokens. Or if the supplies were really high, you can always create more supply to cool down the price.
+
+Does that make sense? Yeah. How are the tokens actually good.
+
+It's take a is. That's why I say it's reduce all the algorithmically.
+
+So the this the smart contract is the one in charge of the supply.
+
+You don't have a fixed amount of time or it's not like you. You buy ten and you keep ten.
+
+You buy ten tomorrow. You may have 12 for today. After tomorrow you have eight, but they will always be value.
+
+Uh, $1. Obviously there are risks involved now I get the concept of it, but I like what's like deploying the token.
+
+Yeah, you can do it in different ways. You are typically it's more control level.
+
+There is a there is uh uh, there is a command that you can use and the command can be, can be that you can do different ways.
+
+You can you can create, uh, an address whereby that can note that can only receive tokens but cannot cannot pay tokens.
+
+These are common approach. So that approaches we create uh, is an address which doesn't have the capacity to send tokens out.
+
+And we send all the tokens that will be the password.
+
+So yes, exactly that one spot that that's one.
+
+Or there are also ways in which you can just remove the supply.
+
+I mean the smart contract is coded by you, so you decide what to do with it.
+
+But yeah typically those are the normal. Normal, uh uh, the normal approaches.
+
+Very good guys questions. You see, this is much more finance uh, than predicted.
+
+But if you don't know what blockchain smart contract is, you would be lost by now.
+
+It's already complicated enough as it is. Take a ten minute break and I'll see you back with more exciting DeFi stuff.
+
+So guys just ready because that that was that before was just an appetizer.
+
+Now are going into the nitty gritty. Okay.
+
+Well I appreciate that you show off and you know you still you I still have 30 students in my class which is good.
+
+Where, uh, where is the rest of you? Remember, you will be crushed in the group assignment if I don't recognize you.
+
+Because this is how I roll. Okay? Yes. He's on record.
+
+Crush. Student crush. I'm joking. I'm joking, I'm joking.
+
+I'm not joking. Okay. So defy.
+
+Okay. Don't worry guys, it's it's it's it's very interesting.
+
+This is a this is a part of the module which probably, if not the most,
+
+this is one of the most interesting because this is really starting to get into the financial logic of it.
+
+We already have seen pretty clever traditional traditional solutions,
+
+such as the centralized stablecoin idea and also pretty innovative one such as
+
+the crypto collateralized and even some wild ones such as the algorithmic,
+
+uh, stablecoins. Right? But again, those are completely new things.
+
+They didn't exist until a few years ago. And that's why you wanted to stay.
+
+If you wanted to stay on top of the of financial innovation, this is what is happening.
+
+But this one is interesting. Again, I have to put back my crypto on, uh, just to understand why DeFi was created in the first place.
+
+Exactly like we did with the. We provide some some historical context for why Bitcoin and Ethereum were created.
+
+We do the same with DeFi, so we have all an understanding of why we are here.
+
+So discuss this and how those these financial innovation emerges from.
+
+So uh, the financial system at present we can point of four very clear problems of friction.
+
+Number one, centralized control. What do we mean?
+
+And how do we measure centralized control in traditional finance. Well very simple.
+
+You go into any country, pick the top two top five banks and check how much they hold.
+
+Uh, what is their share of the total, uh, bank deposits?
+
+They all, if you look at in the US recently, uh, it's around 45 to 50%.
+
+So the top the four largest U.S. commercial banks today, all about 45.
+
+So 50% of insured deposits are insured deposits.
+
+Very clear. The problem is in 84, the number was 14%.
+
+So triple over the course of 40 years, there has been a massive pool concentration into very, very few banks.
+
+Um, can you give me. What's wrong with that? Do you see anything wrong with it?
+
+At the end of the day, banks are oversaw the overseen by regulators.
+
+You have traditional wells. What's wrong? If anyone has a problem, everyone would see the.
+
+There is a systemic risk involved. Absolutely correct.
+
+Yes. I mean, if one fails, everyone will feel the pain.
+
+That's true. Very good. Then what else? There's another problem.
+
+What if a sum of 1 or 2 banks.
+
+They don't like you. I'm banking.
+
+You can very, very quickly see in a situation whereby you cannot find even just because you are a political actor or whatever you are not.
+
+Welcome in any bank and any bag means just not one of the 2 or 3 that are out there, right?
+
+Uh, you know, there is a bit that I've been I've also been cases in the UK with Farage being the bank by everyone because it's for us.
+
+So of course people don't want to do banking with him or for whatever reason, like, you know, they may not agree with him or whatnot.
+
+I don't care. It could be the other way around.
+
+It could be that someone on the left has done the same, because the banks deemed that person to be too risky.
+
+To bank with. While banking is a bank, banking is an essential service.
+
+Or if they if you are able easy or politically uh charge type of person or if you say something that they don't like.
+
+Then they can very quickly debunk you. Number two is limited access, not just for those who have said something that they shouldn't or whatnot,
+
+but also in the world Bank estimates that are still 1.4 billion people worldwide are unbanked.
+
+That's and that is beat without taking into account the billions and billions and tens of
+
+billions of dollars that have been pouring into those institutions over the course of 50,
+
+60, 70 years with a clear goal and aim to.
+
+Financial inclusion here, financial inclusion there, financial inclusion everywhere.
+
+And we are in 1/67 years later, we are just we still have 1.4 million people not unbanked.
+
+Okay. Number four is efficiency in efficiency.
+
+I bet that some of you have bumped into this, and some of you may have not been particularly pleased with it.
+
+If you have to send money, uh, from, I don't know, try to send money to Myanmar.
+
+So the Burma, how difficult it is just impossible.
+
+In any price. It's just very difficult. So it's something that you do experience yourself.
+
+And if you are able to somehow you have to pay tremendously high, almost extortionate fees.
+
+On average, the remittance fee globally is up to is about 5 to 7%.
+
+So you can imagine you work absolutely really hard.
+
+You earn $100. You want to send that Andrew dollars back home.
+
+And somebody takes 5% of it. Just what I after.
+
+Clearly after the government has taken 50% after the, uh, coffee, the coffee, the Starbucks barista.
+
+I've taken £5 for a coffee, including tips including that this is the 12% 12.5% charge in London.
+
+The now that charging even if you go and buy something at the bar.
+
+So the service is the following. 12%.
+
+This is a service. No. Thank you. So.
+
+And, uh. And as you can imagine, there's a problem. And that lack of transparency.
+
+In a sense that is very difficult to.
+
+I was really hard to compare different banks. Yes.
+
+I like your speed. Go for it. Yes, because I know that you are.
+
+You're coming from there. You know you're speaking with the hungry from the heart.
+
+So if we transfer money from, like, very hungry and just controlling the, uh, remittances.
+
+So. And they convert the currency with the rate collected by the central bank, which is like 23% lower and the real market rate.
+
+So that's something we think that you should feel good. I love it.
+
+I love it. Yes I did. How much did you pay for the fee of the commission?
+
+Fee on top of the tuition fee. You know, which is already super expensive and you still have to pay on top of it.
+
+Some sort of, like, nonsensical fee for some nonsensical institution or some nonsensical, uh, uh, centralization chokepoint or bottleneck.
+
+Why? What I can simply. Cross-border stablecoin.
+
+And that's it. Why? Saves you money, says everyone money and gives less money in the hands of some centralized actors, which exactly like this.
+
+The decentralized actors may not be all well intentioned.
+
+Centralized actors may not be well intentioned either. So just to be absolutely neutral.
+
+Buffett. So I am very much welcome your.
+
+Thank you so much for sharing your your painful stories.
+
+And, uh, and I hope I inflame and inspire you to to be like the, uh, to reject the centralized dogma and go for decentralization instead.
+
+So non-custodial wallets full on crypto and one and I'm joking, but you see, those are things that you experience.
+
+So it's not something just theoretical. Okay, so the D5 proponents are exactly like you.
+
+They hate all those things, and they think that they can build a completely new.
+
+System from scratch. Opening up a lot of opportunities and assembling every single of the building blocks,
+
+all the traditional finance, replicating it in a decentralized fashion.
+
+So think about all the things that finance, uh, do.
+
+I think I do, I have it, uh, what? Do I have it right somewhere?
+
+Yeah. So thinks about think of all the things that mainstream finance does in a central fashion.
+
+Centralized fashion products exchange. Credit lending, derivatives, all those components.
+
+They're trying to replicate them in a decentralized fashion, in a decentralized architecture with no intermediaries.
+
+Brilliant but strong. Very ambitious, but brilliant.
+
+Um, and that is. How do they do that? Well, we'll look into how do they do that.
+
+And so far they're being very, very successful.
+
+I would say. So this is the uh, TVL.
+
+So TVL is a very important metrics in defense.
+
+Decentralized finance TVL stands for total value locked.
+
+So total value locked is the total USD value of the digital asset locked in a set?
+
+The decentralized application app. Okay, so this is the um, this is showing you number one is the total.
+
+As you can see, DeFi experience a bubble like, uh, in a four year period in early the, you know,
+
+the early 2020s when whereby we had capital locked into those apps in the tune of almost $200 billion, which, again, is a lot of money to think about.
+
+And then there was a collapse. A lot of those projects were scams.
+
+Some of the some of them looked fine, but they were scams that were around pools that were basically a ways in which you can still be defrauded,
+
+or simply the the price because it was too overpriced deeply.
+
+And then there is a comeback with a more modern or much more mature ecosystem.
+
+Now we have better wallets, we have better security system, we have more mature crypto crypto companies.
+
+And we are back. And even, uh, last year we we we surpassed the previous peak in 2021.
+
+And the situation is now about 200 platform 2 billion in terms of total USD value locked in those digital DeFi platforms or upped,
+
+uh, so in terms of what we what what type of uh, financial activities today carry, we have most of them.
+
+They do lending. And liquid staking.
+
+Staking. Remember what? His staking. Proof of stake.
+
+When you lock your tokens, well, there is liquid state.
+
+Liquid staking is basically, say is a way for you to get money based on the stake that you have.
+
+In know particular platform. So say you are staking Eath on Ethereum.
+
+You have $10,000 worth of state.
+
+They are blocked. Well, he comes. Somebody will say, hey, you know what?
+
+You have ten, 10,000 to go for. We don't pay any interest because that's that state, right?
+
+So you just think you're paying an interest like 4 or 5%, 6% any.
+
+You give me your right. You continue to go.
+
+Do whatever you want. You give me the right to unlock that.
+
+If. If you don't. If you don't pay me back. So I use that as a collateral.
+
+I give you a token that you can go around and use it.
+
+That token is backed by all the staked. It is effectively like a collateralized.
+
+Uh, look, it's a loan collateralized by state.
+
+Uh, um. Uh, RWA stands for real asset, real world asset to tokenize assets.
+
+Basically, Dexus stands for, uh, decentralized exchanges.
+
+Sois exchanges, currency pairs. Uh exchange is for Bitcoin in there are not centralized like Binance or Coinbase, but they are decentralized.
+
+So there is nobody behind. All right. So those are the type of exactly like, you know, currency exchange, credit lending, derivatives.
+
+This is the type of stuff that that we had. Well look you now in terms of okay, we understand what type of financial activity, uh, is done in DeFi.
+
+Where is the action happening? So this is the TVL, the total value locked by blockchain like different blockchains.
+
+And as always, there's often what is this big blue Ethereum?
+
+Most of the vast majority of the activity again happens quite.
+
+You do have an uptick in Solana based Vasquez Binance Smart Chain.
+
+Uh. Thrown, but mostly is still.
+
+Even if you do bits, which doesn't mean that it will be in the future.
+
+But for the time being, if you missed the main, uh, blockchain in terms of building apps and what.
+
+Okeydokey. And in terms of another important part and in terms of because Etherium is so prevalent.
+
+Solidity, which is the, uh, the coding language that is using Ethereum,
+
+the smart contract language is using Etherium is the one that powers most of the, um, most of the smart contract.
+
+But again, you can also use Python. What version of Python you can use.
+
+Viper? Yes, absolutely. Because at the end of the day, the Ethereum Virtual machine.
+
+Doesn't care about Python solidity and one of the only cared about.
+
+101010100000111111.
+
+Okay, this is how they read. Okie dokie.
+
+So those are this is a overview of the you know what the the decentralized finance universe.
+
+We have uh, again all the traditional finance dollar trading and liquidity providing liquidity issuance of assets uh, uh loans.
+
+Okay. So we have decentralized exchanges, security, uh, analytics.
+
+And we see the derivatives here.
+
+You know, you have a bunch of apps that are providing you with derivative derivatives.
+
+Some of you may know some of them. Some of you may not all.
+
+I don't know, all of them is difficult.
+
+But yes, what we are going to focus on is Uniswap, which is a very, very famous, uh, decentralized exchange, and MakerDAO, which is now called scribe.
+
+Uh, you know, we will we will look into that.
+
+So those two are very important because MakerDAO is the one be uh, is the is the, um, uh, decentralized autonomous organization behind that?
+
+The di di is the stablecoin backed by crypto, is the other collateralized crypto backed stablecoin.
+
+And Uniswap is the largest, one of the largest decentralized exchanges where you can exchange eath for another currency,
+
+another took on another cryptocurrency. Okay. Okeydoke.
+
+And just to give you an idea of how big those projects are, uh, here on the left,
+
+you have the, uh, the, uh, DeFi, different DeFi projects, uh, ranked by.
+
+The total value locked. And you have, uh.
+
+Uh, even over that number one lead on number two.
+
+Uh, we'll look at Sky, which is MakerDAO and Sky MakerDAO.
+
+And you look at this, we know this. This is where the coveted the gold.
+
+Uh Uniswap is probably number 12 and number 13.
+
+So this is constantly in the top 1015. And this is the the the top ten DeFi projects by market cap.
+
+So those are the DeFi projects that have their own token.
+
+And this is the market cap of their tokens. So for instance, Uniswap as a token which is called Uni because the entire thing is unicorn.
+
+So the market cap for Uni is about $2.1 billion.
+
+Uh, di you there? The chain link.
+
+You know, chain link, right? Um, the Di is about $5.3 billion in some sort of, uh, market cap, while sky is 1.5.
+
+Questions. The clear.
+
+So we are looking at real projects are very much exploring the ins and outs of DeFi.
+
+What is DeFi? Who is who? Where do you build?
+
+How big is the sector? Uh. The different components, the different components.
+
+How big is each component? Um, we're going to dive deep into a couple of those.
+
+So first and foremost we look at MakerDAO and make.
+
+Again today they are called. They've been rebranded. But don't worry about it.
+
+It just it it doesn't change anything. It's just a cosmetic brand.
+
+Rebranding. There is a knob, but there is an additional feature.
+
+But again for the purpose of understanding the economic mechanisms.
+
+Just follow me and then it doesn't matter. So what is MakerDAO?
+
+MakerDAO is a decentralized autonomous organization. What is decentralized?
+
+Autonomous organization is just a very fancy word. To say a bunch of smart contract linked to them.
+
+So you have a bunch of smart contracts. They, you know, imagine a smart contract service that has the logic.
+
+If you if A then B, and that B means that you go to another smart contract which has another logical if b then c and then if c then a.
+
+And there is a chain of smart contracts making certain decisions okay.
+
+They were interesting because they proposed two tokens.
+
+So the MakerDAO has two tokens. The one is maker or MKR.
+
+So this is a governance token. The governance and the governance token is basically tokens that allow you to vote on certain characteristics.
+
+That. Uh, that set the rules that then a second token, which is called uh, uh di.
+
+He's governed by. So let's say that, well, in order to get one guy, you have to send me one that is decided by MakerDAO,
+
+which then transmitted to the protocol and that is embedded into the smart contract.
+
+And therefore every time you send one, if you receive one back.
+
+But that decision is is made by the vast majority of the maker holders.
+
+So having one token gives you one vote.
+
+So your governance token to manage the MakerDAO to vote on the MakerDAO under the maker protocol creates among things that.
+
+Yeah. Now I don't know if that's true.
+
+You tell me if a Chinese if you are if you read Chinese.
+
+Uh, the Chinese character. This one. Which I don't know how to pronounce it.
+
+How do you pronounce in Chinese? Chinese guy.
+
+This one guy. Okay. It's translated. It's translated roughly as to land or provide capital for a loan.
+
+Is that true? Correct. You confirm. You concur.
+
+You concur. Very good. Then that I'm happy that I was able to spot that one.
+
+Uh, so this is basically the premise of the questions on this.
+
+So you have a governance token that allows you to vote on certain things of that.
+
+As I mentioned. In September 2024.
+
+Don't ask me why they change all this. I don't know that I was changing to you as the s, but you still find di around.
+
+That's why you and I, you know. What are you going to say, sir? Uh, yeah.
+
+That is not really over there. So the old tokens are still in circulation, and then maker is.
+
+Now stop. And if you want to go into the nitty gritty super up to date one, you can go for it.
+
+But as I mentioned, di becomes USD, s maker becomes sky.
+
+And then you have some. There is a sky protocol instead of the maker protocol.
+
+And then you have a couple more things like sky morning sky stars.
+
+They basically try to. Uh. Increase their presence.
+
+Increase the number of the increase their offering.
+
+Offering more and more services that allow you to use it in more meaningful ways.
+
+But again, for this, for the sake of this. Lecture.
+
+We will still use dying maker because that's still used use that is you still have the previous ones still still around.
+
+And also uh, sky maker is maker is still around.
+
+This is very much still the governance token Sky.
+
+You can exchange it for sky or you can keep both. So it's a bit complicated.
+
+I'm not going to go into the details. You don't. You can go and check it themselves.
+
+The point is what I'm focusing on is this slide and these slide, because those two are actually showing you how how.
+
+Thy works and then later on.
+
+How Uniswap works. And those are really, really important.
+
+Okay. So here very simple. There is a very simple situation.
+
+And far away. Okay. And Butterworth sends.
+
+Some. So here's the bar with the borrower since, well, since $2,000 worth of eath.
+
+So let's say since one is assuming the one half is $2,000, since one is two.
+
+MakerDAO. This is my home.
+
+So my contract issue receives one and issue 1000 and a loan and over collateralized loan of $1,000.
+
+What doesn't die is equal to $1,000. And your collateral.
+
+How big is your collateral? 2000. Simple.
+
+So you give me 2000. I give you 1000 over collateral.
+
+You're not giving me 2000. You'll give me one. Which happens to which appears to be valued at $2,000.
+
+Then what happened is what you.
+
+You take what you want. 1000 die, you go around in the crypto world.
+
+You spend here, you spend there, you spend everywhere.
+
+Then you make some money, you lose some money, you lose some more money, almost lose everything.
+
+And you make a lot of money back and you are able to repay your lot.
+
+Which I hope will be your case. Otherwise, you don't have any money.
+
+What happen? Is that you? There are two circumstances.
+
+Number one, in which you go back and pay the loan fully.
+
+So you repay $1,000 to the smart contract plus a certain interest,
+
+which is the amount you own the smart contract for the fact that the loan was extended to you.
+
+And as soon as you send the money, you receive back your money that he thought could be worth 2000 to 3000.
+
+Total to 2500 1000. We don't know. But you will receive back your asset.
+
+Now there is a third situation whereby your, um.
+
+Um, whereby you eat becomes.
+
+Goes below a certain threshold. Okay.
+
+And therefore. Let's say that the threshold is 1.5 k.
+
+So when you exchange your E was $2,000 and $2,000 were backing $1,000.
+
+Now let's assume the 1 to 1.5 K is the minimum you can go, but your eath is now worth 1400.
+
+And therefore alarms, alarms, alarms everywhere.
+
+You are in margin code. You have two options.
+
+You either put in more ease. Or we're going to sell your eath.
+
+Liquidate your position. Give each of your your eath is put into an auction.
+
+It's sold for 1.4. Then the one to the one or the 1000 is covering the, uh, the loan plus the interest.
+
+Two is the interest. And then you also have a penalty because somebody nobody works for the smart contract.
+
+So somebody has the job to take all the margin calls to the market, sell them, and obviously doesn't do that for free.
+
+So you also have to pay a fee for the auction.
+
+For the person that comes in takes the the the yori to the market and sell it.
+
+Clear. This is a high level mechanism in which you can.
+
+Do it now. Let me give you a specific numerical example.
+
+So it's clear. It's crystal clear.
+
+So we have the objective of the smart contract is to keep parity between PSI and dollars.
+
+Is there anywhere in this contract or these architecture where dollars are involved?
+
+No. Or in this one? So this one is just an example of this one by a numerical example.
+
+This is not all. Di is just a name.
+
+It just. It just been invented by it.
+
+By the is my contract. Is not equal to $1.
+
+But the objective of the contract is to keep that part.
+
+So that's the main objective. So how do we keep the parity of one die to $1.
+
+Well we need enough crypto.
+
+Which is worth enough dollars on the market in order to keep that priority.
+
+Always that. So what does it? How does it work?
+
+We have. One is. Is now before US $2,000.
+
+Now I assume that one eighth is $200. So we have a fight with deposit into the smart contract, fighting for a grand total of.
+
+One cake, $1,000 worth of eath.
+
+Effectively, we don't deposit dollars. We deposit five eath from your wallet.
+
+Noncustodial obviously protected by. In our word.
+
+Possibly. Why? And now we're like.
+
+Huh? The message.
+
+You know, the main thing is to keep to your to store your words that you're recovered.
+
+So I'm talking about the ledger or, you know, like that USB the the guy that wants to the guy wants to go and check in the in the in in Wales.
+
+Remember. Okay. Anyway, so he's coming in.
+
+And you have 500. Uh, 500 I.
+
+Worth $500, roughly coming out to you as a loan.
+
+So you give me five eath worth 1000 and I issue you 500.
+
+Thy worth $500. Here you have a situation whereby the value, the total value of the collateral is $1,000.
+
+You have a loan for 500. Effectively you have.
+
+You have taken out a loan backed by a.
+
+Or either. So you have 500 in your pocket.
+
+And then you have this green pass which is the over collateralization.
+
+And then you have a small buffer. So say that the collateralization factor is 150.
+
+This quarter ization factor depends by who. It's called by this smart contract.
+
+And who decides that factor? For instance, who has the voting power?
+
+They're governance token holders. So you see, those are the type of things that you can vote on.
+
+That has an impact on that. So the quantization project was 150 to 100 300,
+
+depending on how risky is that based asset compared to based on how volatile is
+
+that or how high is the risk appetite of the people that are backing to that?
+
+So you see all those things. They come into play when it comes to smart contracts.
+
+The policy center is. So we have quantization of up to 150.
+
+So we have the maximum known that we can issue based on 1000 is going to be 667.
+
+And then we have two cases two scenarios. So now here in scenario one we have is appreciated by 50% goes from $200 per eve to $300.
+
+Does that impact our loan? No, not at all.
+
+But it does impact our loan, but positively in the sense that I have even my call up my over collateralization stays the same.
+
+I have even a bigger buffer whereby I can grab additional loan if I want to, because now my collateral is worth more.
+
+The problem comes when it depreciates.
+
+Say depreciates by 25% from $200 per e $250.
+
+But e what's happening here? Well, in a situation like this where we are not in, we are not in a nice position because now there is no buffer anymore.
+
+We have our 500 worth of die and then we only have the other collateralization, which means that.
+
+It's just 850%. If it goes down by even 0.01%.
+
+What will happen is that the liquidation process will start.
+
+So the smart contract automatically will liquidate your position.
+
+So it will sell your for full value for for uh 750.
+
+So your 500 will always be covered. You can come back and take back your server with your $750 worth of no problem,
+
+but that Ebit that ensures that the die or will never be, will always keep that pack.
+
+Does it make sense? So those are the type of financial engineering that you need to think about if you really want to make money in crypto.
+
+Geniuses. Now those are just to give you an example of the type of things that you can vote.
+
+That you can vote with your with your, uh, major voting rights so you can decide the debt ceiling,
+
+stability fee, liquidation ratio, liquidation penalty, auction, be the duration.
+
+So once you, you know, once your liquidation starts, you are.
+
+You know, there is, there are, there are the people that comes in takes that is selling on the market keeper fee.
+
+So I'm not sure the keeper should keep. So all those fees can be all.
+
+How long should, should the auction uh duration be should I, shall we give the opportunity for those people in margin call to,
+
+uh, come back and, uh, increase the, the, the, their eath or we automatically liquidate or we liquidate within 24 hours.
+
+So the nitty gritty, the fine grained details that can make or break a certain project because clearly those projects compete based on this.
+
+And eventually they will attract the total value locked.
+
+You will lock your value there only if you get the best deal right.
+
+So those are the ways in which they compete. And this is just a summary of what MakerDAO aims to solve.
+
+And uh, and based on uh, uh, based on the, uh, different, uh, frictions of the 2021 financial system, obviously if they be successful.
+
+Quite again, same here. Thy has a history of, uh, not pegging apart from, you know, one instance here for just a little while,
+
+but for the, for, for the past five, six years have been relatively stable again.
+
+Why? Because unless there is something deeply wrong.
+
+I mean, this is a solid economic logic.
+
+But you need the economic logic in order to or the financial economic logic be even before the, the, the IT logic and the coding.
+
+And you need to understand all those ratios what is what and who is paid and how by how much.
+
+Otherwise you will not be able to make it work. Oh, you.
+
+Now, uh, you want to take a quick break or are you ready for.
+
+Right. Quick break. Well, we can push for ten minutes.
+
+But yeah, ten minutes, and then we'll take it. We can take a break. Okay.
+
+Uh, also, because this way we wrap up the. If I don't or I'll try to be quick, I'll go quick.
+
+And Uniswap anyway. Point is. Now forget about.
+
+So what we have seen so far is effectively a stablecoin.
+
+Dai is a stablecoin, which from a financial standpoint, what how do we call Dai?
+
+In the crypto general term. Yes, this is a decentralized stablecoin.
+
+Why? Because the smart contract we don't have to trust is whether to trust anybody which deposit things in the smart contract.
+
+We can take it away any time. We know exactly how much money is inside of my contract.
+
+There is no funny business.
+
+24 seven whatever you do and there is nobody behind the smart contract in the sense that they cannot just come in theoretically.
+
+They cannot just take your money and run. Okay.
+
+It's a bit more transparent than the Cayman Island, the franchise quality, the, uh,
+
+account where you send me your cash and I issue some tokens on some blockchains.
+
+Okay, it's a little bit. You see how different it is? Perfect.
+
+Now we but effectively what is done from a financial standpoint.
+
+Is a over collateralized loan is an over collateralized loan.
+
+That's it. Exactly like you can put your.
+
+Your real estate, your property as a collateral to take a loan.
+
+Here. You put some eath as a collateral. You take a loan out in that.
+
+That's it. Now let's move on and look at decentralized exchanges.
+
+And what is that? What is the peer to pool model? So, uh.
+
+You know the. Uh, let me see.
+
+How can I approach it in a way that means that we do have a clear example here.
+
+But, uh, let me see.
+
+So. Exactly like. You don't have to trust anyone in the night scenario.
+
+We also want to see a situation whereby you don't want to trust anyone.
+
+If you just want to do something like an exchange of a currency exchange for currency bet.
+
+If you want to exchange ether or bitcoin on dai for bitcoin like you go on dai, you give eath.
+
+You take out a loan in value. You you go and you want to exchange dai with Bitcoin.
+
+Why did you do that? How do you do that? And should you do it?
+
+Or can you participate in these exchange more meaningfully as he, not simply as a customer?
+
+I want to change something, but can I use my own die on my own bitcoin to provide liquidity?
+
+If somebody else wants that and I pocket the transaction.
+
+So liquidity provider talking about what in traditional finance is done at the very top.
+
+By who? Who is typically providing the liquidity in traditional finance.
+
+Agree to provide it as a service. Commission.
+
+Commercial banks. Yes. If you want to go and exchange a U.S. dollars or British pounds, what do you do?
+
+You go to the bank or you go to a money change and they do it.
+
+So they are centralized. Centralized liquidity providers or your typical liquidity providers are big institutional investors.
+
+And because your case is just $100.
+
+Can you imagine if you have to move or change a 100 and under those or other regions of dollars?
+
+So in this case we have the decentralized version of it is a is a is a very similar concept to make a Dao class.
+
+Uh. MakerDAO plus. Uh, dai.
+
+Here we have. A mechanism where you have governance, where you have a token, where you can vote on things on different settings,
+
+and then you have a mechanism whereby you have a pool in the in the middle, and you have two different types of, um.
+
+Uh, uh. Use. So you have two types of users.
+
+Those who will provide the liquidity.
+
+So, uh, yeah. Lock capital in. So I'm coming with my die or I'm coming with my eath.
+
+I locked them into the protocol. And in order as a compensation, I get the fee.
+
+So I need to create the concept. I need bitcoin and I need that.
+
+What do I do? I try to create the links.
+
+I try to create incentives for people to give me Bitcoin and give me that.
+
+So if someone comes. They can change Bitcoin for die or die for, correct?
+
+So I need an incentive to give to DeFi users that provide the capital.
+
+If you give me your bitcoin or if you give me your Dai, I will pay you a fee.
+
+And then, on the other hand, there are people who wants to use the service and pay this.
+
+Now. Again, theory is one thing, but.
+
+Practicality is always better. So.
+
+The reason why you want to have decentralized exchanges in the first place is because you don't want to depend on anyone.
+
+You don't want to depend on Binance. You don't want to depend on Coinbase.
+
+You want to be able to go 24 seven online trade and trade from your non-custodial wallet.
+
+To another non-custodial wallet without anyone in the middle.
+
+Correct. So remain retaining full custody.
+
+You don't want to trust anyone. You want to do a transaction which is peer to peer.
+
+Me with you. So there are two ways in which we know what there is.
+
+One way in which we know typically how to create a market.
+
+And how do you typically create a market when you go and buy an Apple a stock?
+
+It is typically called book. You know, what do you know?
+
+You all guys well know what an order book is? An order book?
+
+For those of you who don't know, he's a he's a he's a kind of a table where you have all the meat and asks,
+
+Will all the requests to buy a to buy a stock for a certain price order for from the highest bidder to the lowest one.
+
+And on the other hand, you have the order book which shows you everyone who is willing to sell.
+
+And typically that what is ordered in the opposite way,
+
+whereby you have the person that is willing to sell the Apple stock at the cheapest price at the top and the highest price at the bottom.
+
+And it's called order book because you have all the orders to buy, all the orders to sell, and then you match them.
+
+This is how you create and marketing traditional finance.
+
+Normal. Now. In DeFi.
+
+We have a new way, which is called. Liquidity pool or LP.
+
+So what is a liquidity pool? Well, it really pool is a collection of a pair of assets.
+
+In this case we have data and it. Okay.
+
+So we can exchange it for 13 or 20 for. This is a currency back and this is a liquidity pool.
+
+So what happened is I need first and foremost the liquidity provider to provide me a certain amount of ether assets, amount of of uh.
+
+Typical. So the catch is that anyone can become a liquidity provider.
+
+So even if you are, if you go in with your $10 or whatever these you can provide.
+
+You can provide liquidity. You you cannot do that in a normal financial system.
+
+So what DeFi is doing is effectively democratizing a business that in structure, in the normal finances, only the monopoly of the big banks.
+
+As you can imagine, banks are not really happy about it. So.
+
+But this is what you can do in a decentralized setting because you have a pool.
+
+So let's say that this is Francesco liquidity provider. Francesco contributes to this liquidity pool.
+
+What is the liquidity pool in this case? What currency pair is here?
+
+Is that the end user data and EA.
+
+Correct. So we have further and EA. So I in my case just randomly I happen to have 3000 fighters and one EA and I contribute to the poll.
+
+How big is the poll in total. We have 30,000 30,000 worth of data.
+
+So 30,000 theaters. And then if.
+
+So effectively, I'm contributing to about 10% of the total liquidity in the pool, which is 2013, and 1 in 10 percent.
+
+And therefore, what will I receive? 10% of all the fees that this liquidity pool is able to generate?
+
+And how does this pool generate fees? When everyone comes here with either e o.
+
+And once they are the one. The liquidity pool.
+
+So let's say that this this guy is called, uh.
+
+Uh, Francis. So, yeah. Francesco.
+
+Liquidity provider and Francis here. So Francis comes in and said, hey, you know what?
+
+I have one eath. I want to exchange it for 3000 Santo.
+
+So I add one eath to the liquidity pool and I receive back the 3000 plus I have to pay a transaction fee.
+
+All those transactions then means that the liquidity pool creates a lot of fees because although every time someone exchanges one for the other,
+
+you create a transaction fee. And then you could you, you created a pool of transaction fees.
+
+And that is then redistributed to the liquidity providers based on the percentage that they have contributed to the liquidity.
+
+Makes sense. Right. So now your question is now this is this is the easy bit.
+
+I know guys. Why did you pick this. This program I mean I honestly it's on you and not on me.
+
+I have a lot of fun doing all this. But not seriously.
+
+This is very interesting because it goes to the really, really bottom of the of the.
+
+You know, your question may be how do we determine the exchange rate here?
+
+The exchange rate in an order book is very easy. The top at the top.
+
+And then there is a price. But here. How do you determine that?
+
+Well, there are different ways in which you can determine, uh, the price.
+
+The pricing mechanism, the way in which the liquidity pool, uh, assess the formula is called automated market maker.
+
+Why is, uh, automated? Because it is automated.
+
+Market makers is creating a market.
+
+So these, uh, these there are different type of formulas.
+
+One of the formulas, the most common one is called constant product market maker, or CPM, which means that, uh, how does it work?
+
+It works that every time you purchase a certain token, the total.
+
+Product K needs to be the same.
+
+And what does it mean that if,
+
+if the if the reserve of a certain US or asset B or asset Y goes up out in the reserve of asset X goes down automatically,
+
+the price will go from uh, y of the first currency for X of the second currency to.
+
+Higher number of the currency y and the lower number for currency x.
+
+Right. It's just it's just a different. This is the bonding curve.
+
+The price in p0, p1. Don't worry, we'll get it.
+
+I'll give you a numerical example. Okay. Uh, this is the numerical example of easy one.
+
+No, these are not just just one. This one. So let's start with a very simple situation.
+
+We have a full die. And for you, SDC, we know what dies.
+
+We know what you ask is. So no problem. We're forum for our custom product Mark our automated market maker.
+
+A algorithm is a custom product market maker which is k equal x multiplied by y.
+
+What is zero? Divide by y. Here is four. Multiply by four, which is 16.
+
+All good this difficult math. No. Now we have two scenarios here as well.
+
+In scenario one we have four and four.
+
+Now we have a situation whereby I want to I come in with four I.
+
+I am for day contributing here. Now the question becomes how many years this sea must be in the pool after the trade,
+
+after I put in fourth to maintain K, which is that k over here constant?
+
+And then you do the math for you 16 divided by eight because now we have four plus four die.
+
+We have eight die on one hand. We don't know how many we should have here yet, but we know that decay is 16.
+
+So if we know that case 16 and we know that on this side we will have the new pool.
+
+We'll have 8DD the.
+
+The other side will have two. So the user receives two Usdc full.
+
+Therefore Dai that they put in as an as an exchange.
+
+So I put in full and I get back to effectively the exchange rate drops from one equal one.
+
+Up to 1 to 2 here. You are giving you full.
+
+You are receiving two. As you can imagine, this is not really because you know that 1 USD c is equal to $1 and one.
+
+This should be equal to $1, right? So effectively you are you all you should be exchanging almost at 1.1 so much more over there than like this.
+
+But the reason for it and the magic is that if liquidity is low, because in this case the pool is very, very small.
+
+So we only have full die.
+
+And for you as the see, let's see what happens when we have a much larger pool, let's say here inside your B we have 100 dai.
+
+And 100 years. This year, everything else is the same.
+
+The only thing that changes is 101 instead of four and four.
+
+And we do exactly the same operation. We go and give full dye to the liquidity.
+
+So it's like we want to exchange full dai for some USD.
+
+We go exactly the same. You say you are this.
+
+You left after the train is equal to how much?
+
+Want the 10,000. Then why 10,000? Because the multiplication x multiplied by y.
+
+We have 100 and we have 100. So 100 multiplied by 100 is ten 10,000.
+
+10,000 is our new. Okay. Now we want to keep 10,000 which is our k.
+
+So it's 10,000 divided by what is the new amount of dye that we have 104.
+
+So 1000 to 10,000. The other one therefore is equal to 96.12.
+
+So this is how much will be left in the other pool.
+
+Which means that. If we 95.15 we get to 100 is 3.85.
+
+So we we get. Four and we get back 3.85.
+
+And what is the actual exchange rate is 1.04.
+
+Much, much closer to one one. Why?
+
+Because the liquidity here is much higher. Clear.
+
+So this is I'll actually works. If you do this you can recreate literally.
+
+And also I can make uh, the I want to teach you that is just most advanced stuff.
+
+Uniswap. You are version one version. This is typically associated with the version one of Uniswap.
+
+Then you have more versions coming up, uh, later on.
+
+But the thing is, most of them are exactly the same.
+
+The only difference is that they have they include more currency pairs so you can put more assets on it.
+
+Oh, for instance, you can have concentrated liquidity,
+
+which means that instead of trading until you get to zero infinite on the other side, you can only you can only trade in been set.
+
+So if you have if you go below a certain threshold,
+
+you stop trading because the exchange rate will be to imbalance by like in like in that case 2 to 1 is to imbalance.
+
+But you want to keep the the concentration liquidity concentration between one point, uh, 1.121 and 1.3 to 1.
+
+So all this type of things and you can do exactly the same.
+
+And the question for this is the a very, very important slide which just shows you.
+
+Francesco. This is painful. I didn't know how painful it was this module before taking it.
+
+I'm not sure why I'm taking it. And the reason is this sector is booming.
+
+So the mother figure on the left is the cumulative DeFi revenue.
+
+As you can see, the revenue of those, uh, smart contracts went from zero almost in 2020 to $6 billion today.
+
+These are how much money? Uh, these DeFi DApps make it.
+
+And this is how much money monthly Uniswap is making.
+
+As you can see, monthly we are talking about at least $100 million more per month.
+
+Oh, no. Now.
+
+I don't know how many other businesses, you know, that you can actually get into that these open family, you can actually start engaging with Uniswap.
+
+Today if you want to later on. I'm not supporting them.
+
+I'm not paid by them. But you know. But this is the numbers.
+
+And again, it's not like a, uh, a company that you have to apply to know you are engaged and that's it.
+
+That goes without saying that there are a lot of risks associated with great opportunities and a very,
+
+very strong, uh, robust growth in the sector, but also a lot of risk.
+
+So you still have to trust the smart contracts behind those, those things.
+
+That is a governance risk. Because the moment you have voting rights, you always have governance risk.
+
+What happens if one person has the vast majority of the votes anyway?
+
+Right. So on and so forth. Oracle risks you know the problem with the Oracle, right.
+
+Although liquidity although the liquidity pool doesn't really need an oracle because the
+
+the exchange rate is calculated internally based on the product market making formal.
+
+But what happened is that if the if the well, if the pool does not reflect the outside.
+
+Exchange rate. The actual exchange rate. You may have, uh, you may have uh uh uh uh uh uh, you may have some actors that can come in.
+
+And profit from our research. Huh?
+
+Uh, scaling issues, custody risk. I mean, not for you, because you have, uh, an uncle stole their wallet, uh, uh, protected by an artwork.
+
+And regulation, of course, is a problem now, exactly like the way in which we're done with them.
+
+The way in which I just wanted to mention briefly, what is Bitcoin?
+
+Just because you may bump into it when you say,
+
+I just go where you told me that bitcoin already some of the Bitcoin blockchain and that is absolutely true.
+
+But you can find Bitcoin or Ethereum. How can you trade Bitcoin with you.
+
+Well you can trade Bitcoin or Ethereum with via what is called w BTC which is a wrapped bitcoin.
+
+What is Bitcoin? Is basically uh exactly like the a very similar it's very similar to Thatcher for USD.
+
+So it's a it's a token backed by USD.
+
+This is a token backed by bitcoins. Exactly the same.
+
+You. It's the governance is a bit more descript, is a bit more decentralized.
+
+So essentially it's no one company, but it's a contract that has 30 members, mainly large crypto firms.
+
+They kind of come together in a consortium and guarantee that the smart contract, uh,
+
+which is again, an Erc20, is fully backed by bitcoins that are owned by those companies.
+
+So when you trade on Ethereum. As my contract is gold wrapped with coin inside the coin.
+
+All the tokens are trade tracked and trace who owns what.
+
+Within that contract. Questions. And by the way, you can recreate any type of asset on Ethereum.
+
+Are you starting to see the real difference between Ethereum and anyone else?
+
+Perfect and defies becoming more easy to share.
+
+You can just reach for it is just a very simple table and very much high level.
+
+To just give you an idea of how institutions are getting into, uh, the DeFi space.
+
+Go ahead, take ten minutes break, because then we have to finish by ten two.
+
+So we have, uh, I just have a few more slides to go through, and I want to show you the guidance for the group.
+
+Um, so. Thank you.
+
+7 minutes or 8 minutes of. Okay.
+
+You to. Yeah. Know?
+
+Yeah. What?
+
+Are you doing? I'm just amazed the.
+
+These are these are. Just incredible.
+
+This. Was something.
+
+You know, we could. Um.
+
+What? You can.
+
+We are. Of course.
+
+Looking for six months in.
+
+You haven't seen it.
+
+So this is. Talk a little.
+
+Bit. More.
+
+Oh. Yes he does.
+
+Yeah. He thinks. See a little coffee. So I'll keep some distance.
+
+Um, the. So. Yeah. Questions one.
+
+How's everything? Um. So confused.
+
+Um, so I you send me an email, right?
+
+Yeah. This week, Karen wants me to send around some notes, so I mentioned her.
+
+Is this one yes or no? Yes. Yeah. You sent me. I now put on my resume to perform some fun.
+
+Oh. That's got some extra information about this one.
+
+And then Abhishek sent. I haven't I haven't seen the one from on distribution, so I have a few.
+
+Right? Yes. So yeah, thank goodness it wasn't getting going.
+
+He's asked for to join the frontier to get stuff.
+
+So I'm a bit more involved on that side as well. So of across both.
+
+Yeah she talked to that. Yeah absolutely. And well we need to have them both need to run them in parallel in terms of organization.
+
+Yeah. And needs to be linked anyway.
+
+And also because this way we don't have to speak. It doesn't make sense.
+
+Yeah. So yeah it's much better if we have if you are one group behind.
+
+The other thing is Ian's not reply. No I was going to ask.
+
+Yeah I'll let me follow. I do like Karen a lot but yeah.
+
+So it just let me follow up with them.
+
+So basically just assuming he is not involved at this point just so that we yeah, we, we, we think we move forward.
+
+He will likely will. Okay. We'll have to catch up. Yeah.
+
+Uh, do you remember when, uh, she sent the email to you and it was WhatsApp on WhatsApp?
+
+Yes. Uh, was it you did it after you did you read this?
+
+And then a couple days later and Karen did it. Do you.
+
+Yeah. I mean, he's not he's not really okay.
+
+Yeah. So I mean, I'm assuming Karen did the writing was like inside and outside.
+
+Uh, yeah. Um, both. For you and slack.
+
+For Israel in the month of December just depends on.
+
+How you. See?
+
+This work? Yes.
+
+How can I help? I'm sorry. I have to multitask and then have to deal with a small misinterpret what is going on.
+
+A group presentation, recording? Yeah. Kind of recording results on our little laptop.
+
+And then edit the video and do it on the. As you prefer.
+
+You can also create something like a video game.
+
+You can do a normal presentation with voiceover and your faces on the side, like a recording and zoom recording.
+
+Obviously, the more the more original and impactful and visual your your project is, the best, the better.
+
+But if you want to keep it simple, you can keep it super. You know what?
+
+I'm sorry. Uh, yeah. And how is that? Call the group.
+
+Um, I think it's 20.
+
+Hello. How can I help? I'm sorry about the Myanmar.
+
+It's all right. It's making me like you, thinking I would like to come talk to you.
+
+I thought this is what we want. Make your feet set.
+
+Yeah. I have to put you in touch with the people at CB Citibank.
+
+Oh, yeah. Previously, I work at your monthly. Oh, yeah.
+
+Perfect. So I know the, uh, CV.
+
+I applied before coming to UK. I got a position that is a graduate programs, which I'm committed to.
+
+I went to your mom, and I got in that copy in Queens.
+
+I want to show you something, uh, in a second. So I do most of the remote work.
+
+Sorry I'm late. 2020.
+
+It's quite. It's quite long winded to be back. Jesus Christ. Uh, old.
+
+Uh. Yeah. 2020, 23, 27, March 26th.
+
+You're behind. You.
+
+Okay. Perfect. System fintech.
+
+Please mention that on behalf of.
+
+All of us. I'm here. For your last one.
+
+So I brought up the stairs. What do you do?
+
+Like that? Would you like to speak again, or did they just know?
+
+Um. So what'd you think of the original video?
+
+Did you cook the voice? Yeah. So at the time, we just sent the presentation.
+
+Yeah, I did have to call them that. Another. Thing is financial.
+
+I'm sorry. So we when we handed in the camera, they don't know how to play the video.
+
+And that's all together, right? That one's over Instagram.
+
+That's right, that's right. Which one is the last email from?
+
+Uh, Karen is the, uh, the one with sorry with it.
+
+So, yeah. So both both Karen and.
+
+Yeah. What do you think?
+
+Of them. Now.
+
+I think it's 2021 generally.
+
+First it's one of those.
+
+Are you only the first?
+
+Yeah. The last message I have was in concert.
+
+But I think he's been conceived in some sense. Oh, yeah.
+
+You're, uh, you're in the room for, uh, for the two of us, too.
+
+Okay. Yeah. So, um, following up, we, uh, feel free to, you know, pester him.
+
+Want. I do not want anything else while he's good.
+
+Yeah, yeah, but I'll just follow up and say hi.
+
+And we really would like to, uh, we just double checking there.
+
+They either give us the numbers for the correct one, and it'll look like I just sent in.
+
+Now, you in to see? Yes. Everyone is you see, you will be your case in San Francisco, March 20th 27th.
+
+Hello, 2027.
+
+Bingo. I'll tell you something tonight, I think. We should be going to school.
+
+Yes. You come. Yeah. Okay.
+
+No. You you. Oh, my. Thank you.
+
+Oh, yeah. Yeah, yeah. What do I do.
+
+You have, do you have the seminar afterwards or. No. No. After breakfast.
+
+Right. You guys. My students love me so much.
+
+So much that they don't even leave me alone during the break.
+
+Uh. Okie dokie.
+
+So. Sounds digital currency or SBC.
+
+Never tried to pronounce the SBC will never work. It took me like three years in order to pronounce it properly CVC.
+
+Anyway. One is let's see. Let's start with introduce a currency.
+
+You will be, uh you will be.
+
+Absolutely delighted to know that you will be, um, focusing on this occurrence in your in your seminars as well.
+
+And, uh, is going to be on the Bank of England, so please do not pick the Bank of England.
+
+This one is the one for your group assignment. This is.
+
+As a pretext. Okay, so what is the central bank?
+
+Digital currency. Is a form of money.
+
+The nominated in the national unit of account, which is directly a liability of the central bank.
+
+What this has to do with crypto. Up.
+
+Up. Yes, exactly. If you can repurpose your.
+
+You should like absolutely nothing. Why are we.
+
+Why are we even talking about this? And you're absolutely right.
+
+It has nothing to do with crypto. Is a central bank idea.
+
+Considering what's happening and say, hey, we should do something in this space and we have to adopt new tech.
+
+So what can we do? Well, that's pretty much the Venn diagram.
+
+Exactly like we had the Venn diagram for crypto. This is the bank diagram for the central bank.
+
+So we have central bank money. We have failed to propose or offer a central bank initiative a form of electronic cash.
+
+And that's something that can be accessible to all. And that is what the central bank digital currency supposedly should be.
+
+Now, you will be surprised to see that over time you have.
+
+And that is what sorry. This is what a thing that you should have been delighted for, I forgot,
+
+but over 90 countries around the globe have been either doing research, proof of concept payloads in certain instances even launched.
+
+Central bank digital currency projects. And we also have a few instances in, namely Norway.
+
+Is this Kenya? Yeah. Because Kenya is it? Yeah.
+
+Sunshine in Kenya. Kenya and Ecuador.
+
+That fits into my geography strong.
+
+Uh. The effort to cancel the project because they decided they are not interested,
+
+and you could potentially pick also one of those that decided to cancel the project for your group assignment doesn't need to be.
+
+Uh. I will rather you pick a central bank that have done a lot of study and determine that the end is not worth the person is not worth pursuing,
+
+and explain why. Rather than you pick a random country that has done very little on it.
+
+So you need to pick a country that has been engaged with this country where you can actually find data on it, okay.
+
+And you have plenty to choose from playing. Let's.
+
+And I'm not going to force anyone, but in the past there has been instance.
+
+In the past most of you guys have been brilliant. But there is instances in which, oh, let me guess, this country again.
+
+Yes. So basically I had like six groups doing one country, always the same country.
+
+I'm not going to name names, but, you know, one country which is quite big and, and whatnot, and then the rest doing that.
+
+But we also have people like picking the Bahamas or uh, the UAE or the Nigeria, like a lot of different, uh, countries around the globe.
+
+So pick the one that you want the most or is a.
+
+Is it like? 1000m high view.
+
+You have two types of central bank digital currencies. One is pretty pretty much self-explanatory, which is the retail one.
+
+So the retail one is a central bank digital currency.
+
+Rob, kind of intended for us, for the general public. And that can have clearly a profound impact on society because it touches every day.
+
+Another one which is very different is the wholesale distrust of central bank digital currency,
+
+digital currency, which is designed to circulate just among financial institutions.
+
+Uh, it's not just it's not going to have much of any impact on on us.
+
+As I mentioned, over 90 central banks have been working on different pilot programs.
+
+And another important point is that not all central banks are evaluated and there is
+
+no consensus whether or not you even need a decent a DLT or a blockchain to do that.
+
+So it's absolutely fine if they are not using blockchain, if they're not using the.
+
+To explain, explain me why. By explaining the tech as well.
+
+Don't just come in and explain AI level.
+
+Oh yeah, these guys think it's a nice, interesting thing to do.
+
+Uh. So this is this is from a survey of the Bank of International Settlements or BIS.
+
+You know what is bis? What is viz?
+
+Which is. Which which is all B.S.
+
+Okay, it's B is not B not being.
+
+What is b a b is? Bise stands for Bank of International Settlement of Is.
+
+The central bank of central banks is that. Entity.
+
+Headquartered in Switzerland. So they run these. They run these, this survey.
+
+And they say that, you know, we have over 90, 90 different central banks involved in this.
+
+Most of them are involving both retail and wolves and wholesale.
+
+Now if you decided to work on live scenes of your kind.
+
+See, most of them are in the study, research or experiment mode.
+
+Okay. Uh, why they decided to do that?
+
+The rise of Bitcoin. As I mentioned, the advent of private sector issued stablecoin like data like PayPal or so on and so forth,
+
+the entry of big tech in the payment system like Apple, Google, Google Wallet and whatnot.
+
+The reasons why. Um, the motivations for issuing a central bank digital currency.
+
+Uh, this differs based on whether you are coming from emerging countries or you are from, uh, advanced countries.
+
+So, for instance, in advanced economies, the motivations are mostly, if you can see, um, uh, advanced economies,
+
+which is a he the blue one is mostly because of payment efficiency and cross-border,
+
+while for emerging, uh, emerging economies is mostly for financial inclusion.
+
+Financial inclusion here. So you see, is much higher financial inclusion.
+
+And, you know, to service the unbanked and motivate motivating that is more central to the to the um,
+
+to the motivation behind is fundamentally the currency.
+
+Remember, guys, the figure I showed you of the very beginning where you have banking penetration and crypto penetration, right,
+
+whereby a lot of emerging countries, they have the feature higher penetration of crypto wallets rather than uh, but banks, bank, uh bank accounts.
+
+Yes. And this is exactly the same. So it's very important to financial inclusion for.
+
+For, uh, for the, for the emerging countries and, uh, you know, try to be as quick as possible here.
+
+Uh, I'll show you. Just use the monetary system with a retail central bank digital currency place.
+
+So the central bank digital currency is basically an electronic form of cash and digital cash.
+
+It sits between cash and bank deposits.
+
+So you have cash, which is a direct claim to the central bank.
+
+Remember the £20 bill says Bank of England, this is, uh, if you come here, I'll give you another £20 notes.
+
+These are direct going to the central bank. Then you have consumer bank deposits that go through the commercial bank.
+
+And since the currency should be kind of in between, would be a central bank liability.
+
+Buy a form of digital cash. Now we have different settings in where in the the all the old issue of our central bank digital
+
+currency is how much of this is done by the central bank and how much of this is done by payment,
+
+private institutions like banks or payment services.
+
+And this is important because number one is a lot of money involved.
+
+Number two is a lot of responsibility involved.
+
+And there is kind of a balance that needs to be struck between the central bank who wants to retain control,
+
+but without a lot of the responsibilities and the private sector, which obviously wants to.
+
+Have more and more, um. Um, a bigger role in the economy.
+
+So we have these that monetary system within.
+
+We the retail system, which is our currency. Then we have the direct retail, hybrid retail and intermediated retail.
+
+So that we have three different, uh, architecture.
+
+So you hear what she said. The most extreme form of central bank digital currency.
+
+The central bank does everything.
+
+So the central banks handles all the retail payments, uh, the all the digital wallets and knows everything about you.
+
+Uh, uh, there is, uh, there is nothing else that they, the intermediation uh, does apart from KYC and AML.
+
+So just making sure that you are not a criminal and you are who you say you are, huh?
+
+Then we have the hybrid. But this is very extreme. Almost no one thinks that direct retail is a good idea.
+
+Then you have the hybrid retail whereby you do have, um, payments service providers here in the middle.
+
+So what happens is basically the central bank has visibility on those payments providers but do not have visibility, um, on uh.
+
+Uh, is that true? Right. Because this is who need to be.
+
+Yeah. No. Sorry. So, uh, in this case, payment providers needs to.
+
+Provide all the transactions to the central bank.
+
+And, uh, if the problem is if the payment providers, um, fails, the central banks must be able to honour claims,
+
+which means it also has to take a copy of all the retail central banking orders.
+
+And that is obviously not ideal because not ideal because this creates a lot of problems in terms of privacy.
+
+You don't want the central banks to have all your data readily available.
+
+So what is another alternative is the Intermediated Retail central bank digital currency architecture,
+
+which has whereby the central banks has all information of the wholesale balance.
+
+So the entire payment system has a balance. That's why I know it's a little bit like today with a normal banking system.
+
+The central bank has an idea of how the banks are performing overall, but they they don't have visibility of every single transaction banks do.
+
+In this case, payments providers do. So that's the payment providers would need to be closely supervised to ensure that they have also all these.
+
+They can communicate to the central banks of up to the sum of all retail accounts.
+
+Exactly like today in the normal banking system.
+
+And this is a stable showing you a little bit of about the major projects in Latin America.
+
+And as you can see, most of them are, uh, hybrid.
+
+So hybrid retail or intermediated retail. So I'm somewhere in between.
+
+And the architecture in Ecuador, which is the only one who full well who was experimenting with the direct retail.
+
+Look at here Ecuador is in red. So maybe maybe not a good idea.
+
+Uh. Okay. Uh.
+
+Yes. So here's showing you the same because the banks are considering permission.
+
+Uh, permission DLT. Remember, the central banks will never build on a public blockchain.
+
+We'll always, uh, at best, we'll build on a permissioned ledger, which is the subcategory that we show you in, uh, in lecture in.
+
+If I show you in lecture one. The problem, the problem with that is that there are multiple issues.
+
+But one of the main problems is obviously we already discussed the privacy problems,
+
+but there is also a problem of attracting a lot of attention to the central bank.
+
+So one single point of failure if an attacker acts one bank, but you have 200 banks in the country, that's okay.
+
+But if you only have the central bank, and the central bank is, uh, is a big central point of failure,
+
+and the central bank knows that it doesn't want to become, uh, makes them make themself a target for these type of, uh, uh, actors, bad actors.
+
+Uh, the central bank, as you can see, can have a lot of implications. And you can explore those implications during your assignment.
+
+You are more than welcome to the effect on commercial banks, the effect on financial stability.
+
+Uh, the and also the effect on monetary policy. So for instance, one of the aspect that I really, really like,
+
+the idea that I really like is that you can possibly if you have a central bank digital currency,
+
+which is a digitally issued one, you could potentially even have specific forms of monetary transfers.
+
+So meaning I issue you a digital wallet and you can only buy with this money.
+
+You can only buy grocery.
+
+Or you can only buy certain types of food, or you can only spend that money into certain types of stores or to a certain types of institutions.
+
+And that is a much more targeted monetary policy than just make the interest rate lower.
+
+And that's it. And by the way, guys, this is something that typically when I raised that in the government circles
+
+and one of people are not really happy and then don't really smile at me much,
+
+but in the same way which the privacy the government can use as a currency to monitor us most closely.
+
+We could also potentially monitor our tax more closely if we pay in central bank accounts.
+
+Meaning. Tell me exactly where my tax is going. Can I monitor you better as a citizen versus the state or the government?
+
+Typically they don't call me back. You. And when I say that after I say that, the better, you know it's not the break up.
+
+I absolutely agree with you. But the point is, they want to monitor you more and they push you for that.
+
+And then when they are, when I push back and say, hold on a second,
+
+if you want to monitor me, we should be using this to monitor the government better.
+
+And then they and then they back and say, oh well I don't know about that.
+
+So I don't know about that. Okay, maybe maybe not.
+
+But you know those things are now possible. My my point is I don't want to.
+
+You know, create overall useless oversight to the government.
+
+But then it's the same. I don't want the government to be tracking every single thing I do.
+
+And that's why the striking the right balance between the cash and deposits is very, very important.
+
+And you have plenty of resources that you can look into that. And finally, the cross-border payments is also very big reasons.
+
+Cross-border. Why? Because cross-border is being very, very inefficient.
+
+For too long we just mention a couple of the situation paying your fees from all of
+
+the parts of the world or sending money back at an exchange by the central bank,
+
+and then a very unfavourable exchange. And this is a list of all the cross borders.
+
+Uh, if you want to pick a cross border project, be my guest.
+
+It doesn't need to be. The cross border projects involve multiple central banks.
+
+Anyway, so, uh, I don't know. The Bank of France and the Swiss bank or the Hong Kong Monetary Authority with a bunch of others.
+
+Pick. Pick one project. You can do that. No problem at all.
+
+Group assignment. Guidance for the group of Simon Guides.
+
+You know that we have 12 minutes video in class presentation. You can pick any central banks of your choice.
+
+Uh. Format. My group of marks five people, 12 in a video 12 style presentation.
+
+Uh, the in the you will be presenting in class on the 20th fair.
+
+The matchup is on the 24th 24th of March.
+
+The deadline is on the day before. Uh, evaluation.
+
+It will be given 15 minutes. Yeah. 12 minutes presentation, ten minutes increase.
+
+You can you can record the video as, uh, you know, PowerPoint with or a zoom call when you are talking.
+
+But you can also create a video game out of a, like a video game animated video.
+
+I had students that create beautiful videos in the past.
+
+Obviously, the more you raise the ball of, uh, how you visually.
+
+Some people staged something, so they pretended to be at board of, uh, central Bank.
+
+And, you know, they they filmed themselves. As long as the content is there, I'm okay.
+
+But obviously if you just. And if you just record a monotone voice and then this is how it works.
+
+Thank you. Versus the people that do like the staging and the they create the video game stuff.
+
+Don't pretend to have the same grit. Okay. Fair enough. Uh, by the way, you can create a video game and makes no sense whatsoever.
+
+It's like, of course it's not going to work, right?
+
+So try to strike the right balance between, uh, design, uh, entertaining story, entertainment and quality of the material.
+
+Is it yours? Yes yes yes yes.
+
+So if your video is absolutely crap about you, deliver an outstanding, perfect pitch perfect presentation in class.
+
+Bless you. And you can still balance things up.
+
+But don't count too much on that. On. So the this is a guidance.
+
+So to give you an idea I'll give you already a lot of questions.
+
+So you already have details here. I already gave you a couple of ideas throughout the, uh, this part of the central bank digital currency,
+
+you will go into the nitty gritty of the Bank of England in the during the seminars.
+
+And you can follow these those questions world central banks of uh, of objectives and functions of silver currency.
+
+So you can follow these technical specifications as well as a guidance.
+
+And, you know, that's pretty much it from my end.
+
+So you if you if you take into consideration the objectives, the implementation, the infrastructure, the legal framework, the governance,
+
+once you take those into account and think about those questions and make sure that these coherent with a format and come up with an original setting,
+
+an original way of proposing it. I'm fine with that.
+
+Questions. Any questions whatsoever because I'm bang on in time.
+
+I know it's a bit late because of you, uh, you having to run, but, you know.
+
+459. So perfect. Be on time despite my enemies.
+
+So sorry for today. Next week, next next week. Hopefully you will get the beverages and and the and the and the snacks.
+
+Uh, and you will more importantly open a digital wallet.
+
+We're gonna look at crypto economics digital asset finally which has a valuation as well.
+
+And you will see how to evaluate these these things.
+
+Spoiler alert the methodology some of are not really good.
+
+Anyway, see you next week. But you should come anyway now and again next week is going to be interesting.
+
+Like this week. Thank you. Well I think this week was interesting.
+
+I mean we covered a lot of ground skies. I mean I mean.
+
+If you tell your friends of that you have literally done automated market making, they will think like your profit.
+
+Your lecture is either crazy or a genius or both. More promising to blow up.
+
+Enjoy your week. See you next week.
+

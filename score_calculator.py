@@ -1,3 +1,4 @@
+# one year old  - was used to analyze 1000s of coins - might not make sense as an individual filei
 import numpy as np
 import logging
 from datetime import datetime, timedelta

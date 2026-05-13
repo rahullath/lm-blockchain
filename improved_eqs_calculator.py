@@ -1,5 +1,5 @@
 """
-Enhanced Earnings Quality Score (EQS) calculator for crypto protocols.
+1 year old file to calculate a propreitory score of sorts - ignore if not useful Enhanced Earnings Quality Score (EQS) calculator for crypto protocols.
 This module uses Dune Analytics data to calculate EQS based on revenue stability and diversification.
 """
 

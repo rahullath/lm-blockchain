@@ -1,0 +1,799 @@
+[Auto-generated transcript. Edits may have been applied for clarity.]
+That is the.
+
+Only way that is shared.
+
+Okay, guys. So we are we're only.
+
+We're recording. I will need to use my the Michael though I don't really need the mic.
+
+So I'll try to speak like this because otherwise I are going to ruin your, his.
+
+Uh, as I mentioned, we don't have much time today, but.
+
+But was very important for me to, number one properly introduce you to the, uh, module.
+
+Probably introduce you to your friends. You're welcome.
+
+As we have done earlier. And also having free, uh, talking about the digital wallet pilot, because that is really,
+
+really something that last year resonated well with students and not just with their stomach in their belly,
+
+but also with their, um, technical capability.
+
+Because expanding in one thing is to talk about digital assets.
+
+Another thing is to actually use digital asset to buy a goods and products, particularly if they are for free.
+
+And you you have the chance to, um, to, to be on board for, for, for free to, uh, and start to experiment, experiment with that.
+
+So this interaction will be really, really brief.
+
+I'll try to keep it as brief as possible. As I mentioned, probably where we'll have to use uh, often our next, uh, um, and next week as well,
+
+uh, in order to finish it up above, I'll try to be as, uh, as, uh, concise as possible.
+
+Also because next week we have cryptography and, uh, I may, uh, um, if I,
+
+you may need a little bit more time to get into the, uh, different digital signature structures and whatnot.
+
+So. Okay, so let's start.
+
+So first and foremost, as you probably know, uh, I'm not gonna spend that much time of, uh, the chaos that happened in 2008, 2009.
+
+But the financial crisis, uh, was, uh, certainly a shocking moment, a shocking moment,
+
+not just because the asset value was completely plummeted in particularly real estate,
+
+that everyone for where pretty much a solid investment went down 40%.
+
+I mean, looks like, uh, meme coin. And that is the real estate in the US went down 40% in 2007, 2008 financial crisis.
+
+Trillions of dollars evaporated.
+
+And most importantly, there were two major, uh, components that allow us to put immediately framing blockchain within a philosophical, uh, framework.
+
+And what are those, number one? Banks used money that are not theirs, but theoretically other money.
+
+But they are actually they misuse savings.
+
+Your savings. So there was no the fiduciary trust that banks have with their customers was completely.
+
+Was completely gone. What? Literally thrown out of the window.
+
+Why? Because banks, the entire financial system came down.
+
+And banks were the main author of this because they overexposed.
+
+They basically provided loans to people that were not clearly, um, able to pay their those loans,
+
+and they were able to do so because they were then packaging those loans in very sophisticated financial products and then selling those loans,
+
+non-performing loans to other banks. And that is not acceptable behavior.
+
+So they literally use your money or the money of the they break the the they broke the
+
+fiduciary trust between you and them on the one end and who has to come in and rescue them.
+
+The government? Yes. With what money? Taxpayers money.
+
+So you see, there is a very strong philosophical argument for what the [INAUDIBLE] is going on here.
+
+These guys.
+
+They and by the way, every time they were packaging low quality loans, they were pocketing fat commissions, really, really fat commissions.
+
+And the entire system was basically a fee generating.
+
+Scam. That eventually was going to be paid for.
+
+Taxpayers. Not cool. Not cool.
+
+Really. And that's. And that created a very, very strong trust gap in society.
+
+And you know, if you look at in fraud history, gaps open up all the time.
+
+We just so you know, we were just hearing from our speaker, our guest speaker,
+
+that there are gaps in the way in which payments is processed in this country at the moment.
+
+But if you think about it, even in the past.
+
+Great inventions or great technology came to existence as a consequence of gaps that were created in society.
+
+Think about the mobility gap I need to be.
+
+I need to fly to Tokyo. Well, obviously we came up with airplanes, cars and trains to solve that gap.
+
+Have you ever thought about the fact that. Doesn't matter if you come from Thailand, France or the United States.
+
+You guys have traveled more than the king of Thailand 200 years ago over Napoleon, or the president of the United States.
+
+Just say, 150 years ago. You have traveled more than that.
+
+Because the trust gap. Sorry that the mobility gap was, uh, filled.
+
+Same with communication. Think about radio.
+
+Television. Best. Communication gap, right.
+
+Information gap. Information gap was. Was filled by what?
+
+What? Technology? Maintenant.
+
+So you see how when you are starting to see the world through gaps and how those gaps have been addressed,
+
+you see how the financial crisis was a great opportunity for a technology to give, to address a very strong, important gap, which is a gap.
+
+We generally don't trust or have a very little faith in our politicians, in governments, and particularly financial institutions,
+
+as well as being targeted at being targeted as being fraudulent, working against us rather than for us.
+
+And that is what blockchain. That is where blockchain and distributed ledger technology.
+
+And what we'll see was the difference between blockchain and distributed ledger technology in a second try to address.
+
+Finally another another that I that is very important is the analytical gap which has been addressed by computing.
+
+Why do you think the analytical gap has been addressed by computing?
+
+What is the analytical gap? What do we mean by anything?
+
+I've got to be able to analyze data. What do you mean?
+
+Yes. We're close. Calculations using data come.
+
+Calculation and computations is back in the days.
+
+Every single day where, uh, I think up to the 50s, early 60s, there were entire teams in large corporations that were just dedicated to counting.
+
+I'm talking about just count making calculations. But of course, those themes became smaller with the advent of calculators, electrical calculators,
+
+and now obviously they evolve into analyzing any sort of data through all sorts of different algorithms and whatnot.
+
+But those are possible thanks to computing.
+
+But even if you think about economics, think about econometrics.
+
+What is econometrics? It's just, you know, it's just a consequence of the fact that you can very easily compute,
+
+create computations or any sort of algorithm or any sort of trading.
+
+Okay. So what is the difference between DLT distributed ledger technology and blockchain.
+
+So distributed ledger technology is the base.
+
+All right. So what is distributed ledger technology is that technology is a this is a decentralized database managed by,
+
+uh, participants to that particular system across multiple nodes.
+
+Very simple. It's just a network of nodes that manage a database.
+
+Let's say we have we have more than 40 people here.
+
+2540. Imagine something that is, uh, manage is a is a ledger.
+
+So is something where we know who owns what. Managed by 40 different nodes together.
+
+Very simple. Now, of course, we need to understand how do we reach a conclusion about who owns what and what happened when everybody when some,
+
+some, some transaction happens. But, you know, for the time being, just think about it.
+
+Distributed ledger technology is a distributed database which is maintained by nodes.
+
+Super easy. So what is a blockchain? A blockchain is a variant of DLT.
+
+It's a specific DLT where transactions are recorded instead of on a list.
+
+They are recorded in blocks and those blocks are linked together in chronological order.
+
+That's why it's called blockchain is a chain of blocks inside each block.
+
+There are a bunch of transactions. So every hour we create a new block and we attach that block to our chain of previous blocks.
+
+In those blocks we include new transactions as they become available, as they become available.
+
+Clear. Very easy. Those transaction can be can Trump can track, uh, tangible stuff like money shares,
+
+real estate like deeds for real deeds or intangible one IP copyright and one any any type of asset doesn't really matter.
+
+We're just recording on our ledger a certain.
+
+Asset ownership structure. So who owns what?
+
+Uh. And why it is.
+
+Now, you may think one important problem is to how do we prevent someone from cheating from double spending?
+
+How do we prevent in a system like this when there is no just one?
+
+No. Who decides everything? But there are faulty nodes. How do we prevent somebody from saying, oh, yes, I receive $1 million?
+
+Well we'll see. How do we how we can do that. And our cryptocurrencies, uh, do that.
+
+But at the heart of the problem is to try and avoid, uh, faking that particular transaction of faking a particular currency.
+
+If I can just copy paste a piece of a copy, paste, uh, £5 note, uh, in the same way which I can copy paste a file on,
+
+uh, uh, like an image on my laptop, then it's clearly not, it's not resistant and to the double spending problem.
+
+So I can very easily, uh, I can very easily, uh, fake it.
+
+And another point that cryptocurrencies are trying to solve is to try not to be issued or controlled by a central authority.
+
+Central authority being the government. And you see how blockchain and you don't feel a picture of that as a as a Venn diagram.
+
+Blockchain is very much the result of three main disciplines.
+
+So fields. One is cryptography.
+
+Number one that's why we're going to call the first cryptography.
+
+Cryptography first because cryptography is what ensures the integrity of transactions.
+
+What does it mean. Ensuring integrity of transaction.
+
+Valid. They are valid? Yes. And how do we ensure that?
+
+Metadata and stuff. So more, more, more in stuff, I would say.
+
+Uh. Very interesting. You're mentioning two things that will.
+
+Basically in the KYC and AML.
+
+What we'll talk about if you don't know what it is, don't worry. So know your customer and anti-money laundering regulation.
+
+The thing much central authority crypto doesn't have any of that.
+
+And therefore we need to find new ways. So cryptography is a way in which you can ensure that the transaction is genuine.
+
+There is no funny business going on and it is very easily verifiable, not by by a supreme entity which tells you, yes, this is indeed good.
+
+Being the, you know, the government or the bank, but actually you can do it yourself.
+
+We'll see how that goes. Number two is game theory, which establishes consensus on the state of the ledger.
+
+So we need to find a way to cooperate for the notes to copy together in a way that will protect the system itself,
+
+that will prevent cheating from going on.
+
+And then economics, which provides the economic incentive.
+
+So why should I care? Why should I do this? What's in it for me?
+
+How can I put something in my pocket by doing this right?
+
+And that is what blockchain is. I guess this is basically the result of different.
+
+Uh, and this was made possible because there were pretty there were different pieces, different fields that advance a different, uh,
+
+advance proposed different methodologies that when you bring them together, like in this Venn diagram, make blockchain possible.
+
+That's why blockchain is not like just computer science.
+
+It's not just economics. It's not just finance. It's kind of a mix of all of it.
+
+And that's why it's not it's not being easily, uh, taught.
+
+Uh, recently. Because where do you teach that?
+
+In computer science schools. Business schools?
+
+So now, uh, if I show you this thinking about thinking about what we were discussing, centralized in decentralized,
+
+uh, this distributed ledger technologies, uh, decentralized database now maintained by nodes.
+
+This is our the this is our working definition.
+
+If you if you think about the way in which the entire society and I go back to philosophy here, the way in which the entire society structure.
+
+All certain industries are structure. If I'm asking you, can you name a centralized network that you know that you use almost every day?
+
+To the banking system. Very good.
+
+Okay. The spikes here. The spikes here.
+
+As in the commercial banks. Very good. And who is at the center?
+
+The central bank. The central banks. The central bank has power over commercial banks.
+
+Sets the rules is the regulator makes sure that they are regulated properly.
+
+And one. No, uh, sometimes does this job well. Sometimes it does its job poorly, as, for instance, the case of the financial crisis.
+
+But yeah, that's a very much a centralized system. How about a decentralized network?
+
+Can we can we translate the banking system into the centralised network?
+
+Do we have something similar? International banks.
+
+Yeah. What do you mean very close? Yes. So in this case, this would be.
+
+Will be a system of how many countries. Three countries with three different central banks.
+
+Oversight, overseeing or providing oversight over different commercial banks.
+
+But they coordinate. But there is no one central bank of central banks.
+
+So, I mean, the BIS is typically seen as the central bank of central banks.
+
+But for this, for the sake of the argument, let's say that, you know, this is the US, this is Europe, and this is uh, uh, the, uh, Saudi Arabia.
+
+Okay. There is a level of old Japan, so there is a level of coordination between different central banks around the globe,
+
+particularly those that are close to each other. Uh, obviously there are separate systems.
+
+And what about distribution networks?
+
+If you have a if you have a use, can you give me can you give me an example of a distribution network again that you probably use every day?
+
+Google cloud is not decentralized. It's not distributed. Because who wants Google Cloud?
+
+Google. So it is a symbol that you see every single structure.
+
+You can very clearly, very easily point it out at this.
+
+The UK government. Is a centralized or decentralized voice here.
+
+They put the. We're. No, I was not the king of the Prime Minister.
+
+We are democracy, guys. I know that this is news to you, but we elect our Prime Minister, which is supposed to be the person in charge.
+
+Okay. The king. The monarchy in the UK is mostly a ceremonial role, not an active role.
+
+Everything is, is, is managed and decided by the Prime minister.
+
+Prime Minister that we elect. Okay, but regardless.
+
+Centralized system. Centralized system in China.
+
+Centralized system because the Chinese Communist Communist Party.
+
+That's it. So there is no difference in the.
+
+So that's a democracy now. Democracy doesn't matter.
+
+They're all centralized systems, right? Fine.
+
+We don't have a government around the world that approach that has an approach like a decentralized network or a distributed one.
+
+We don't like the provincial government within a country.
+
+Is that one like decentralized? No, because the provincial government has to report to the central government.
+
+But that was a good point, though. But in this case, he's like he's pretty much central.
+
+That's why every all in a company you are an employee.
+
+And you have the CEO. But everything that we do is structure in in a centralized fashion.
+
+There are a few decentralized networks that we can think of, but distributed one.
+
+I can only think about one that you use almost every day, or actually you use everyday medium, which is called the internet.
+
+The internet is there all of the central distributed network we can think of.
+
+Another one is, is the file sharing system.
+
+In order for you to like think about piracy when you are, when you are downloading a movie that you are not supposed to download.
+
+And of course, no, no one here that I have a download a movie, but that is a very much a distributed system.
+
+That's a great example of a distributed system. Why not?
+
+Great. It's illegal. It's illegal. But it's a great example because every single node has that particular music, piece of music or movie,
+
+and every other node like you can download directly from that node and can share it directly to another node.
+
+You. You're starting to see how this is like.
+
+From a philosophical standpoint, a conceptual splinter is very different from our reality,
+
+which is very much a centralized system with a few exceptions to decentralized systems.
+
+This is a very important slide. Uh.
+
+Uh, this this is just, uh, everyone is thinking that blockchain is is cool.
+
+Okay, so. We've seen this.
+
+Thank you. Sir is good. What we're trying to do is to take a step back.
+
+After those preliminary concepts. So we have a preliminary definition of DLT.
+
+A previous definition of blockchain and understanding of how blockchain comes to be.
+
+You know, as a result of three very well three different disciplines coming together and the format or the.
+
+Yeah, the framework that we typically have to, uh, to structure our own reality and,
+
+and social reality that is typically a centralized, top down reality.
+
+I think about, you know, this is you and this is me, you know, and then this is me.
+
+This is another lecture. And then unfortunately, we have somebody else, um, uh, above us.
+
+But you see, that's it. Pretty much it. So let's take a step back now and try to understand.
+
+We have a river gap in trust.
+
+We have a gap in trust for in the banking system.
+
+We have. Systems that are top down, centralized.
+
+Not very much. Not distributed. And, uh.
+
+And we have advanced. Advanced? We have.
+
+Very interesting concepts coming from different disciplines that can be combined together in order to discipline and regulate a shared database.
+
+A database is shared among notes. Stay with me.
+
+Let's now let's take a step back and try to understand a little bit of money.
+
+So what is money? As you can appreciate, money doesn't really have one monolithic definition.
+
+It's very much a social construct. Money doesn't really exist.
+
+Only exists because we confer value to it.
+
+Okay. So it's a base. Yet is a super important concept in society because without money, the concept of money,
+
+it will be really hard or very difficult to think about our society or how to reward people effort.
+
+Bottom line, how to exchange value. If there is nothing that we both agree as is valuable.
+
+All right. So for all time, this problem has always existed.
+
+Throughout time, the concept of money has pretty much evolved.
+
+So in the past we were trying to assign value to some things and to an object that has intrinsic value in itself.
+
+So think about a very rare shell or some type of metal.
+
+You know, those were pretty much, uh, money was was money or value.
+
+It encapsulated as a form of scarcity.
+
+There are many shells. There are many there are.
+
+There isn't much copper or whatever, bronze or silver or gold.
+
+Therefore, that scarcity means that there is only that automatically, as value is difficult to create.
+
+Yeah. So that is the advantage.
+
+Uh, what is a disadvantage of having an object that has intrinsic value, such as a Roman denarius or any other type of metal?
+
+Say that you want to come and buy. My my house with gold or with silver?
+
+And say that I am Jeff Bezos or whatever. So my home is actually worth $100 million.
+
+How do you arrive? So that's a lot of gold to carry, right?
+
+Gold and metals are heavy. And let's say they are not heavy.
+
+What's your vineyard? Can you think of any other problem in just showing up at my door?
+
+And my door with. With so much gold like you have?
+
+Yeah, yeah, yeah. Counting is not a.
+
+Yeah, counting is a problem. But think about it. Even if to make sure it's real.
+
+Yeah, it's making sure you guys this is all are all very very very good points.
+
+But you are missing a tiny, tiny detail.
+
+Yes. Why? You are counting it.
+
+There may be somebody coming with guns and say, hey, you know what I like that gold I think is mine.
+
+And you what? I know I'm counting it. I, I'm thinking about how to store it.
+
+Say no, don't worry, I'll sorry for you. Give it to me.
+
+So there are two main problems with, uh, intrinsic value in this case, you know,
+
+this form of of money, number one, is, is incredibly impractical for large purchases.
+
+And number two, because it's heavy or it's difficult to store.
+
+And number two, protection of that particular asset is incredibly cumbersome, is very difficult.
+
+So it's difficult to use it as a very strong, uh, means of exchange.
+
+And that's why we came up. We came up with another invention for our time.
+
+So we left the intrinsic value.
+
+Gold and silver and worn out in the past. And we invented what is.
+
+Came to the paper money. Right?
+
+So what is paper money? What is paper money?
+
+So paper money replaces an expensive instrument for commerce with a less costly, while equally convenient.
+
+What is paper money, guys? What is this? Do I have any money?
+
+£20. Wow. So what is this money?
+
+Huh? Think of banknotes as if banknotes is a is a is a fancy way of.
+
+Why call banker knows. Okay, but what is paper money effectively what is is written here and what it is written here.
+
+Have you ever read what is written here? Bank of England and beneath.
+
+If you are able to read this, I promise to pay the bearer the man, the sum of £20.
+
+Really? Yes. This is paper money.
+
+Now question for you guys. If I go to Bank of England this is issued by Bank of England.
+
+I know that it is like the Queen here, the late Queen and, uh, some chap here.
+
+But anyway, so £20 should go to the Bank of England.
+
+You walk into Bank of England, you give them £20 note.
+
+What do they give you? An exchange? Huh?
+
+Pretty funny. £20. This is why it's called paper money.
+
+They print the paper. And those are notes of future payments.
+
+But obviously because at the beginning they were exchangeable to intrinsic value stuff like gold and silver.
+
+But now over time, they fall. You know what? You know, it will be even more convenient if we just create paper money.
+
+And if you come to the Bank of England to do, you know, instead of giving you a little piece of gold,
+
+a little piece of silver which is scarce, there is only so much you can issue.
+
+We want to issue indefinitely. And that's how you ended up with the $100 billion Zimbabwean dollar.
+
+And because people start to think that, you know, that particular currency will not of.
+
+But it is more convenient to buy with this father than with the with gold of one, right?
+
+And there is only one problem with the normal one with paper money that they could be.
+
+They need to be r to replicate. They need to be very difficult to, uh, fake.
+
+Otherwise I can just go to a good printer and ask, can I please have this one printer?
+
+And there are a number of ways in which they do that.
+
+So they I don't know if you have ever noticed there are a bunch of numbers on um, um, bank notes.
+
+Right. So this one and then there are a bunch of other complex patterns.
+
+So complicated design. And that's why you see sometimes people that do not really trust you because you clearly, uh, you know,
+
+you have the face of somebody who, with the use of fake money, do like this or like something like this.
+
+Is it because I think it's I think it is true anyway.
+
+So of course you need to come up with a, uh, with a way of numbering one bank notes and creating alphanumeric number numbering of one not.
+
+Uh. So on the left and side here you have the traditional economics definition of money.
+
+So what do you have that in the traditional economics definition?
+
+Money. Money is mostly doing three things.
+
+Number one needs to be a means of payment, as we have just said.
+
+And to be honest, paper money is very convenient.
+
+It's much more convenient than gold or, uh, or silver.
+
+You need this to be a store of value. Here, paper money is not as good as gold and silver because you know the real.
+
+What you could buy with these 20 years ago is not what you can buy with these today.
+
+And number three is unit of account. So when you are going into a store unit, that particular price need to be quoted in one.
+
+Nobody quotes in uh gold uh ounce you know, at a supermarket.
+
+Okay. Now, along with the traditional way of, uh, looking money.
+
+Uh. That we I like.
+
+I always like to mention this fun fact to my students, because it will come very handy when it will,
+
+when we will start thinking about fees and transaction fees on Ethereum or the Bitcoin blockchain.
+
+So what what do you what does constitute to money really in the UK?
+
+Yes, of course is the means of payment sort of unit of account.
+
+Fine. The British pound is all of that. But why do you actually need the GBP when you are in the UK instead of U.S. dollars?
+
+U.S. dollars are also very good means of payments or value into accounts.
+
+But why? Sorry.
+
+Yes is accepted because who determines whether or not something is accepted?
+
+The government, huh? Okay, so who actually decides the currency in a country?
+
+The government. And guess what? How come?
+
+How is the government able to enforce? That particular currency on citizens.
+
+Yeah, you can have a law say that you must use GBP, but people may ignore that.
+
+Who is the number one actor economic actor in the economy?
+
+Well, one of the main actors anyway. You.
+
+Know the biggest? What is one of the largest employers in any in any single country like government.
+
+And how is the government paying their employees using the currency that that they choose?
+
+And I'll go on a second. If you're a private if you are, if you work for a private company.
+
+What do you what do you have to do if you are into preneur? If you are, if you're working in a company.
+
+You have to take a loan or something. Of course.
+
+Yeah. You can take a loan. And the only way you can take a loan is to use the local currency, for sure.
+
+But before that, when you receive your your salary.
+
+I know, I know, it's painful.
+
+And I know most of you don't want to look at it, but when you and believe me, it will become really painful in a few years.
+
+When you receive your payment, your salary. There is typically a big fat line on top of the your net salary, which is called, you know, tax.
+
+And you will see how a bunch of, you know, a percentage that could be ten, 20, 30, 40, 50% of your salary is a part of their salaries.
+
+Deduct to this tax. And guess who enforces the law of tax?
+
+I mean, who who gets the tax. The government hand.
+
+Who decides which currencies use. For paying tax.
+
+The UK government says that you know what, you can pay me tax that you own me in.
+
+In USD you have to pay tax in GBP.
+
+That's it. So you see, one thing is that.
+
+Theoretical economics, uh, theory, uh, sort of side of it.
+
+But in reality, as you can see, is because is the only way.
+
+What is money constitute money often is what it is good for the government to be paid for tax purposes.
+
+Okay. Obviously we with electric money we have a whole bunch of new type of money.
+
+But I mean online money, offline money and amenity. And one we will uh, we will uh, uh, discuss that in, uh, in, uh, in detail later.
+
+So money is, uh, I really would like to try and get to here, guys.
+
+So ten slides. Come on, we can do it. Can I can I borrow five more minutes to go time today?
+
+Why? What? It was, uh, what was that is like.
+
+Yes. But. No. Well, yes, but only for today. Only for today, I promise.
+
+So, uh, as you, as we have seen, ledger distributed ledger technology, this is an actual original ledger.
+
+This is a ledger. It's just a book.
+
+Or like, uh, you know, uh, uh, notebook where you just put down every single transaction that happened within a certain system or certain market.
+
+Okay. So those are entries in a database in a written format.
+
+Who? Who will look after today to our ledgers.
+
+Banks. Banks are pretty much. If you want to know your own ledger, you just open your banking up, you scroll and you pretty much unless you have like,
+
+you know, I know some of you have very complicated structures with offshore identities.
+
+And one or so you have like 27 different bank accounts, but most of you probably will have whatever.
+
+Yeah. So whatever HSBC or whatever it is.
+
+So, uh, your own ledger, your the, the, the, uh, sum of all your transactions is probably recorded by a financial institution.
+
+And the central bank provides the means. So the cash to the bank know through the centralized system that we have discussed here.
+
+So central banks provides cash to commercial banks.
+
+Commercial banks, uh, provides a loan, extends loan to you and also maintains your own ledger for you.
+
+And that's how the government can also look into your transactions.
+
+Right. Because you have, uh. Let me just double check if there is a lecture after this, because otherwise we will have to.
+
+And anyway. Hi.
+
+Sorry. Are you in this class? Later? I'm not sure you want.
+
+Sorry you didn't get to pick 151. Introduction one one.
+
+This is energy 65. Because otherwise, sometimes they kick.
+
+They kick us out. Sorry. So. So we need to we need to find a way for all the ledgers to be reconciled.
+
+And that's what banks are for. And this is of the same exact set up before.
+
+Not just for me and you, but for the entire economy. So we have the industry.
+
+We have, you know, banks, we have a construction company over here.
+
+We have the central government, we have a supply chain provider.
+
+So every single company here,
+
+they maintain their own ledgers and they have their own ledgers maintained by the banks that obviously exchange information.
+
+So I pay these I pay that I am being paid by A and B and I pay B and C, correct.
+
+So the idea for believe it or not, if we use if we will only use distributed ledger technology which is not blockchain okay.
+
+Those are different things we know. But we could potentially have every one on one single ledger with different level of visibility and whatnot.
+
+So why not overcome all everything public and whatnot? Now back to KYC and AML that you mentioned earlier.
+
+Uh. We know that banks perform large ledger, maintaining role on behalf of their clients.
+
+So what do they do? They keep our records secure. Supposedly, they create bank money for lending, and they execute transactions and investment orders.
+
+But what do they really do? And that's what you mentioned earlier.
+
+So they do KYC and AML. So what is KYC and AML.
+
+So those are two pieces of regulation. That's all the force banks to do a certain set of checks when you want to access the financial system.
+
+So KYC is. Known your customer.
+
+Okay, so what do they need to know about you? They need to know.
+
+And this is something that you all have probably done in order to if you wanted to set up a bank account here in the UK.
+
+You walk into a bank and say, I would like to open a bank account.
+
+And they are like, no, so fast, hold your horses while you do.
+
+We need number one, your ID, number two, uh, proof of address.
+
+I just arrived last week. Oh, no. Then I cannot open the bank account.
+
+But I need to. I need the bank account in order to move the money in order to pay for the deposit, in order to get the rent,
+
+a rent a rented apartment, in order to have the proof of address and all that nonsense.
+
+Right. So you need ID, a proof of address, and then they also need to, uh, make sure that you are not a dangerous criminal.
+
+So they need to do anti-money laundering, uh, checks on you.
+
+So you need to they need to make sure that you are not from a certain, uh, uh, certain country.
+
+Don't worry. Go ahead. Sure, sure, sure. As I mentioned, we are time, so.
+
+Don't know. Don't know what you got. So just take five, ten minutes and then we will finish tomorrow.
+
+Uh, let me just double check that there is no no one else coming, okay?
+
+No. Good. Don't worry guys.
+
+Well, who has another class now? Oh, okay.
+
+So. Okay. That's fine. So we'll, uh, we'll wrap up here. Now, we covered around 20 stories anyway.
+
+So half of the of the class, we'll, we'll finish uh, next week.
+
+Okay. And good to know. So you are always every week.
+
+Uh, set uh, five. Right. I'll make sure you have plenty of time to come in.
+
+So I'll see you next week. Next Tuesday you come and I'll make sure that we have great fun with cryptography, particularly next week.
+
+Thank you guys. You. Know I.
+

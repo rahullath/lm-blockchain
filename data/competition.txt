@@ -1,0 +1,77 @@
+Rough document to see what competitor data to fetch and analyze wrt - 
+
+1. Ripple (the Company) – Enterprise Payments Software (RippleNet + ODL)
+Ripple sells software and services to banks and payment providers.
+Main Competitors:
+
+SWIFT (gpi and blockchain/CBDC initiatives): The dominant incumbent. Handles most global messaging. SWIFT gpi offers same-day settlement for many corridors. SWIFT is also experimenting with CBDC connectors and blockchain bridges.
+Wise (TransferWise), Payoneer, Airwallex, and other modern fintechs: Focus on low-cost B2B and remittances.
+Stablecoin providers (Circle/USDC, Tether/USDT, Ripple’s own RLUSD): Offer direct stablecoin rails that reduce the need for a volatile bridge asset like XRP.
+Bank-owned solutions: JPMorgan (Kinexys / JPM Coin / Onyx), Citi, etc.
+
+2. XRPL (XRP Ledger) – The Public Blockchain / Settlement Layer
+XRPL competes as a fast, low-cost public ledger for payments, tokenization (RWAs), and built-in DEX/AMM.
+Main Competitors:
+
+Stellar (XLM): Closest direct rival. Founded by ex-Ripple co-founder Jed McCaleb. Similar architecture (fast, cheap, asset issuance). Stronger in retail remittances, NGOs, and some CBDC pilots. Often seen as more decentralized.
+Solana: High throughput, growing stablecoin and RWA activity. Competes on speed and DeFi/tokenization features.
+Ethereum (and L2s): Dominant for smart contracts, tokenization, and DeFi. XRPL is faster/cheaper for simple payments but lags in full programmability (though it’s adding EVM sidechain features).
+Other enterprise-friendly chains: Hedera, Algorand, Polygon, Avalanche — for institutional tokenization and payments.
+Permissioned/private chains: JPMorgan Onyx, R3 Corda, Hyperledger Fabric.
+
+3. XRP (the Token) – Bridge Currency & Native Asset
+XRP is used for liquidity bridging (ODL), fees, and DEX liquidity.
+Main Competitors:
+
+Stablecoins (USDC, USDT, RLUSD, PYUSD, etc.): Increasingly used for cross-border settlement. Many see stablecoins as superior to XRP because they remove volatility.
+Other bridge/liquidity assets: Stellar’s XLM, Solana’s SOL (for its ecosystem), or even centralized solutions.
+CBDCs (wholesale and retail pilots): Many central banks are building direct interoperability, which could reduce the need for private bridge tokens like XRP.
+
+Summary Table (for your report)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+CategoryStrongest CompetitorsKey Differentiator vs Ripple/XRPL/XRPThreat Level (2026)Cross-border PaymentsSWIFT gpi, Stablecoins (USDC/USDT), StellarScale & trust (SWIFT), no volatility (stablecoins)HighBlockchain LayerStellar, Solana, Ethereum + L2sMore DeFi/programmability or perceived decentralizationMedium-HighTokenization / RWAsSecuritize, Ondo, Centrifuge, EthereumStronger smart contracts & institutional pipelinesGrowingInstitutional SettlementJPM Coin / Kinexys, CBDC networksBank balance sheet backing & regulatory comfortHighRetail / RemittancesStellar, Wise, stablecoin railsLower fees & better emerging market focusMedium
+Key Takeaways for Your Critique
+
+XRPL is technically strong (speed + cost) but competes in a crowded field where institutions prefer familiar rails (SWIFT) or stable solutions (stablecoins + CBDCs).
+XRP faces the biggest value-capture challenge: stablecoins often do the job without the price volatility.
+Ripple (company) has real enterprise traction (>300 institutions) but many use only the software, not XRP.

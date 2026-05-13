@@ -1,0 +1,2557 @@
+[Auto-generated transcript. Edits may have been applied for clarity.]
+Um. Um. I can go.
+
+There. Is.
+
+So much to. Go on in.
+
+Yeah. And I feel like, you know.
+
+You do. What did you go to?
+
+I don't know. Yeah. I was waiting for him.
+
+You get your coat. Guys, get your coat.
+
+For those of you who arrive late. Then we are ready to go.
+
+But sometimes, you know, sometimes, you know, you can do.
+
+This because you really.
+
+Want to go? Yeah.
+
+Yeah yeah. Yeah.
+
+Yeah. I mean, let us do.
+
+It. You.
+
+Ready? All right, guys.
+
+So I think. I know you.
+
+I know you. I know you want more.
+
+I know that seven weeks were not enough.
+
+For a total amount of over around 2020 two hours with me and still not enough for you.
+
+So we are pushing pushing towards a 20, 25 and 30 hours, uh, of, of blockchain, uh, on our journey through blockchain and, uh.
+
+It's, uh. You will be delighted to know that this is the basically the last full lecture that you will have, because next week I will be the one.
+
+Hearing from. You know the problem next week will be you will still be here listening.
+
+No, not from me. We. You were hearing, uh, the experiences of, uh, our speakers.
+
+We have three. Well, we have, uh, actually five guest guest speakers next week.
+
+Again, please make sure to attend. We, uh, we have, uh.
+
+My co-author, a good friend, which is a capital market manager from Google, coming over to talk to you and bringing you the expertise, um,
+
+and telling you what they are doing within Google,
+
+or at least what he can share publicly that they are doing at Google in terms of uh, uh, digital assets.
+
+Um, then we also going to have, uh, uh, chainlink churning will come here.
+
+The, uh, the, the, the community manager for chilling from the UK and uh, senior uh engineer coming as well.
+
+And finally. Our beloved startup that then abandoned us along the way to pursue better things with the FCA.
+
+But don't worry, we'll pressure them next week and say, hey, where is, uh, what are the goodies for the students?
+
+And they are still waiting for your for your, uh, for for the promises that you have not delivered upon.
+
+So we'll we'll hold them accountable. Do not worry about that.
+
+Uh, okay. So that is going to be next week. The following week is the time for me to hear from you.
+
+So that just make sure that your group assignment is all done.
+
+That is submitted in time. I share with you an announcement earlier.
+
+Saying exactly what you have to do in order, in order for me to be able to mark your work.
+
+If your group is not on canvas, and in order to be added on canvas, you have to send an email to.
+
+Two student and the office as per my announcement.
+
+Um, otherwise you will get zero. So after you, you know, you have the choice.
+
+Sending an email or get zero. Do not you know me?
+
+If I receive an email, say, oh, this is my this is our group, uh,
+
+is going directly straight in the middle because you know exactly what you have to do.
+
+So I'm. No, I'm not going to even reply to you. Make sure your group is reflected on canvas.
+
+Uh, make sure you are here in two weeks to present your work.
+
+And finally. Make sure you deliver a decent presentation.
+
+Because remember, part of your grade is a presentation. Is the the assignment that you do okay.
+
+And it's very important for you to know that the presentation is very important because in life in general,
+
+particularly the type of jobs that you will be applying for, are very much focused and concentrated on presentation skills and communication skills.
+
+And again, the univer, the university is a place where you're supposed to train for that.
+
+Okay. So it will be easy for me to just uh, uh, say, okay, guys, just send me the group assignment.
+
+Don't worry if I do that. I will.
+
+I will be making a disservice to you in terms of your education.
+
+So you want we want you to step out of your comfort zone.
+
+I know stalking talking in front of an audience is not exactly always making you feel comfortable, but that's why this is a safe environment.
+
+Nothing bad is going to happen and you will not get fired if your presentation is not great,
+
+but you will get fired if your presentation is really bad in a work setting.
+
+So better to practice when this while the stakes are low, and make sure that one year know the stakes are high, you are fully prepared.
+
+Okay, good. Questions about anything that we all are doing.
+
+We will have a break. A much deserved break for a month.
+
+Weirdly enough, the timetable allows you to take three, 3 or 4 weeks off.
+
+And then we are all back for our final, uh, concluding lecture.
+
+There will be no new material presented. It's just going to be a revision of, uh, and consolidation of what we have done.
+
+All good. All clear. Nothing. No surprises so far.
+
+We have follow the schedule to the tee. So, uh, I believe that we have done really well.
+
+Good. So, what are we looking at today?
+
+Another, uh, and one technical topic which is going to be blockchain interoperability and privacy, which is very important.
+
+Uh, because privacy came, uh, over and over again.
+
+And, but before that, that technical aspect is sandwiched between to much less technical aspect,
+
+because I guess when it comes to technical expertise, the technical side I have bombarding you enough.
+
+So I, I will also cover something much less, uh, um, heavy in terms of content,
+
+which is more broadly talking about a little bit about the metaverse or Web3.
+
+Although the metaverse, you will see probably we will not be talking about metaverse for much longer.
+
+Uh, and then finally NFTs.
+
+And you will see I'm not a big proponent or a big obviously that buying of these are very important.
+
+Uh, not from not from a bubble. Also from a bubble standpoint or from a hype, uh, IPO, um, a non IPO standpoint,
+
+but more importantly because of what they represent and they allow us to pinpoint exactly what is special about this space in the first place.
+
+Creation of assets by uh, based on blockchain.
+
+Good. So first and foremost um, present some definition.
+
+So what what do we mean by metaverse?
+
+Metaverse is, at least in its original configuration, was meant to show, was meant to represent the convergence of the physical and digital lives.
+
+This was mostly happening on the back of Covid.
+
+There was also a big push into digital worlds.
+
+So 2019, 2020, the idea is to facilitate accessibility to goods, services and experiences online.
+
+You could experience virtually no virtual event.
+
+Actually everything virtually.
+
+Okay, so from classrooms to buying digital items, uh, buying digital sneakers, whatever it is, you can do it, uh, uh, in, uh, online.
+
+The difference, though, is that because those things have been around for a long time, you know, think about all the gaming.
+
+And one of the difference is that with the metaverse, they kind of come together on the one single environment instead.
+
+In the past, you clearly have one environment when you when you go and take lectures and other environment where you go and game,
+
+uh, play different video games and other environment to do A, B and C and one.
+
+So the metaverse here and to create that unified environment where you just you can you can obviously work,
+
+play and transact and socialize, but you basically create your own identity by.
+
+Um. There were a lot of speculation about the metaverse is going to change the world.
+
+Everyone is going to be on the metaverse and blah, blah, blah.
+
+Gartner research predicted that by this year, 25% of people will spend one hour a day in the metaverse.
+
+How many of you have spent one minute on the metaverse? Yeah, exactly.
+
+Much less one hour per day. So that was clearly wrong.
+
+Okay. Uh, and also, 30% of the organization in the world will have product services ready for the metaverse.
+
+Uh, again. Wrong. And that just that never materialized.
+
+One thing which is true, though, is that we have seen the rise of monthly, uh, active uh, addresses in terms of the crypto.
+
+So crypto. It is growing. And we'll see how the when and how metaverse and crypto, uh, overlap.
+
+But one. One thing is for sure, if you look at the trajectory of, uh, the growth for internet users in the 90s, during the 90s,
+
+and then from the early 2000 onward, is very similar to the trajectory of active crypto addresses from 2018 onward.
+
+So who knows, perhaps. The crypto, we will have over 1 billion crypto users.
+
+By 2031. If the trajectory continues to mimic the one that it was used.
+
+Adopt by people adopting the internet.
+
+And it goes without saying that while back in the 90s,
+
+the where the number of devices available was much lower compared to the number of devices that we have today.
+
+Basically this, uh, possibly we will see even a faster, uh, increase in users.
+
+So we do have a lot of users online which are crypto enabled.
+
+Why do you think this is important, guys? How does the metaverse relates to crypto addresses?
+
+How does your digital life is eventually favored or supported or may not be supportive?
+
+You tell me why the increase in putting crypto addresses, not in crypto stuff.
+
+And that is. Normalization of like the digital world essentially.
+
+Memoization okay. That's a good that's a good start. Absolutely. But specifically what does it mean?
+
+I mean what do you do when you when you walk, when you go around on campus or when you go or we'll go out with your friends over the weekend.
+
+One on what do you typically do? Transactions exact.
+
+So you buy a beer, you buy a pizza, you buy, you shop, you do other things, even get a coffee.
+
+Are all under. The old power by the possibility of you being able to spend transactions.
+
+So to spend money and do transactions. Very good.
+
+So what else? In this case, transactions is one hour.
+
+How are transactions translated into the metaverse and into the internet?
+
+I'll come. Crypto. Crypto here is helpful. Because it's digital, exactly like you can do transactions offline.
+
+Crypto wallets allow you to do. Transactions online very easily, very cheaply and direct.
+
+No KYC, no external bank. You just go on the download MetaMask, create your wallet, put some money in.
+
+You go around the metaverse and you can spend. Okay.
+
+Good. So that's why we with this new layer, we are starting to talk about web.
+
+What? Well, we started to talk about Web3. So what is Web3 and how the Web3, uh, is different from the web two.
+
+What about web one? So Web2 is the famous shift from desktop.
+
+So from this one, from this one over here to this one over here.
+
+Right. So this is we have a device, a switch from mobile and desktop to something that is.
+
+Above the hardware and we have sold the FIR.
+
+The very first part of the web two is moving from.
+
+Desktop to mobile. And then once we have the mobile and desktop, we went from physical devices into cloud devices, right.
+
+So we move from desktop or mobile to cloud storage.
+
+Everything now is connected to the internet. Our data are always there.
+
+So if I lose my phone, not a problem. I have the backup in the cloud.
+
+If there is a hack. People can actually access my data.
+
+And there have been a lot of leaks in terms of, you know,
+
+people that have been even like olive oil stars getting act and their own personal data being released and whatnot.
+
+So there is a tradeoff over there, the convenience of not having to look after your data,
+
+but also the risk of giving the keys to your data to, well, yourself in this case, but also having a copy duplicated on a service.
+
+And finally, we have, because of the way in which the Web3 structure, we also created an ecosystem of.
+
+Apps. Nowadays, if you think about it.
+
+Do you use any app which is not available on the Apple Store?
+
+Or the Google Play Store. No.
+
+Would you be able to use it easily?
+
+An app which is not available on the Apple Store or the Google Play?
+
+Probably not. You see. So those become incredibly centralizing forces.
+
+Those are effectively, uh, platforms that can eventually limit your access to global.
+
+So a global user base. And that's.
+
+That's why there is a big conversation about who censored those.
+
+Who. How can you be, uh, how can you be the platform from the top of the polls?
+
+Um, that poll, uh, uh, store and the Google Play and whatnot.
+
+Web three is completely a shift. Exactly like the financial system is a centralize.
+
+The web two is centralized. Financial system is centralized through banking and financial institutions that are
+
+fully regulated and basically decide whether or not you have access to your money.
+
+Web two is deciding whether or not you have access to information and your data.
+
+What, uh, crypto wants to disrupt financial systems, traditional financial systems.
+
+By doing what? By decentralizing the way in which you can.
+
+Pay and receive payments, among others.
+
+At the beginning. Bitcoin. Um. But all the while the one three is shifting to decentralized, more local,
+
+targeted online communities where more monetisation literally happens at the lower level.
+
+So eventually you will start seeing that from an ecosystem of apps that are managed by centralized authorities.
+
+You end up in a Web3 whereby those apps are decentralized and, uh, crypto empowered,
+
+which means that they can be much more easily monetized by those who provide the vast
+
+majority of the content and who is today providing the vast majority of the content.
+
+Users. Users think of our platform like, uh, LinkedIn, uh, Instagram.
+
+Tock. Those are probably the among the most visited websites or apps use at UPS in the world.
+
+Also arguably one of the more valuable.
+
+And guess what? There are all. Using that, producing very little content.
+
+Most of the content on YouTube. Most of the content come from users.
+
+I'll have a do they have any say in how they monetize the their content?
+
+Yes or no? Well, what do you mean, yes? So you are a YouTuber?
+
+Um. YouTube. Tell me, what do you want from me?
+
+And I swear to God I didn't give up it. And who?
+
+Who writes the guidelines? Exactly.
+
+So who? This all sets the rules. Not the content creators.
+
+Content creators have very, very little power. Against large platforms.
+
+The what three is. This is actually the contrary. The web three is you are the owner of your content.
+
+You are the person who is able to monetize your content.
+
+Simple. Very good. And this is an evolution.
+
+A natural evolution from the web, one from the 90s.
+
+You're basically just a consumer. You consume information.
+
+That are all created by someone else. You know, what do we have?
+
+You are a product because you are, um.
+
+Every time you access, uh, you access anything, which is, uh.
+
+Come on in. You access a service which is free.
+
+The product is you. So meaning that you are the one creating value for the platform.
+
+That's why you don't pay. Right? And finally, Web3 is you are part of that particular brand.
+
+As I mentioned, you are. You are the content creator.
+
+You are the content owner. Your content is not owned by anyone else but you.
+
+Good. And. Therefore.
+
+We, uh, we arrived to a point whereby web one was about democratizing information.
+
+Web two was about democratizing publishing.
+
+You see. So the one one what gave us website that we can go and access information from the BBC website.
+
+You go on the BBC website. Everything is written by them.
+
+We just consume. Uh, one two. We have potential to.
+
+Right? So we interact, we publish, we comment, we post.
+
+And that is a web two. So we then we're going to be publishing or posting or sharing information.
+
+And finally we end up in a web three territory where there is something which is completely different.
+
+Which is ownership. You own whatever you create and you can monetize it because you have an economic layer.
+
+What is the economic layer that allows you to monetize crypto or blockchain?
+
+That. Without the financial layer, you will not be able to effectively own your content because your content will only be under a big a bigger,
+
+a larger umbrella or a platform. Why?
+
+So would you guys. Feel more comfortable in work one, two and three.
+
+Dynamite. It's a dilemma. Yes. You tell me. That's why I'm asking.
+
+Come on. What do you think? So I think that victory has issued with clear victory.
+
+Because I think it's. Yes. But I have to say that it's not you.
+
+You don't own anything in victory. But you have to. You also have a problem with privacy, right?
+
+I see. Everything's going to be okay. Yeah.
+
+The issue with content like what's, you know, like.
+
+But but there are, there are countless of content that, that are not very appropriate that circulate on about what to do.
+
+So a lot of a lot of fake, almost fake videos, a lot of fake pictures.
+
+But you can pinpoint in cyber cybersecurity is that if there's something wrong, they can actually,
+
+you know, so you get your what you're saying is you can have someone accountable for it.
+
+There's a there's a plot if you can report to how many how many social media manager has been incarcerated so far.
+
+Because they were not very, very well because they were not able to take down promptly a video about child rape or whatever,
+
+or like some other disgusting things that may happen, like how many?
+
+Not many. You cannot really mention not even one.
+
+That's the point. So there is. It's true that you can call someone accountable because and it's true that nobody end up in jail.
+
+But it's also true that there are a lot of those platforms are being.
+
+Fine. Huge. Hugely.
+
+And while typically happens, is that because those platform makes so much money for them, it's just easier to pay the fines than to police.
+
+Will they actually do it? That's why they spend so much money to pay fines from the EU, from the US.
+
+They're not benevolent platforms. They're money machines.
+
+I is nothing wrong being a monument.
+
+But the problem is when it becomes when those big platforms pretend or try to sell to us that they are the good guys.
+
+That is something that you should not take for granted. Okay, good.
+
+Uh, in Web3 you don't have this problem. But you do have, um, other problems.
+
+If you don't have anybody being able to surveil police content.
+
+Then anything can go.
+
+And that can become problematic very quickly because not because 99% of the people out there will be absolutely comfortable here.
+
+But the 1% that is not benevolent is actually, uh.
+
+Is incredibly problematic because for whatever reason,
+
+they have extreme content that would be would look distasteful or outlaw outright illegal to most of us.
+
+They can not be as easily persecuted or policed.
+
+So it's a trade off. It's a trade off. It's a trade off. Just giving you some example, focusing on uh.
+
+Um, focusing on web two and Web3.
+
+So what do we have here? We have differences in terms of organizational structure.
+
+This is the most profound difference because web2 they are essentially own decisions are based on adding share value shareholder value as I mentioned.
+
+Money is what matters most. They are mostly driven by money, as it should be.
+
+But again. The fact that he should be that way doesn't mean that he's a good way of doing things.
+
+So it's the only way of doing things. Uh,
+
+versus a lot of decentralized communities that that do not have this problem because they are much more participated and they try to reach consensus,
+
+uh, around the different members of the communities rather rather than the community,
+
+rather than imposing a terms or condition condition that is probably decided by some, uh,
+
+obscure lawyers in Silicon Valley that may or may not have our best interests about,
+
+uh, talked that I saw which again, is centralized into typically what is the data storage model in Web2 cloud.
+
+While here we have decentralized data storage. What is it? You will see we have something different.
+
+Exactly like we have the, uh, you know, market makers in financial systems.
+
+And then we have automated market making in DeFi. They are decentralizing even the data storage.
+
+Uh, element. Platform format is similar.
+
+Payment structure is very different.
+
+We have crypto on the one hand, the traditional payment systems on the other.
+
+Then we have different user is user interaction and different commercial premises.
+
+What is important here to notice is that well number one is the identity.
+
+So while in those web two platforms, those are.
+
+But. There is no way which you can use.
+
+Your whatever armour for one game and use it in another game, right?
+
+Because those are two different games. So you have a new platform avatar for every single one that you have, you have.
+
+We have one profile for Google, one profile for YouTube, or one of you.
+
+Sometimes you can merge those just because they are part of the same company, like Google, like alphabet with YouTube, Google and whatnot.
+
+But in terms of web three, there are all sorts of software, and you can anonymously,
+
+you can just bring in your own avatar whatever you want, because where is the where does it?
+
+Where does the other the leads? On the chain.
+
+He limited and you can access it via your digital.
+
+So is yours. Is your video your digital wallet.
+
+You take your digital wallet, whatever you want. And so as long as both are compatible, they will allow you to bridge that.
+
+Okeydokey. So we are. And finally, in terms of the commercial, uh, for commercial, uh, standpoint, let's look at, let's look at the revenues.
+
+How are the revenues split. And then I'll show you something that will certainly shock you.
+
+So, uh, of course you can imagine that most web two contents is just, you know, they are optimizing for,
+
+uh, maximizing their own revenues, and therefore they will try as much as possible to squeeze.
+
+There's more men, there's more guy. Uh, while in the Web3 is all about the creators, so you get paid the vast majority.
+
+So now, guys, do you have an idea how much money does, uh, Uber charges the Uber drivers?
+
+The. Well. Yes.
+
+So you you you jump on the Uber. The the ride is £10.
+
+How much of that £10 goes to the foot of the driver.
+
+How much of the £10 goes to Uber versus 2040?
+
+I know it's like more than. Yeah, it's 100% like no more than 50%.
+
+Is Jesus 40? Right? Okay.
+
+46 in your opinion? Okay. How about a Spotify?
+
+Oh 381 okay.
+
+How about well, how about YouTube? 5050.
+
+No. Okay. Let's see. What do we have here? All right.
+
+So I think this is a very interesting. So.
+
+You understand? You understand why builders are complaining?
+
+Why the web three emerged. What does it mean by an Instagram?
+
+Like when you when you when you post on Instagram or Facebook, do you get paid like.
+
+I mean if you have some career how many how many how many users does Facebook and Instagram have?
+
+Over 1 billion. Yeah. How many of them actually make $1 a little bit?
+
+A subset which is almost minuscule. So we can basically say that 100% goes through that.
+
+This is the default.
+
+Then very, very, very few selected users, which amass millions and millions of followers, may eventually more than monetize the sum of their content.
+
+But that is a negotiation that they have directly with the platforms also.
+
+Let me ask you a question. How do Instagram, uh, people stand to monetize their audience on Instagram?
+
+I mean, it's nothing to do with this ad on the bottom.
+
+Yeah. They will not pay you. Yeah. Some spawn external sponsors.
+
+One of supporters, Patreon, said blah blah blah will help you as a content creator, but do not expect anything from Instagram, Facebook and one.
+
+And after all, they don't even have much money, right?
+
+They don't really have the money to support the creators. We are in a very poor, uh, YouTube's the same.
+
+You know, they need the 45%. They bite off you.
+
+And that is obviously before tax. So the creator get taxed 45% by YouTube, then get taxed by the taxman.
+
+And once the person who has created the thing have been basically have paid different authorities everything that he or she is being able to monetize.
+
+After a lot of work. Well, some of them after a lot of work, some others just off them taking a picture of their bath or something.
+
+After all that very hard work has been done. You still get a percentage, a fraction of it.
+
+Is that fair? Some of you may see Mae Mae Mae probably say yes is fair because after all,
+
+they were they were the one who created the platform with billions and billions of users.
+
+Without that platform, you will not be able to reach all those people.
+
+And that's fair enough. But yet.
+
+But yet. You still have.
+
+You still have and you still have inside your heart that voice that tells you, gosh, 45% is a lot.
+
+Or even one third. For, uh, the Apple Store listing.
+
+So if you are listing your offer, then pricing at $10, three up to $3, they go to Apple.
+
+Of course they were able to pay for a phone in your pocket.
+
+That is why you are already paying for well, even other like Spotify of up to a one third.
+
+Go to Spotify. Roblox one fourth goes to Roblox as well.
+
+So compare that to the crypto crowds.
+
+So you have transaction costs on Uniswap and Etherium in the less than 1%.
+
+OpenSea, which is a very famous, uh, one of the leading marketplace where you can buy and sell NFT is so very similar to top of those platforms.
+
+Well, you can you can question me and challenge me all medium or even Uniswap.
+
+You can compare Uniswap to, say, banks transaction fees that banks charge, which for sure will lock will be more expensive.
+
+But OpenSea is basically a marketplace. And charges you up to 2.5%.
+
+So do you use do you now, uh, start to appreciate the more the difference between web two and three?
+
+Because so far a lot of blah, blah, blah.
+
+A lot of. Yes. Nice. Nice. Uh. Um.
+
+Uh, kind of nice narratives, but give me the money.
+
+Right. How much money do I have to pay?
+
+If I sell my whatever my NFT on OpenSea compared, if I have to list it on Spotify or Art.
+
+Let's say that Spotify starts the art business, right?
+
+And there is also. Why do you think they are able to?
+
+Reduce compress fees by a factor of ten or more.
+
+Do they do? They do. These brands have a fancy, shiny offices in San Francisco, New York, London, Hong Kong, Singapore, Tokyo.
+
+No you don't. Do they have? Fancy boards.
+
+With, uh, you know, the casino, the governor of California, the former presidents of whatever the UK uh, there are the, uh, people like that.
+
+No. So they don't really have an, uh, a corporate apparatus that they have to pay for.
+
+So they are very lean and they are mostly focusing on a different type of paradigm, Web3.
+
+So this is more or less how the tech stack. Uh.
+
+Kind of stuck up with the fact that when you go, when you have like you have number one is appeared to be not was.
+
+Then you have a transaction. Million. Distributed ledger technology. Programmability.
+
+Some of them don't. Some of them don't. What is the programmability layer?
+
+Smart contracts. So on and so forth. Now with Smart Contract, you have an array of different things that you can do.
+
+You can do decentralized finance. You can program a smart contract and say, okay, I want to do something like Uniswap or you can do NFT.
+
+I can create my own collection, or you can do governance.
+
+You have governance governance tokens. Remember Dai and MakerDAO.
+
+Or there are more and more, uh,
+
+other examples that that you can go and check it out because we didn't really
+
+have the time to go into that nitty gritty because obviously for full time,
+
+full time constraints. But you already see that we can have a lot of things.
+
+We can create a lot of different, uh,
+
+services and products and then goes that goes up to agents and now more and more agents as well, interacting with it.
+
+And then you have your wallets. Other final customer.
+
+So this is how the tech stack is created.
+
+One thing that I was completely shocked and I was oblivious, and I have to say, I didn't know that was that.
+
+Oh, we may also be because was during Covid, but they Goldman Sachs did like a a very large survey where they were basically trying to understand.
+
+Uh, how and how people will how much time people would spend on different apps.
+
+And I was completely shocked to see that. Instagram is not there.
+
+Instagram is number. I was completely sure that was Instagram or YouTube.
+
+12345678. Instagram is number nine.
+
+Number one is Fortnite. Number two is Roblox.
+
+Do you guys see it? Have you ever played Fortnite or Roblox?
+
+No. In 2020.
+
+Was that Covid time? True. That's true. You're right.
+
+I'll have nothing else to do either.
+
+That's true. I'll have that. I have to say that.
+
+That is this is remarkably consistent because, you know, Minecraft.
+
+Minecraft is still very, very, very big. Roblox is very, very big.
+
+And particularly is also driven by kids, by children.
+
+So that's why YouTube kids has even more than YouTube.
+
+In fact, I mean, I don't have kids myself, but, uh, my sister has two kids and they don't they just do not sit at the table or eat their food.
+
+If there is not some, uh, uh, YouTube kids, uh, thing you're playing.
+
+And I'm like, come on. I mean, I when I was a kid, I like the food and not the videos, you know.
+
+And now those kids, they like the videos more than the food, even though the food is even better than when I was a kid.
+
+So. And another thing that another couple of things that I find it very interesting from,
+
+from these, uh, uh, survey, which is the reason why I keep, I keep it dead,
+
+despite now being a little bit dated five, six years ago is number one,
+
+is the percentage of responses the preferred social platform for product product discovery?
+
+Meaning is more likely that you will find products that you will buy for your your demographics on,
+
+say, Instagram than on Google or anywhere else, or even on the street.
+
+Which or a much less, well, newspaper.
+
+So who does? But who buys things because they have seen the ads on a newspaper?
+
+Nobody. But I don't know, like 20 years ago that was the best tool that you had.
+
+Nowadays it's all optics and even more so, uh, based within a certain context or social or environment.
+
+So not just some random scrolling on Instagram and whatnot, but, uh, within,
+
+within games, within, uh, platforms, within social platforms and so on and so forth.
+
+And in fact, the social aspect of gaming is what, um, emerges as the most important aspect.
+
+So video games helped me connect with others with similar interests,
+
+because now we live in a world whereby if we do not directly identify ourself with our own environment,
+
+we try and we tend to find where we tend to go online and try to find an environment in which I can fit in.
+
+It is super important again,
+
+because you need a financial layer to all those gains when the moment you have that decentralized crypto comes in perfect,
+
+fits in perfectly with the game shall be. Meet new people.
+
+Your games tell me. Stay in touch with my friends. It's easy to find the right community within online video games.
+
+I guess this is all pretty much still the case, even if it was five years ago.
+
+And finally, how how good do you think the following would be in terms of enjoyment?
+
+Well, what basically will make your experience as a gamer even better?
+
+The replies. Ability to choose your avatar, physical appearance, ability to jump from one game to the next without leaving a game.
+
+Aha! So those are all ability to buy outfits for your avatar to wear.
+
+I don't know who does that.
+
+The ability to buy real life products was in the game world, because I want the Jordans on my Spiderman or whatever it is, right?
+
+And again, I have no idea why people do that, but people do.
+
+And they're so based on this. What I've been trying to do so far is to try to build up in the the context, the bag,
+
+the background of what explain why the NFTs became a bubble and went up and then pop.
+
+Okay, so this is. Uh, just, uh, just to show you the, um, the increase in, uh, Web3 and gaming.
+
+So consumer spend around almost 70, 65 or also $68 billion on digital in-game purchases in 2022.
+
+And in 2022, 2023, we had 717 new web three games that were launched.
+
+Because we were not the only one who was seeing those trends and want to capitalize on those.
+
+So Web3 games generate more on chain transactions than DeFi at some point.
+
+So despite the fact that you figure for financial services, the first thing you think about about blockchain is Bitcoin financial service will.
+
+Think twice because games, they do attract a lot of transactions right now, and that is where the crypto metaverse platforms really exploded.
+
+So we have. So this is what happened between 2021 and 2023.
+
+So this is the market cap of different, uh uh uh, metaverse environment.
+
+With the sandbox and Decentraland being the biggest one, the largest one.
+
+And you can see that the volume of everything literally exploded.
+
+But in the same way which exploded, that's been then started to coming down.
+
+And in fact, this is where we are at today whereby, uh, they need to bring in like, uh, those are the major crypto metaverse platforms, market cap.
+
+But I mean, not exactly metaverse in the traditional sense.
+
+In fact, those three yes, this, the Sandbox, Axie Infinity and Decentraland, they, uh, affect the eight coin as well in the same in a certain way.
+
+They're all metaverse related tokens. But look at the look at the market cap for Decentraland and the sandbox.
+
+So today is just less than $200 million.
+
+In 2020. In 2022, at some point was $1 billion.
+
+So. So they went down. Down are currently down 80%.
+
+Now, having said. Having said that, we discuss.
+
+We already touch upon Fortnite, Minecraft and Roblox and whatnot.
+
+Are you really like these? Figure because this figure shows you something pretty awesome working for,
+
+which I believe makes us fits very well with what we were able to learn over the night over the previous weeks about.
+
+Blockchain system. So what do you see here? We have to access.
+
+Okay. We have. A.
+
+Very easy. Open. Close. Access.
+
+Okay. And the other one is high specs.
+
+Low specs. Well, doesn't mean I specs. Low specs. Very good quality of the rockets and the graphics.
+
+And therefore, what does it mean? As in if we are here.
+
+But the graphic is not that elaborated.
+
+Slightly cartoonish. But why do we why do we care about this little speck, or spend less of the quality of the others?
+
+The quality that the result of having a little speck is that the quality of the video graphics is less elaborated compared to I spent.
+
+Fine, but this is what you see. What is behind it?
+
+It's close to storage.
+
+Computational power that you need in order to access those low specs means that you need a very, very or a very crappy computer.
+
+You can run this on a very crappy smartphone.
+
+You can run this on a very crappy computer or smartphone.
+
+You cannot run the AI specs because you need more power.
+
+And guess what? Most of the. Open and low specs are exactly where the crypto, the metaverse, crowds sits.
+
+Why? Because in order for them to attract new users, they need to be low specs.
+
+Low specs means that you are more easily able to attract new users, while close wars, they tend to focus on quality.
+
+Because they know that their customers, they have already established a very strong customer base,
+
+and they will they and they are also very loyal and therefore they will be able to pay for your specs.
+
+Now, the way in which you access those digital versions, as has also developed over time, sometimes substantially.
+
+At the beginning, you only need it for what you needed was a laptop or a smartphone.
+
+But over time, if you really want to fully immerse yourself like this guy or see who is clearly not seeing where he's going,
+
+but he's smiling regardless, probably, you know, he's having some nice, uh, Miami Beach walk.
+
+Okay, uh, sooner or later, this guy will end up on the is smashing on the wall or something, but.
+
+Or on a door or a closed door.
+
+But the point is, if you want to experience the full thing you have, you may have dedicated handsets, those where may may be preferable.
+
+And those dedicated handset can can include, um, uh, the what you probably heard about the Meta Quest three.
+
+So this is the Meta Quest three. Or if you are really fancy, the Apple Vision Pro, which is um, which is a few thousand bucks.
+
+And, uh, while you're waiting for one.
+
+Talking about low specs and AI specs, huh?
+
+So if you're not, if you're not really budget constrained by you all, you know you are fintech students, so you shouldn't go for the real thing.
+
+Yeah. And I'm surprised that, you know, I see a lot of you wearing glasses.
+
+What are those things that you need to go for this? You need to go for the, uh, meta, the Ray-Ban method.
+
+Smart glasses. I think I had one of my students at once was wearing it.
+
+Uh huh. So yeah, which was a bit creepy anyway.
+
+But I mean, all these things are creepy because they come from a creepy Mark Zuckerberg and, like, you know, Apple or something.
+
+Come on. It's obvious. And in fact, meta is behind most of the library abandonment that made these, uh, partnership and, and, uh,
+
+Facebook also bought Oculus, the first to raise some money on Kickstarter and then was bought by meta.
+
+And guess what, guys? I what was the name of Nathan before becoming meta?
+
+Facebook. Why did Zuckerberg change the name from Facebook to Meta?
+
+To the metaverse because of the metaverse.
+
+Obviously, that was a huge gamble that is not really being paying that much so far.
+
+Oh. We'll see. Uh, I think I have it here.
+
+I mean, just a couple of slides, and then we can take a break. But before getting there.
+
+So you start understanding how we are literally building layers upon layers.
+
+And so that layer number one is what enables the entirety of those sectors.
+
+What do we have as a neighbor? Number one, a payment system, which why.
+
+Because the payments allow you to monetize your content. One of these is creation.
+
+So the financial incentive is it identity.
+
+You can verify that you are who you say you are. Private key.
+
+Security, privacy. Governance. You can be sure that that particular virtual sneakers are all yours and only yours.
+
+Then you pass on the infrastructure law spec I, spec IQ devices or C, you create devices that are device actually created just for the,
+
+for financing the, uh, quality or the experience that you have if you, uh, if you work on so you think about climbing,
+
+do whatever thing that you like, and you can do that with friends, without friends,
+
+then you actually have to come back to your apartment because you end up in the courtyard sometimes, uh, all the balcony and whatnot.
+
+And then finally. What you see.
+
+What you see is the virtual world Decentraland or whatever the, uh, whatever the open uh, for game or whatnot.
+
+Visual application content. So you typically only see these.
+
+But what you have come to realize, probably if you follow my module from week one,
+
+is that you need this one first, then you need this, then you need this.
+
+And finally you get this. So eight, nine and ten is what your colleagues that have not taken these modules see.
+
+But you also see one, two, three, four, five, six and seven.
+
+And by the way, you can work and build a career in one, two, three, four, five, six and seven.
+
+While most of your colleagues will only think about moving a career in eight, nine and ten because they don't see the rest.
+
+So that's why I want to show that to you. Okay.
+
+Uh, obviously you can also have, uh, what happens is once you have.
+
+Assets like my digital sneakers.
+
+Then I can use that digital sneaker as a collateral to get a loan.
+
+And that is made of metaphor becomes like find the Wi-Fi in metaverse.
+
+Oh, you I can I can use my NFT as a collateral to take out a loan.
+
+So you can basically combine financial products with virtual goods.
+
+We will show digital assets. So you see what?
+
+I'm going here. And of course, you will need oracles with chainlink.
+
+And you can use these DeFi apps that can be connected to them without having to create the new Uniswap.
+
+Inside of the sandbox. You just use the sandbox asset on Uniswap.
+
+Why? Because there is no problem of oh no. Uniswap is owned by Google and sandbox is owned by Microsoft.
+
+And they clash and they don't like each other and blah blah blah.
+
+Obviously we have a number of problems. Technology.
+
+Think about all those by the way.
+
+All those risk. They all became true and they were all coming from my skeptical heart.
+
+For once, I'm being skeptical and not the crypto bro.
+
+So you have technology problems with technology,
+
+and the technology is not just that he will that that guy will end up in the lake, but also that, you know, the the, uh.
+
+The everything from the image, from the scanning over retina,
+
+from every single sensible data that is all new, all around you that those devices kind of embed you with.
+
+So you kind of become one, right? Privacy regulations, scale, workforce.
+
+So on and so forth. And if you think about the one people, I guess you are the generation of the word, the uh, what's the word courage right now,
+
+if you see if you want to see something that is truly cringe,
+
+you should certainly go and check this with this video interview done by the FDA in February 2022.
+
+This is a university, a philosopher, a university professor at NYU.
+
+This is an Australian guy. Okay, this guy over here is an Australian guy.
+
+Uh, who? This is going for a virtual lunch.
+
+But they paid okay on the on the metaverse.
+
+So this guy walked in to set up an appointment with the AFP journalist in the metaverse,
+
+in a restaurant which is run like a normal restaurant that serves sushi, virtual sushi.
+
+And you have to pay for the virtual sushi. Now, what I found bizarre.
+
+And that's why I took I put it here because it cannot be real.
+
+And then there's also like, I don't know if you know, the the the free lunch series.
+
+So they do interviews over lunch and they publish the menu and they publish how much they pay in one whatnot.
+
+And they also publish, I remember, if I remember correctly,
+
+they like was like £1 was like a sentence of Nigeria or some sort of opportunity duty or one.
+
+And they go over these and it's so bizarre and so strange and definitely looking looking back to it after a few years, that is super cringe.
+
+I would, I would say probably right. And who the [INAUDIBLE] would take someone paying.
+
+But you know, to date, let's meet up, uh, in a sushi restaurant in the metaverse and pay for it, you know, and they're not even eating it.
+
+I mean, I'll I had an answer. People that are on diet, though, that will be very, very rewarding.
+
+So and I and I subscribed to those. One of those was like, okay, so though gaining weight,
+
+I would rather go for a lot for a lunch in which I don't gain weight, but I would rather not pay for it.
+
+To be honest with you, I shouldn't have it because you are.
+
+You can probably you can probably set up a Deliveroo in the metaverse,
+
+where you are just basically on the bike and delivering very, very good fake sushi to fake people using very fake avatars.
+
+And perhaps they're not even real. They are even the bots.
+
+So I just enabled. So it would be fantastic as it was.
+
+And people actually do end up not just people who I'll show you exactly who we are doing things properly here.
+
+Here you go. Decentraland. JP Morgan Sotheby's.
+
+Premium stuff, huh? Very creepy.
+
+Yes. Love it. So Apple Vision Pro review the best headset yet is just a glimpse of the future.
+
+And by the way, I think Apple will be at some point. I don't know if they already announced it, but they will probably shut it down.
+
+Yeah, shutting down the Apple Vision Pro because of lack of demand there.
+
+I'm like the lack of demand. Look at the price. I mean, the only thing that you all you are lacking is common sense.
+
+I don't see that in the pricing of the demand is not stupid, you know, like they're not going to.
+
+But if I, if I can get like a decent meta quest three for what, a one fifth of the price?
+
+Why would I go for your stupid provision pro.
+
+But anyway, point is, before then you can get a break.
+
+But this is how it's going, how I started. This is how it started.
+
+This is Mark Zuckerberg in 2000 2021 talking about cringe.
+
+Look at what he's wearing. I mean, even in the beginning the metaverse is able to be be cringe as well.
+
+So meet up in the this is from 2021.
+
+But the article is actually from last year. Meta plans to shift the spending away from the metaverse into more like wearables and micro.
+
+And then this is from two months ago mentalities of 1500 people in metaverse division.
+
+So it's not really working as intended for the good old Zuck.
+
+Not that that Zuck needs, uh, you know, needs to score extra, uh, home runs.
+
+I mean, I think he already he's already rich enough, but but yeah, I mean, seriously, look at this guy.
+
+When you take a break on Mark Zuckerberg, on how creators Mark Zuckerberg and all that far in their operational metaverse.
+
+Take a break. I.
+
+Have. I know, I know.
+
+I agree. Oh, you see that?
+
+She's just like, you know, like really anything but like you. Right.
+
+You guys. Are there people still outside?
+
+Yeah. How cold it. Is.
+
+Oh, God. This thing is harder than most.
+
+I'm starting. To think, you know.
+
+Come on. Are they. Still here?
+
+No. Yeah. You haven't seen anybody this morning.
+
+That was my whole life, isn't. It?
+
+Yes, exactly. What's your opinion?
+
+So. What's your opinion on?
+
+Like everything else in life. I mean, like I said, if you start by setting up a wallet, start by interacting with a metaverse.
+
+Start by saying with your own eyes whether or not his version is appealing.
+
+Then I mean, if you avoid it now, it's going to come in with any other means.
+
+Right. Is it? We actually have an entire section dedicated to.
+
+So NFTs and the metaverse. More specific.
+
+So more more on that. Your question is very fitting.
+
+But before that, we we need a little bit of a little bit of, uh, technical point,
+
+which is the last piece of the puzzle because honestly, we cover everything.
+
+Everything, uh, relevant has been covered in, uh, I think the basics have been covered so far.
+
+Okay. So what we are really doing today is just, uh, adding a little bit of, uh,
+
+the current conversation that is currently happening about blockchain interoperability and privacy.
+
+So, uh, what do we mean by blockchain interoperability?
+
+Well, we actually should, uh, exactly like the internet is, uh,
+
+not one single IP network by is a collection of interconnected, interconnected, uh, different systems.
+
+The, uh, blockchains as well.
+
+Uh, as I mentioned over and over again, is more like a universe, more like a solar system where you have planet Bitcoin,
+
+planet, Ethereum, planet, uh, avalanche, planet Solana, and they have their own currency on that particular planet.
+
+And then within planet Ethereum, what do you have exactly like on planet Earth?
+
+But you may have the gold as the main, uh uh uh, main, uh, currency.
+
+And then you have 190 different countries with 90 different currencies on Ethereum planets, helium.
+
+You do have ether. And on top of that, and then on top of it, you you have countless smart contracts.
+
+And it says my contract, you can recreate the same logics, the same smart contracts are just the sub ledgers of the main ledger, which is with you.
+
+Right. So we have two problems here.
+
+We are facing two problems. Number one is the communication between different planets.
+
+How do we communicate or move assets from planet Ethereum to planet Solana.
+
+And number two is how do we do cross-border within planet material.
+
+Right. So that's why we talk about interoperability and interoperability.
+
+Interoperability is within within Ethereum.
+
+How do we exchange the phone tokens on Ethereum.
+
+And second how do we bridge from one from if you are if I have a uh, if I have an asset and assets on Ethereum and you have an asset and Solana,
+
+I want that asset that you want my asset, how can we do, uh, trade between the two?
+
+And that means basically, uh, we already have seen how do we achieve interoperability with automated market makers?
+
+Why are automated market makers allowing, uh, allow interoperability?
+
+How does it work? If I have teeth and I want to get some die.
+
+What do I do? You know that you should know that you should a letter.
+
+This is more of a smart contract. Where you don't know what to say, just say smart contract.
+
+Yeah. Go easy. Or decentralize.
+
+Um. So what do you do? You are. You have is you want to get some die or do you?
+
+Go to Uniswap. Thank you, thank you, thank you.
+
+Very well. You go on Uniswap and Uniswap.
+
+What is Uniswap? Uniswap uses is powered by automated market makers which allow to create liquidity pools.
+
+Liquidity pools are 2 or 3 different. Well, let's keep simple.
+
+Two pools of tokens. One is one dai.
+
+And you can basically deposit one and withdraw the app.
+
+And how come people will be willing to provide supply?
+
+Um, is all dai to the pool because they can make money transaction.
+
+All the transaction fees that the pool generates is then distributed based on the percentage of that particular pool that they have provided.
+
+So if I provide a 10% of the pool, I receive back the 10% of all the transaction fees that that pool generates.
+
+Not bad, not bad. So this is something that we already know.
+
+So we do have decentralized exchanges which allow us to change different tokens within a certain environment.
+
+Now the that the new bit that we are looking at uh bridges.
+
+So how do we move one particular asset from one planet to another.
+
+So each operability is an exchange of different tokens issued on the same blockchain.
+
+So say cake uh, and BNB you know what keys.
+
+Smart contract, huh? Yes.
+
+Cake is the token of Pancakeswap. You see, your friend over there have done his homework.
+
+Very good. Well done. So cake is the token of.
+
+Uh. Pancakeswap. Pancakeswap is the major decentralized exchange on or no, on Ethereum?
+
+No. It's a. Smart contract.
+
+Ethereum either. Well, I know he's busy, which means.
+
+Never mind. Never mind. No no, no.
+
+Never mind. My Binance.
+
+Yes. Thank you. Thanks, God. Your friendliness today is enlightened.
+
+Inspired by God or something? So be it.
+
+Binance Smart Chain on the planet. On planet. The Binance Smart chain.
+
+Cake is basically like uni on Ethereum.
+
+So Pancakeswap is like Uniswap. One has a pancake as a, as a as a symbol, and the other one has a unicorn.
+
+And it's a simple very easy. So cake is the token of pancakeswap exactly like uni is the token of Uniswap.
+
+Then you also have SushiSwap. I'm not joking.
+
+Which is, uh. Yeah. I'm, um. I'm hungry as well now.
+
+SushiSwap. Here you go.
+
+So she you see. And guess what the token of SushiSwap is called?
+
+Sushi has nothing to do with the sushi that they that they were eating in the metaverse, by the way.
+
+Okay. So you see, this is so this is a decentralized exchange called SushiSwap.
+
+You can select your you can select eath and you can exchange it for Dai.
+
+Okay. So how many I sell one is and I get 2071 Dai.
+
+You know what that is? Because we covered. You didn't know what sushi is, but that's fine.
+
+And then you can also do cross-chain. Right.
+
+So you can bridge one eath on Ethereum and you can get.
+
+So let's say you want to bridge 1 USD on Ethereum and get 1 USD on Solana.
+
+Let's see. Can I get get. So no uh I miss on these for sure I can I can have it here.
+
+Yes. So I want to bridge.
+
+One. You can, I can, I can, you know.
+
+Let me see. Yeah. I have to connect my MetaMask.
+
+That's fine. Uh, I know about here, but.
+
+So you see. So you.
+
+If you want to move one eath, we'll say one, uh, one uh, theta 1 USD t you want to move it from planet Ethereum to planet to Binance Smart Chain.
+
+Then you can do it on this decentralized exchange as well.
+
+Okay. But typically back in the days you could only do swaps within the same.
+
+You see this? So this is one eath or one Dai to one USDt.
+
+Right. Okay. Now that we know that.
+
+So your probabilities are one of the just mentioned.
+
+Either probability is moving information between two blockchains which change digital assets also on this list of different ledgers.
+
+Uh, fantastic. And this is basically what I just tried to mimic on SushiSwap, which, by the way, you can also do that on.
+
+It's still hot. Let's see if pizzas work. Is still. It's still going.
+
+Yes, it's still going on. No, no, no. These that come by.
+
+And so these are the pits as well. Here you go. I actually no not not trade on pizza swapper but Uniswap for sure.
+
+Here you go. Uniswap. Swap.
+
+Anytime. Anywhere. Right.
+
+So you can select the token and use what. And finally your favorite pancake as well.
+
+Look at how cute is this. This is seriously cute.
+
+So you see, you connect your wallet. And cake is the Pancakeswap token.
+
+Now I have to show that because some, some students, particularly back in the days like 4 or 5 years ago, they were like, come on, this is real.
+
+So yeah, and those are the main ones, you know, like and then something, something is strange.
+
+So you see, this is basically what um, so now what does it mean that you may have or you may not have different types of the same answer?
+
+So you may have. Better. As a Erc20, which is the token standard for.
+
+Bankable tokens. Today's on fire. Absolutely.
+
+Good. Yes. So you and therefore EFC is the standard for fungible tokens on which.
+
+Uh, blockchain news. Yes, but you may.
+
+And guess what? Because, you know, in blockchain as well as they are, they have, uh,
+
+they have a lot of innovation for finance, but they don't really have a lot of innovation for names.
+
+So guess what. Remember the VIP, you know,
+
+bitcoin improvement proposal and then the and then you on the Ethereum improvement proposal to then ah change it to ah see.
+
+On Tron. Guess what? What was the name of the at the standard that they use the ERC 20.
+
+Okay. And if you I think. What's that?
+
+Uh, yeah. Then on the Binance I think it's on Binance.
+
+It's Binance Smart Chain. You have the BEP 20.
+
+So they are basically always the same fee.
+
+So when you see 20, 2020, those are all standards that that derive or are compatible with the C 20 standard,
+
+which was the first standard for fungible tokens that was, uh, proposed on Ethereum back in 2017.
+
+Okay.
+
+And now you may ask Francesco Fine, but I'm already confused why the [INAUDIBLE] those people would have the same exact asset on multiple chains.
+
+Why don't you just have it on one and you bridge it as you please?
+
+What would be your reply? Your reply in this case, because I'm basically having a conversation with him today.
+
+What will be your reply? Thank you sir. Everything has a purpose.
+
+Yes, I like that example.
+
+So therefore you may want to have and also each each chain having their own purpose also have a certain number one a certain characteristics.
+
+Trading on one chain may be more expensive or less expensive depending on the chain itself.
+
+Or some. Some chains are slower. Some chains are faster.
+
+Some chains of different purposes. Some assets are only available on certain chains and not others.
+
+Therefore, for a stable colony like that makes a lot of sense to be available on multiple chains,
+
+allowing that the company to capture as many transactions as possible and therefore making more money.
+
+Okay. But the good thing is to keep in mind that each chain exists because they are optimized for certain applications.
+
+Ethereum is kind of general journalistic.
+
+It's a little bit like in universities when you have generalist universities like the University of Birmingham.
+
+We have medicine, we have law school, we have business school.
+
+And then you have certain specialized universities such as LSC in London, London School of Economics.
+
+They are all specialized in econ finance, political science and one.
+
+Right. So it's just a different set of things.
+
+All right, so, uh, this is a high level overview of what does it mean to bridge a, uh, from an asset from one chain to the other?
+
+So we have blockchain on the one blockchain with two. But don't worry, I'll show you that in a comprehensive manner, which I believe is better.
+
+Uh, so how do you bridge. Tokens from one chain to the other.
+
+Well, nowadays there are a lot of those exchanges that I show you.
+
+They also allow you to do cross chain, but theoretically or certainly back in the days.
+
+Uh, what happens is the one thing is you wanted to move one asset from you to another to another, uh, wallet that you own.
+
+Another, another is you wanted to breach exchanging a token for another that are on different chains.
+
+Correct. So let's say I want to move some of my own data, some some of my own Usdc from Ethereum to Solana.
+
+What do I have to do? Well. You can go on a rhino five.
+
+Yes. We like animals in, you know, in crypto.
+
+And we also like pancakes and pizza and sushi. So the best way.
+
+So that's a Rhino finance panel to announce.
+
+Yes it is. And cross-chain transaction within DeFi prioritizing user experience.
+
+So what does that but what is open. So you can bridge that on multiple chains.
+
+In this case he came to Solana for a very, very small price.
+
+And another because I'm not paid by any of those.
+
+I want to make sure to show you I'll effective.
+
+I'll actually out of our houses. How does it look?
+
+Uh, it looks very similar to the exchange that I just, uh, showed you earlier.
+
+So this is another bridge. A very famous bridge is called Seller Bridge.
+
+Quite, quite established. So, uh, so the bridge was launched in 2021, and the projects so far be disobedience of crossing transfer transaction.
+
+So let's see, this is an example in which I want to move $100 100 USD worth of assets from Alice to a new Ethereum network wallet that Alice has,
+
+or Bob or whatever. So basically I want to bridge from Aetherium main net.
+
+So from Ethereum, I want to bridge 100 years and I want to move those to, uh, Binance Smart Chain.
+
+Uh, address. And what would sort of breach will do.
+
+We'll move the money and take a little fee. So, you know, you will send 100 USD and you will receive 99.61 on your Binance Smart Chain address.
+
+And you, uh, you clearly have the fear. And then the is.
+
+And there is a minimum received and the estimated time of arrival for minutes.
+
+As you can see, it's a bit faster than the normal bridging assets in the real world.
+
+So our heaven, you may ask me. Okay, up.
+
+Can we trust this sort of bridge? And the answer is generally yes.
+
+But specifically. No. In the sense that generally you can trust it.
+
+You should, you you should be using bridges that have been bridge billions of billions of dollars.
+
+And there is a moment in which the money is coming out of your outside your wallet that's sent to seller.
+
+So the bridge and then you have to hope that the bridge will give the money back to you.
+
+On BNB chain. Well, I can imagine.
+
+You can imagine those four minutes. Okay.
+
+Is it four minutes yet? Refresh, refresh. And then after four minutes, you don't see the money coming in.
+
+And then you start sweating because you're assuming you are bridging. $10,000 or $100,000.
+
+Uh, I don't know about that. And in fact, in November 2024, which experienced a DNS domain attack affecting multiple projects.
+
+So those are all. So this is. This is it, guys.
+
+This is where we landed after our eight plus lectures.
+
+You should be able to understand this fully without me saying a single word.
+
+But we go through it together again.
+
+And this is an actual map that if I would have showed that to you on the very first day, you would have probably stone me or something.
+
+Okay. But now, now you do understand it. And this is the power of you.
+
+Having been in these lecture seeking for so many, uh, hours with me.
+
+So for those of you, this is the the the universe, the blockchain universe.
+
+What where do we start? We start top right and top left.
+
+So we start with our banking account. We start with our visa.
+
+We have our bank account and wallet. So we have two options.
+
+In order to be moving from the traditional financial system to the blockchain crypto system.
+
+What are those two entry points? Consultant uncle.
+
+Very good. You see, we actually are talking a completely different language compared when you walked in for the first time in this lecture,
+
+in this lecture, in this class. So you can you have two options.
+
+You either go custodian. Unknown custodian.
+
+So here you don't have custody. So you are custody of yourself.
+
+So you can basically in the past you couldn't.
+
+But now you can charge your MetaMask account.
+
+I think doing with your visa or something or with your credit card, you just say yes, send sent.
+
+Well, you effectively are doing I believe you are sending money to MetaMask.
+
+Then MetaMask is crediting your your, uh, your wallet or something like that.
+
+But anyway, this is non-custodial. So the money will be yours and only you can open it up.
+
+As an alternative, you can send the money to one of the main centralized crypto exchanges Coinbase, Kraken, Binance, you name it.
+
+There are so many of that. And then what do they do?
+
+They open an account on your behalf. So they allow you to trade in.
+
+They are much more convenient and much easier to use the MetaMask, so much more user friendly.
+
+That's why so many people prefer these to this.
+
+But obviously you have the limitation that the centralized or the adjust your your money is not really yours.
+
+They can shut down your account so they can close your account and can freeze your assets anytime.
+
+Now, the difference between centralized crypto exchanges and normal for additional financial players is that they allow you to have both.
+
+You can have both. You can have you can trade on their platform, but you can also, uh, allow or you can also link your own MetaMask to Coinbase.
+
+So basically they they allow you to transfer directly to MetaMask in a much easier way.
+
+So let's say you don't want to go all the way into the nitty gritty of crypto.
+
+What do you do is I want to buy and sell.
+
+So the Solana token, instead of going to Sushi's wall for the Uniswap pizzas, wall and wall.
+
+No, I just to move my money very quickly to Binance or Coinbase.
+
+I do this swap over there because it's very easy to do, and I take my money back out to MetaMask.
+
+Jobs are convenient, cheap, easy to do if you are, of course decentralized because you don't trust these guys.
+
+Because these guys are becoming the new banks and whatnot.
+
+Then you go down the SushiSwap Pancakeswap and one of.
+
+And now that's it. So far we are still in one blockchain.
+
+So how about I want to bridge USD from a theorem to Binance Smart Chain?
+
+Then I can I can do that by using a bridge. Oh yes please.
+
+I understand if I have it. So I need to connect to Binance or any other smart chain.
+
+But if I have USD all done. If you have eath, you cannot bridge it to Binance Smart Chain unless there is a synthetic version of Eath on Binance.
+
+Because on Binance Smart Chain because remember Ethereum eath or ether leaves and dies were on Ethereum.
+
+Now can you do you have do you have a very.
+
+We have studied a version of bitcoin that can be traded on my theory.
+
+How is that cool. Remember, guys.
+
+So let's say we are, uh. Let me see.
+
+So automatically we are on Ethereum okay. Search network Ethereum.
+
+We are on planet Ethereum. We have I want to buy Bitcoin.
+
+But you may ask Francesc come on. Are you crazy? We coins BTC leaves and I went on a bitcoin chain.
+
+Don't be ridiculous. This is nonsense. Well yes, you will be right.
+
+But you can buy w btc.
+
+And what is w BTC? Huh?
+
+We have a dedicated slider, not the rubber.
+
+What was the name of that? It's like a fork.
+
+This is the number for me. Uh, I'm going to do, like, a slide with those faces.
+
+It's my contract, either. Yeah, it's like a fork.
+
+So when. When I will find myself in doubt. I'm always being clever.
+
+What should I do? It's like a fork. When you are now in your life in general.
+
+It's like a fork. What should I do? So this is Rob Bitcoin.
+
+What does it mean Rob to bitcoin. This is a smart contract.
+
+That's why I was looking for that for you. This is a smart contract with which is managed by 20 plus different organizations
+
+that are related to bitcoin or crypto and therefore is not centralized,
+
+is not super decentralized, but is not centralized either. So it's not just one person.
+
+Different companies that come together and say, hey, look, we're going to pull together a bunch of Bitcoin real ones.
+
+That will be backing 1 to 1 the dropped bitcoin on these smart contracts.
+
+So basically when you buy one wrapped bitcoin on the Ethereum network you can be absolutely sure
+
+that that Bitcoin I have we have a one on one pairing of that bitcoin on the Bitcoin blockchain.
+
+And you don't have to trust just one. This is a pool of 20 leading blockchain companies.
+
+So they have that having competing interests.
+
+And one more. So unless every single company goes bankrupt all at once you will be okay to buy one Bitcoin on Ethereum.
+
+You know that you don't really have a real Bitcoin.
+
+You have a synthetic version or which is a token as a is a nonfungible.
+
+It's just like you say, it's a fungible token Erc20 of uh on the Ethereum network and the smart contract serves which purpose?
+
+Tracking the bitcoin tracking themselves say that we had 100 bitcoin.
+
+Yeah we will have 100 tokens wrapped Bitcoin here inside the smart contract.
+
+And the smart contract is sits on top of material.
+
+And the smart contract the Bitcoin smart contract. What do they do.
+
+They track who owns what. So it's a sort.
+
+It's like a ledger on both the ledger. So you will have.
+
+So you will have the BTC. Uh, we're off to BTC.
+
+Smart contract. Okay.
+
+And you will have a bunch of tokens. So, uh, these are backed by these pool of companies that own BTC.
+
+So that one actually Bitcoin. Okay.
+
+So this is on the Ethereum blockchain.
+
+Ecosystem. And therefore you can you can trade.
+
+You can use Bitcoin in all the DeFi platforms and blah blah blah.
+
+This is the power of. Now again, if you don't know, if you have no clue about how everything, everything works.
+
+How am I supposed to explain that to you? Hopefully you have half of an idea.
+
+So back to your question. Sorry. My question was, for example, I can have stablecoins like you as you do.
+
+Yes. And since MetaMask can access all of the students.
+
+And why do I need the bridge? Hold on. What do you think?
+
+MetaMask. So MetaMask is a is a is a wallet okay.
+
+So. And I cannot show that to you here. Uh. Because otherwise I'll show you because you need to login.
+
+So. But basically MetaMask is able to communicate with some blockchains, but not all of them over time.
+
+They are adding more and more blockchains. They started strong with Ethereum and then they are expanding.
+
+The difference is that in this case, uh, what happened is not all of them are there.
+
+So you may be able to read and plus the bridging, uh, the bridging service was started by MetaMask and many other DeFi native.
+
+There may be a blockchain which is not compatible with MetaMask, and therefore the only way for you to do that is via bridge.
+
+Makes sense.
+
+I feel like if I just want to be with an entity more of the famous blockchains, that I don't need to bridge my MetaMask, but it can do that more.
+
+Some of them, yes, some other know and some others like they are changing as we speak.
+
+So for instance, when I started, MetaMask was only compatible with one chain.
+
+So effectively MetaMask was like like Fantom is the wallet is the go to wallet for Solana.
+
+MetaMask was the go to wallet for you. All those things are literally being billed as we speak over the past year.
+
+And luckily, luckily you are getting a very updated version of it,
+
+like 2026 stuff that I constantly update, but most people are still relying on 2020 stuff.
+
+All right, talking about 2020 stuff, this is perfect.
+
+Now those are the risk associated to transfer your assets.
+
+And also some of the failed video profile failure that we had in the past.
+
+So this is a perfect example in the sense that those are failed everything.
+
+So this is a fairly consistent terra USD doesn't work that are breached doesn't work.
+
+Don't use them. It's very very risky and trusting us approaching um fail tokens.
+
+So the following is for your session purpose only.
+
+Do not engage with Terra bridge or USD. You also us to.
+
+Okay. So very clearly, very clear. But why do I keep this example number one?
+
+Because it gives me an opportunity to talk a little bit about para Luna and the disastrous, uh, failure that the that was the eco system.
+
+That was a Korean guy that set up these, uh, very, very, very strong, uh, uh,
+
+ecosystem that was backed by an algorithmic, uh, stablecoin, effectively.
+
+So was like the Luna and USD, USD, USD were connected.
+
+It's a little bit complicated, but the point is, what I'm trying to say is this was another planet.
+
+A planet that implode. Woke up, and back then the planet had a stable coin.
+
+The planet of the stable coin was called Terra USD or USD, and you could uh.
+
+And that Terra USD was available on different blockchains.
+
+And you could reach. Uh and Erc20 Terra USD from Ethereum to third to the third blockchain.
+
+There was a the terror blockchain was not part of MetaMask.
+
+So you could not use MetaMask to, uh, exchange tokens on one.
+
+So the only way for you to do so was to move from your network, from the Ethereum network,
+
+bridge the assets on to the YouTube Terra bridge onto the Terra blockchain.
+
+The third blockchain has had its own wallet. I can't remember the name now.
+
+Forgive me. Uh, bubble something. So let's call it Terra Wallet.
+
+Okay, instead of MetaMask. And guess what?
+
+They had the CW 20, which was basically the same Erc20 in the Terra Bridge,
+
+and then you could bridge the same to Binance Smart Chain, so on and so on.
+
+So this Terra bridge was allowing you to do a lot of exchanging, including Terra, but a lot of the bridges were not including Terra.
+
+A lot of the MetaMask and wallets will not include Terra. And that's why you need sometimes.
+
+Or certainly back then you need a dedicated.
+
+Software or app that would allow you to communicate with that particular chip or that particular plant.
+
+Okay. It's a little bit like if you go to Cuba.
+
+Visa doesn't work. All right. A massacre doesn't work.
+
+You have to come up with something else. Good.
+
+So finally, the privacy part. So we have cover interoperability.
+
+Finally we look at privacy. Privacy is clearly very, very important for uh for crypto users.
+
+And there are three privacy related aspects that we have to look into.
+
+Number one is identity of transaction. Number. Number two is the transaction data.
+
+How much money you're moving. Number three is a change in the state of the ledger caused by the transaction.
+
+So now. Uh, you know that.
+
+If you if you're if you're a miner, you receive money from Bitcoin.
+
+Bitcoin doesn't know you. Doesn't know who you are.
+
+You are a minor. Nobody may know who you are. So you receive money and that's it.
+
+But if I know if you're a minor and you send me money, and I know that that's you, automatically that becomes no.
+
+Now what you can what do you have to do every time you send me money on the bitcoin Bitcoin blockchain.
+
+Do you have an account? I have an account to send me some money. And you keep the rest of you things.
+
+You have to spend or spend all the money, and you could potentially change your address.
+
+And in a couple of transactions. I don't know which one is you.
+
+Even if you have transacted with me in the past.
+
+Now there is a, uh, discipline which is called blockchain forensics, which is another potential for you.
+
+Potential career for you. Where basically you inspect all the transactions to try to extract real world identities out of it.
+
+This is typically done not because you are nosy, but because some of those transaction may be.
+
+Uh, link to terrorism, money laundering and so on and so forth.
+
+And there are certain companies that specialize in the blockchain forensics or intelligence and analytics.
+
+And those are just three. I'm not paid by any of them. So that's why I would choose the main ones as chain analysis elliptic or increase intelligence.
+
+Again, those are companies, real companies. They hire real people.
+
+And it could be an option for you. Okie dokie.
+
+Uh. Now, the moment you have a blockchain forensics, there are also people who say, screw them, I don't like them.
+
+How do I keep retain my privacy?
+
+Right. I know we have three potential ways in which you can retain your privacy despite the blockchain.
+
+Forensic. This is really fun. I mean, some of it is also legal.
+
+So just making sure that we are in dangerous territory waters over here.
+
+But don't worry, I will not point you towards anything illegal as of yet.
+
+non-Church? No, never. We are in Birmingham business school.
+
+We are responsible. Business first. So, uh, we have number one.
+
+Is something completely illegal,
+
+something that can be done in something that is also used elsewhere in the normal traditional financial system, which is payment channels,
+
+which payment channels allow you to instead of settling a setting, settling every single transaction that you do,
+
+you put in in the channels and Bitcoin, you have Alice and Bob, both of them deposit ten Bitcoin.
+
+They transact a million times.
+
+And at the end when they close the channel, they just settle one transaction in which basically, uh, Alyssa sends eight bitcoin to Bob and that's it.
+
+But so all I see is one transaction of eight Bitcoin going from Alice to Bob.
+
+But effectively what I don't see on chain is that those is this is not just one transactional eight Bitcoin.
+
+But this is the result of plus and minus plus and minus trading back and forth over the course of a certain months of one.
+
+So I'll be able to identify the net positions at the end.
+
+But I'll not be able to identify the exchanges.
+
+And this is a simple one. And then, you know, we talked about sushi, pizza, uh, pancakes.
+
+Uh, now we need to, uh, meat servicing because, you know, we have we are thirsty enough.
+
+So we want some drinks. So we have coin mixers and we have two types of coin mixers.
+
+We have centralized coin mixing mechanisms and decentralized coin mixing mixing mechanisms.
+
+So what are coin mixers going to. Mixers are tools to basically anonymize transactions within visible blockchains.
+
+Public blockchain spins system. So how does it work?
+
+Very simple. You are here.
+
+You all want to transact with each other. You want to prevent your friend who joins chain analysis to understand what's going on in here.
+
+I understand that because I'm crypto bro. Hat on.
+
+So I'm like guys, don't worry. You send all their money to me.
+
+You send all the money to me? I manage. I run a centralised mixing protocol.
+
+And then I redistribute. All the money to the passer.
+
+But because everything comes through me,
+
+that what you see is a lot of transaction coming into into my address and a lot of transaction coming out to my address.
+
+But there is no way in which you can, if you meet,
+
+you can say that A is sending one bitcoin to different because they could be sending one bitcoin to any of them.
+
+There is no way to. And if you follow this is simply just for combination combinations.
+
+Combinations assume you have thousands of people coming in and thousands of transactions coming up.
+
+Linking one with the other is almost impossible. Now, what is the problem with this?
+
+Yeah. How do you trust me?
+
+Believe me. Not trustworthy. This is not a transport individual.
+
+Someone comes with a Jordan school teacher. You know, these are all times worth it.
+
+Money. And also, clearly, I am not doing that for the.
+
+For the. For the glory. I'm actually charging you already one 3%.
+
+So you know that your charge, your charge a fee, which should incentivize me.
+
+But what if all of this sudden let. I'll give you an example.
+
+I run this coin. Makes you make the coin makes you protocol.
+
+You give me all the money? I have two choices and I run away with the money.
+
+Or providing my service. Do you want to take the chance to win more than 10,000 bitcoins?
+
+Because I know. See? You see where I'm going?
+
+And by the way, those mixing protocols become more and more relevant the more people are moving money in.
+
+Because if I only have small amounts of money, you cannot keep my my my office is is very, very low.
+
+But if I have a lot of money coming in, I can then distribute all of my a lot of money and a lot of addresses sending me money.
+
+Then my coin mixing mechanism becomes more and more, uh, effective.
+
+Problem is. I can run away. Now that's why the crypto crowd came up with the decentralized coin mix.
+
+I. Oh, guys, I can do this all day.
+
+So why do they always have, like, why do they always have their like.
+
+I mean, my question would be how come we are still U.S.?
+
+We still have banks. That will be my. Do you understand why?
+
+My my answer, my my reply to you would be. But why do I have to provide any sort of crop that my bank always got it?
+
+Why do I have? Once I was so sorry.
+
+I was, uh, I was uh, uh, uh, doing some renovations to my apartment.
+
+I have to. I have to pay the contractor and wasn't like £200,000, okay?
+
+Was just like up until I was like 5 or £6000 somewhere.
+
+That. I already paid these.
+
+Contractor. The contractor. The money will flow. Was flowing from my personal bank account.
+
+To this contract of bank account, which is a regular LTV registered companies house and the code.
+
+So we do renovation renovations. Okay. It's all like some shady structure.
+
+And I already paid a few thousand pounds to that same particular account.
+
+Transaction. Transaction blocked. They call me and say.
+
+Mr. Brown, first of all, is locked up here in Georgia anyway, so we are from the compliance division.
+
+So yeah, we want to keep you protected. Oh, really? Tell me more about the how you are protecting me.
+
+Is already telling me this, that there being that I'm on the phone with you, that we have to go through for this,
+
+we have to go through, like a number of questions before we can release the payment.
+
+All right, look, I, I have to teach you ten minutes. Oh, no.
+
+No, this is going to take more than ten minutes, so I have to teach you ten minutes.
+
+So release the payment is all good. I already paid that. Oh, no.
+
+No, it's not possible. We will not be able to release unless we record you.
+
+And we go for the the number of questions, and I'm like.
+
+Seriously. Pay the pace. Pay the person I told you for if is for is for, uh, renovations.
+
+And I already pay the pass. Yeah, but do you know the person is in my house now?
+
+Yes. I want me to pass it on to you.
+
+Oh, no no, no, no, we're not authorized to speak to anyone else.
+
+You are the legitimate owner of the yes, I. Yeah, it's just incredible.
+
+And I have to spend 20 minutes in order to unlock this payment.
+
+Otherwise, I will not be able to send my money to a contractor that is doing my apartment because there was next to me.
+
+So this is the situation. So back to back to the coin mixing thing.
+
+So now this is this is all it gets interesting. So what happens is that they decentralize the mixer by basically creating a pool.
+
+Remember what is always about pools smart contracts or something.
+
+So. So you have a number of. So this this class has two options.
+
+Either trust me with your money send me the money and and I send it back to you eventually.
+
+Uh, if I'm not, if I'm not, if I don't receive a lot, uh, enough money to run away,
+
+or perhaps I get the money to travel to India and mysteriously die in a tragic accident.
+
+And my wife, that changed it three times.
+
+Her name's by age 30. Say, we are crying for my for my husband.
+
+And then. And then a phone. And then our phone rings. And it's me from India from.
+
+They say show some love somewhere nice. Um, that's an option number one.
+
+Option number two is all of all of you come together, you create the Dao, you create a smart contract.
+
+You with the. Community, uh, token and blah blah, blah.
+
+So you bring all your money in. And, uh, and then what happens is that.
+
+You have, uh. Uh. You have money coming in and then you cannot.
+
+You are. You created through the Dao. You create a system whereby you get, uh,
+
+like a receipt which which entitles you to have to redraw certain amount of money from the two comics, Jeeves.
+
+So basically 1 million comes in and then you are part of the community.
+
+1 million coming from 1 million different, uh, uh, addresses.
+
+And then on the other side, you have the same addresses of similar ones that have like a,
+
+like a receipt that they can claim, say, one to 10 or 100 on the other side.
+
+How can you link the 1 million to the two then to the next?
+
+The column is embossed. Now there is a little problem here.
+
+Well, of course, the real risk is the smart contract itself.
+
+Smart contract is not owned by anyone. So this is fully, uh, a fully open source, fully visible.
+
+So you know exactly what you are getting into. So no funny business.
+
+But there may be bugs or exploits that you are unaware of.
+
+So you still have to trust the smart contract. Again, smart contract is not someone who can grab the money, grab and run.
+
+There is a second little problem that some of those systems require.
+
+Mixers are, uh, are illegal and and the you know, it, for instance, US citizens, uh, one of the most important,
+
+um, one of the main economics of convincing decentralized services called tornado cash.
+
+I don't know if you heard the word for on the cash. Well, tornado cash happens to be on the list of the US on time cash.
+
+Okay. Okay. Let go!
+
+Let me show you. So.
+
+The effect of residential blocks of property interest in front of the cash,
+
+and prohibits US person from any or all dealings with cash, directly or indirectly.
+
+So no, the answer is no. It's going to be. Uh, but you're not a US person.
+
+Exactly. He's looking at you. Okay. Go for it.
+
+So another cash, a 40 decentralized private transaction I.D.
+
+Plus, you see, is all cool with the tornado and blah blah blah.
+
+What a great design, Casanova.
+
+Second generation. Here you go.
+
+You see support networks. Not everyone is included. You have the main ones, but not all of them.
+
+Was actually using these this year like suspicion in the first place.
+
+Like, why would you want to do like go to all these links? Because you are a journalist in North Korea.
+
+So. It's not very well.
+
+Do you know that in the UK there are there will be more people arrested because of, uh, posts that they made on social media.
+
+Then, uh, then, uh, people arrested for knife crimes or something like that.
+
+And, you know, I was talking about like the grandma who says who shot something completely inappropriate, obviously.
+
+But, you know, he's a grandma, too. Two wrongs don't make a right, you know.
+
+But one by one. But the thing is, the philosophy is there are two approaches.
+
+One approach which treats you like like a servant.
+
+And you have. You are the one that needs to show the master you have the one to prove to the master that you are innocent.
+
+And then that is the other approach. Who says, I'm a citizen?
+
+I have the right to vote in this country. You are there because I put you there, and you have to pursue me and show the courts that I am the bad guy.
+
+But the base is not. Should not be. I'm the bad guy.
+
+And therefore, I have to prove to you that I'm good there.
+
+I pay my tax because you have to chase after and make sure that this the country is, uh, is not dealing with terrorism or what otherwise.
+
+Was the polynomial pay you? So I am in even worse.
+
+If you're saying that I need to be transparent why you are not transparent as a government.
+
+Where is my thoughts going? How much money are you paying for?
+
+Uh, military operations, for instance?
+
+Right. Well, how much money are you paying for servicing the debt?
+
+Who am I voting you to take to Turkey to take over a huge amount of debt, and my children will have to pay at some point?
+
+No, I put you in charge to look after public spaces and make sure that we are safe and upheld the law.
+
+So you see. The fact that. But it's so embedded into ourself, the fact that we have to prove other people that we are good,
+
+we are righteous, that we don't even think about privacy as our right anymore.
+
+Couldn't the government or like big organizations, also use these services?
+
+Well, transparency. Yeah. This is yeah.
+
+This is what sometimes for some politically charged or debatable uh, situations can end up.
+
+Sorry. So for instance, when you have sanctions. Tornado cash was outlawed because it was used as a way to circumvent sanctions.
+
+Among other things, and sanctions. Again, some people are against it.
+
+Some people are for it. For instance, sanctions against Iran or sanctions against Russia.
+
+Not everyone agrees that those sanctions should be put in place, but it should be put up in the first place.
+
+Or what you were mentioning with her a couple of weeks ago.
+
+Like why? Because a certain country which may be run, ruled by.
+
+Military people that took over the power and the size of the rules.
+
+Why should the citizens of the country pay the price of that and having to, and therefore they need to go precisely through certain channels,
+
+which means that you have to pay a little bit of, uh, uh, uh, kind of, uh, part of your, uh, earnings.
+
+You need to you need to go to finance this type of power structure.
+
+Right. So there are many reasons why you want to retain privacy.
+
+Some are legitimate, some are very much not. And the problem is that those two.
+
+Converge under the big umbrella of privacy.
+
+So you do have bad actors trying to shoot themselves to protect because they are bad actors,
+
+and some others who just want to keep and preserve their privacy, which is their right to to get.
+
+And therefore it's a little bit of a. All you can see.
+
+Like it's a little bit of a situation where whereby there is no absolute right or wrong.
+
+But it's good that we have both in our heads. If you would have raised the, uh.
+
+The opposite view. I would have mentioned to you.
+
+Oh well, because we have there are some bad actors.
+
+Well, because you say, okay, who, who would have who would have picked privacy over non privacy if you have nothing to hide.
+
+And this is typical in the UK, the main narrative that most people who have been born and raised in the UK have.
+
+Well, if you have nothing to hide, well then why why why do you want to advocate for privacy?
+
+So yeah, but if you go down that path, it's a very dangerous one because what is with us is salt.
+
+So would you be okay if the government has, uh, uh, cameras inside your bathroom?
+
+In your home if you have nothing to hide. Well, this is what happens.
+
+Like police states. Get there.
+
+In China in the 80s or in the 90s. There were like.
+
+Certain people or would follow foreign ambassadors, correspondents or journalists into the into the elevators.
+
+To check what they were doing inside the elevators. And these people.
+
+They were not like they were always in the elevator. And I'm like, okay.
+
+Yeah. You know, some of the foreign correspondent, like, I've been walking into elevators, is this person like this?
+
+And then you go out and then when you go up, there's the same person like this smiling, not doing anything.
+
+But you see what I mean? So you never know. And with a new eye and cameras and development is very, very easy to basically become a police.
+
+Which is very comes in very handy for those who do not do anything bad.
+
+And he's very helpful because you can see, you know,
+
+if someone is creating problems or starting a fight, you can clearly determine who was the person.
+
+But when it comes to privacy, there is there may be problems.
+
+Okay. Enough about, uh, illegal transactions, uh, quasi illegal transactions now.
+
+Okay. So because of everything that we discussed, there are blockchains that are optimized for privacy transactions.
+
+Those blockchains are namely Monero and Zcash.
+
+Now they're how do they achieve privacy without having to go through a decentralized coin, a centralized or decentralized coin?
+
+Um, economics? Yes. Service or the payment system?
+
+Well, they have they have different, uh, embed options inside their own system.
+
+So for instance, Monero transaction amount address balances and sender receivers can be concealed.
+
+Now even just one of them can be concealed meaning you are it is absolutely up to you.
+
+You can conceal the receiver. You can conceal the sender.
+
+You can conceal just the amount if you don't like it.
+
+So fully customizable is up to you. The system relies on ring signature and still addresses to protect user privacy.
+
+They're are a little bit technical. You can go and study more into it.
+
+Ring signatures and still address by you know ring signatures is basically at random someone signs.
+
+So if I if I have 1000 addresses we have one sign in on behalf of everyone else.
+
+It's very clever. Those are very, very clever mechanisms to preserve privacy.
+
+And Zcash allows users to choose between transparent, fully transparent,
+
+exactly like Bitcoin or Ethereum at auction, the transactions offering the loss of confidentiality.
+
+And then again, you can be you can shield your transaction.
+
+I'll have a you you like and guess what. Particularly lately both Monero and Zcash have explored in terms of price.
+
+Showing you that privacy is becoming more and more important.
+
+Or if you really want to put they put up the situation hot.
+
+This is just an index for money laundering or scams or whatever it is, right?
+
+It's again, I'm gonna I'm gonna give you both.
+
+Then you you pick the size that you believe is more important.
+
+But I have to provide you with both, um, options.
+
+So you see that money Zcash exposure particularly lately because more and more privacy is becoming, uh, a very important part.
+
+Okay, guys. So I think so we have two, two choices actually.
+
+You tell me. Tell me if you prefer one or the other. We do have, uh, okay.
+
+Next week. Uh, next week we have the.
+
+Um, we have these or we we. I can either discuss this last part.
+
+Uh oh. No. Now, let let's, let's, let's do a little bit more.
+
+And then if we have any few slides left, I can address them during the last lecture during the last part of the election.
+
+Don't worry. This is not this is not anything that you need for the group assignment because it's central bank digital currency.
+
+Individual assignment is well after our last lecture.
+
+So I think is okay. If it's okay with you, it's okay with you.
+
+So we can wrap it up in ten minutes. Uh, you have time to move to the next summer.
+
+So I'm just going to briefly. What you or you didn't have the second break as well.
+
+All right, so just give me five minutes, okay? Oh, yeah. Okay.
+
+The next ten, 15 minutes, please, please, please please finish.
+
+Do you like don't give us a break just to finish this. I don't give a break.
+
+Just give me some time. Yes. This is what I like.
+
+Uh, students that, you know, don't even ask for breaks. They ask you not to get them to have a break.
+
+I mean, what else? What else can I can? I got a lecture like me.
+
+Hopeful. So you remember how feeling. I guess, what is also involved into the NFT space?
+
+He must be Satoshi. Come on. Come on.
+
+It's so you later is the one. The big one will first mention an early version of this.
+
+And then he called it back in the early 90s. Crypto trading cards.
+
+And Bitcoin as well. Again, is Satoshi is unfairly Satoshi?
+
+Maybe. Maybe not. But one thing is sure that in 2010 2012 Bitcoin us that's they try to basically mark bitcoins called colored bitcoins.
+
+As a wave, as a way to identify a token single Bitcoin market down a little bit, like if you put like a little mark on a bank note.
+
+And, uh. And therefore, because that particular Bitcoin was marked, then you have you had these uh.
+
+Uh for bitcoin obviously didn't really work really well because uh.
+
+There is. There are ways in which you can. You can to mark every single site.
+
+It's very convoluted and complex. There is no point of doing that.
+
+That's that is so much easier with IRC standards to do that.
+
+So NFTs came quite later on in the emergence more clearly in the form that we are.
+
+That we know in 2017 2018.
+
+And uh, uh, they emerged because there was a way that there was an easy way to create smart contracts that would allow you to do what?
+
+What is an NFT? Non-trade non-fungible token.
+
+What is the advantage over tangible tokens? It's tokens we've done.
+
+He's on five today. Yes, I love, I love that. Yes.
+
+Each token is unique and goes on. Each token is unique.
+
+Why do you need a smart contract which allows you to create unique tokens?
+
+No. If you have a query.
+
+Have you ever created the collectable series?
+
+Limited. Exclusive? Yes. Not just exclusive is valuable.
+
+Is this unique?
+
+This is not just exclusive. Every single one of those weirdos over here is one NFT.
+
+1 or 1 unique. If I have a two for two, those are what, a 16, right?
+
+So 16 characters, I believe. Yes. Yeah. If I had 16 bit coins here.
+
+Would they look all the same? Oh, that seems good.
+
+Yeah. I have 16 crypto punks over here.
+
+They're all different. They're all different. They're all unique.
+
+So each one of them is different from the other. The logic that you can create with the non-fungible token is exactly that one.
+
+Now you can create Cryptopunks. You can create CryptoKitties, you can create collectable cards.
+
+You can create tickets for an event. All those, uh, fundamentally from an economic standpoint, need to be unique.
+
+They need to be clearly identifiable. Need to be trackable.
+
+Need to be tradable. So you see that the economic the economic, um, system at the base is exactly the same.
+
+And this is how smart contracts are created. If you want to create a logic, those are how logic work.
+
+And then the logic. The standard can be applied in many different domains, like the one that I just mentioned now.
+
+Tickets for music concert or Cryptopunks limited collection or unique collection.
+
+Does that make sense? Okay, so following the development of a standard that allows you to move from.
+
+Fungible tokens to nonfungible tokens. PFC 7 to 1.
+
+So not ERC 20 anymore, but 7 to 1. We have the emergence of the first crypto, the first NFT collections.
+
+So crypto punks here are pioneers in that.
+
+Uh uh, in fact, they they were launch should be fully, uh, sequel 7 to 1.
+
+This is basically a modified version of FC 20 and based on them, then you have the model,
+
+the codified the 7 to 1, because before then there was no standard for that.
+
+So the sun was literally set up there and the NFT trading volume literally exploded.
+
+Explosion. When I say exploded. I mean, we went from.
+
+94,000,000 in 2022, 57.2 billion in 2022.
+
+Now, let me ask you a question. How big do you think is the global market for arts?
+
+I'm talking about Sotheby's, Christie's, but, uh, Leonardo da Vinci latest, uh, painting ritual,
+
+the retreat painting, uh, the Picasso, the sculpture, all of that art stuff combined.
+
+To the future. Trillions. No more.
+
+Yeah. Way less. Oh, really?
+
+If you compare that to any other market, the art market is literally this big.
+
+No. Yes, I know, I said. Come on.
+
+We'll run through this. But if it's. So the global the global market for us typically is between 50 and 70 billion per year.
+
+Okay, 50% of the global one global market for arts.
+
+And that includes. Paintings, sculpture, all those I provide.
+
+Picasso sold for 20 million. All of them combined is about 50 to 70 billion.
+
+Now, the NFT market in 2022 was almost as big as the entire global art market.
+
+This is how big it was. And then from there on, complete collapse.
+
+So we are looking at the dropped 80%.
+
+So this is uh, the trade volume by chain.
+
+Four. Four. What is the value that the, uh, NFT value that has been traded on different chains?
+
+First and foremost, as you can see, the vast majority of the trading up and on up and so on.
+
+Which chain? Ethereum blue one here, most of it.
+
+The vast majority of the training. The trading happened back in 2022.
+
+And then there was the basically, the climb continues to climb.
+
+There has been a little bit of a, uh, rebound where mostly on which chain Bitcoin with the Cardinal.
+
+So then if you care about them. Uh, not. Sorry. Audience.
+
+Audience. Today, uh, this is around the audience.
+
+Let me see. Because there's so many things happening.
+
+Guys. Or the nails? Uh, yes.
+
+Or, you know, Bitcoin ordinals. Uh. Yeah, that's still around, but it's a bit weird.
+
+I mean, that's why I'm not covering. Oh, yes. Like that. Believe me, you don't want me to cover that.
+
+My. Anyway, point is, uh. Yes, that's still around the Andy.
+
+So and then is, is is becoming is back to meaningless trading.
+
+Uh, the difference, though, is that. So this is the NFT volume.
+
+As you can see, volume is really high around here. And then very, very, very low over here.
+
+And one, one, one thing is that the NFT market clearly was in a bubble.
+
+That's no question about it. But as I mentioned, it's very interesting for us to understand.
+
+And this is because if you understand NFTs, then you can you can think about.
+
+Other type of uses that you can buy is a very nice way, is a very nice use case.
+
+In order for you to understand the logic of a non-fungible token smart contract.
+
+All right. Uh, because if you learn that through CryptoKitties or Cryptopunks is different that I'm.
+
+You're learning with code, right?
+
+You know, this is this is the boy yacht club, and that's the actual code next to it.
+
+So yes. So as you can see, is shifting is shifting, uh, into.
+
+We start with Ethereum mostly, but now in terms of monthly active buyers, which is now trading volume and one of the most active buyers,
+
+uh, over the past year and a half is on base, uh, or in general base, a chain, the chain and most of.
+
+Yeah, if you, uh, can believe I'm saying ape chain.
+
+But yes, if chain is a coin, uh, I can be an eight.
+
+But anyway, uh, as you can see, is moving to chains that are optimized for that particular purpose.
+
+So they're cheap, they're very low, low transaction fees and they are not selling, uh,
+
+a picture for thousands thousand, thousands of dollars, but more like a small time collectibles.
+
+So like swords or like any type of gaming, uh, uh, gaming, collectible, uh, items, so on and so forth.
+
+Okay, guys, I think. That's enough.
+
+As I mentioned, I can't cover the last few things. Next time.
+
+Last few slides. We don't. I mean, we just have to go anyway.
+
+But I want to, you know, I want to talk to you about this this way, because I want to make sure that you get number one.
+
+What do you need in order to code? Uh, actually create in a in an NFT, a contract.
+
+Okay, which is this one? This part over here. Finally.
+
+Why do you get it? And how do you find the actual picture?
+
+Right. Uh, and finally, this is the last slide, which is the most important.
+
+Um, this is how you code. This is the entire picture that you need in order to if you want to code and deploy code on chain.
+
+This is what you use. And I want to take time in order for us to go through the entire thing.
+
+So the moment you get out of class, you can literally, uh, the entire the all the tools to start code.
+
+All right. I think we already know those two. I think you have also.
+
+I mean, if you don't know. What is this? We have a problem.
+
+If you don't know, what is this? We have a prop after after eight lectures, we have a problem number two.
+
+And then the rest. Don't worry, I will explain. Okay.
+
+Guys, lovely to see you.
+
+Uh, please make sure you attend next. Next week. Next week is super important.
+
+I want to make sure that, you know, Google comes in, Chainlink comes in.
+
+We want to, you know, make sure that come, you come,
+
+you ask questions and network with the people because those those are very important opportunities for you to pick their roles.
+
+They will also be a Web3 career session, which will be done by chain link inside the next week.
+
+So make sure you come tell all your friends to come okay or your colleagues to come see you next week.
+
+Guys. You think yeah I did.
+
+Yeah. I see, I see.
+

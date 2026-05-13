@@ -1,0 +1,40 @@
+
+TermWhat it isNatureKey RoleRippleA private fintech company (Ripple Labs)For-profit enterprise software companyBuilds payment solutions (e.g., RippleNet, On-Demand Liquidity/ODL) for banks and institutions. Major holder of XRP (escrow + operational). Contributes to XRPL development but does not own or control the ledger.XRPThe native digital asset / cryptocurrencyTradable token (pre-mined, ~100B total)Bridge currency for cross-border payments, transaction fee payment (burned), liquidity on the DEX, and general value transfer on the XRPL.XRPL (XRP Ledger)The decentralized, public blockchain / distributed ledgerOpen-source Layer-1 blockchain protocolThe underlying infrastructure. Anyone can run a node/validator; supports payments, issued assets (IOUs), built-in DEX/AMM, tokenization (e.g., RLUSD), etc.
+How they relate:
+
+XRPL is the public blockchain (like Ethereum mainnet).
+XRP is the native token of that blockchain (like ETH on Ethereum).
+Ripple is the company that originally helped create XRPL, uses it in enterprise products, and holds a large amount of XRP — but the ledger itself is now community-governed via the XRPL Foundation and validators.
+
+Analogy: Think of XRPL as the highway system, XRP as the toll/payment token for using it efficiently, and Ripple as the construction company that built parts of the highway and sells services to trucking firms (banks) that use the road.
+2. How It Actually Works in Practice
+
+XRPL runs using the Ripple Protocol Consensus Algorithm (RPCA). Validators (trusted nodes) agree on ledger state every 3–5 seconds. No mining or staking rewards — fees are burned.
+Transactions happen directly on the XRPL. You can send XRP, other tokens, or use the built-in DEX for atomic swaps.
+Ripple's products:
+RippleNet: Enterprise software/messaging for banks (similar to SWIFT but faster). Many users of RippleNet do not use XRP.
+On-Demand Liquidity (ODL): The part that does use XRP as a bridge asset for instant settlement (e.g., convert USD → XRP → MXN in seconds without pre-funding accounts).
+
+Ripple promotes XRPL adoption and builds tools (e.g., RLUSD stablecoin on XRPL), but the ledger operates independently.
+
+3. Can You Use "XRP" and "XRPL" Interchangeably in the Report?
+No — not interchangeably, especially in a university assignment.
+Best practice for your report:
+
+Use XRPL or XRP Ledger when discussing the blockchain, technology, consensus, validators, throughput, tokenization, DeFi features, governance, etc.
+Use XRP when discussing the token: price, market cap, supply dynamics, utility as bridge/fee token, value capture, speculation, etc.
+Use Ripple for the company: business model, partnerships, escrow releases, RippleNet, ODL adoption, legal history (SEC case), investors.
+
+You can say things like:
+
+"XRP is the native token of the XRPL..."
+"The XRPL processes transactions using XRP for fees..."
+"Ripple leverages the XRPL and XRP in its ODL product..."
+
+This distinction actually helps your critique: You can praise the XRPL as efficient institutional infrastructure while arguing that XRP has weak structural value capture (burned fees, no staking, reliance on Ripple's enterprise success and narratives).
+4. Quick Tips for Your Assignment Sections
+
+Crypto ID Card / Project: Focus primarily on XRPL (tech) and XRP (token role).
+Purpose / Financial Analysis: Highlight the gap between XRPL usage (tx volume, remittances, tokenization) and XRP value capture (very low fees burned).
+Investors/Partnerships: Ripple (company) signs bank deals; only some use XRP via ODL.
+Monetary Policy / Team: Ties directly to Ripple's escrow and holdings.

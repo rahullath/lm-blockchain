@@ -1,0 +1,228 @@
+Random resource list dump -
+
+1. Core On-Chain & Explorer Tools (Primary Sources — Best for Critique)
+
+xrpscan.com (still the gold standard for XRPL)
+Metrics dashboard: active accounts, payments volume, new accounts, burned fees, TPS, ledger stats.
+Validators page: UNL composition, centralization signals.
+Balances/Rich List: holder concentration (Ripple escrow + exchanges dominate).
+Burned XRP total, escrow tracking.
+No account needed for most data.
+
+xrpl.to (highly recommended upgrade for deeper analytics)
+On-chain analytics dashboard: DEX volume, AMM pools, token metrics, NFT, holder analytics.
+200+ API endpoints (best comprehensive XRPL API). OHLC for every token (even obscure ones).
+Superior to many others for tokenization/RWA and AMM data.
+
+XPMarket (xrpl analytics & statistics)
+Real-time token analytics, NFT market data, AMM pools, ecosystem trends. No account required.
+
+Dune Analytics (dune.com/blockchains/xrpl) — Excellent for custom queries.
+Tables for daily aggregated metrics, transactions, AMM users/TVL, issuers, fees.
+Dashboards for active addresses, weekly txs, payment vs. DEX volume, cohort-style analysis.
+Perfect for your EQS/UGS/FVS (fee-to-volume ratios, growth quality).
+
+
+2. DeFi & Revenue Metrics (Critical for Weak Value Capture Thesis)
+
+DeFiLlama XRPL page (defillama.com/chain/XRPL)
+TVL (~$50M), stablecoins (RLUSD dominant ~$430M+), chain fees/revenue (very low, e.g., ~$700 24h), DEX volume.
+Annual fees often in the low hundreds of thousands — massive decoupling vs. ~$88B+ market cap.
+
+
+3. Supply, Escrow & Wealth Concentration (Rich List Data)
+
+xrpscan.com/balances (primary).
+Cross-reference with recent rich list reports (top addresses/exchanges/Ripple escrow ~33–34B remaining; Ripple total control ~38–40B+). Concentration remains high.
+
+4. Advanced / Institutional / Paid Tools (If Needed for Depth)
+
+Glassnode and CryptoQuant: XRP-specific on-chain (active addresses, exchange flows, holder behavior). Good for investor signals and periodic drops in activity.
+Coin Metrics: Broader on-chain for Ripple/XRP.
+Nansen/Dune for entity labeling (if you go deep).
+Custom: xrpl.js + public servers or xrpscan deep search platform (GitHub) for your own pipelines.
+
+Developer Access: No "account" needed for most explorers/APIs. Use xrpl.js (official) connected to public WebSocket servers (e.g., s1.ripple.com) for raw queries. XRPL.to and Dune offer the easiest advanced access.
+These are not mainstream garbage — they are the actual primary/on-chain sources. General tools (Glassnode, etc.) have partial XRP coverage because XRPL doesn't generate the same data goldmine as high-fee chains.
+
+1. Developer & Direct Ledger Access (Most Technical/Powerful)
+
+xrpl.js (JavaScript/TypeScript): Official client library from XRPL Foundation. Best for custom queries, transaction history, account data, ledger state, etc.
+Install: npm install xrpl
+Connect to public servers (e.g., wss://s1.ripple.com or testnet).
+Use methods like account_info, account_tx, ledger, tx, submit.
+Ideal for scripting fee burns, active accounts, or custom metrics over time.
+
+Other Client Libraries: xrpl.py (Python), and others listed on xrpl.org/docs/references/client-libraries.
+Public XRPL Servers & HTTP/WebSocket APIs: xrpl.org/docs/references/http-websocket-apis. Use for direct queries without libraries (JSON-RPC or WS). Public servers listed on xrpl.org.
+XRPL Data API Note: Old Ripple Data API v2 is deprecated—use native XRPL APIs.
+
+For Critique: Script historical fee burns, transaction types (payments vs. DEX vs. AMM), or validator participation.
+2. Official & Core Documentation
+
+xrpl.org: Primary source for consensus (RPCA/UNL), architecture, amendments, cryptography, whitepaper links, and best practices.
+XRPL Foundation: xrpl.foundation — governance, UNL publishing (dUNL), validators.
+Ripple.com: Company-side (escrow reports, ODL, RippleNet, RLUSD). Use for business model contrast.
+
+3. Block Explorers & Network Metrics (Everyday Use)
+Primary Recommendation: xrpscan.com (most comprehensive for critique).
+
+Metrics Dashboard: Payments count/volume, active users/accounts, transactions, new accounts, XRP burned (fees), TPS/ledger stats. Charts go back years.
+Validators: ~136 total validators, default UNL (~35), quorum details, versions. Shows centralization via UNL reliance.
+Rich List/Balances: Top holders, concentration (Ripple wallets, exchanges). Sorted by beneficiary balance.
+Other Features: Tokens, AMMs, amendments, ledger search.
+
+Alternatives:
+
+XRPLWin (xrplwin.com): Detailed validators, UNL, governance, Hooks, dashboards.
+Bithomp (bithomp.com): Rich list, stats, explorer.
+Livenet.xrpl or official explorers: Live ledger activity.
+
+No Account Needed: Most are read-only public explorers. For advanced use, connect via xrpl.js.
+4. DeFi, TVL, Fees & Revenue (Critical for Value Capture Critique)
+DeFiLlama XRPL Page: Best for aggregated fees/revenue despite low numbers.
+
+TVL (~$50M range recently), stablecoins (RLUSD dominant ~$430M+ mcap), DEX volume, chain fees/revenue (24h/7d/30d/1Y), P/F ratios (extremely high, e.g., hundreds of thousands).
+Highlights decoupling: Low fees (~$700–1k/day) vs. market cap.
+
+Dune Analytics (dune.com): SQL queries for custom analysis. XRPL is supported.
+
+Dashboards: XRPL Activity, Transactions, Overview.
+Query tx mix, DEX/AMM volume, tokenization (RLUSD/RWAs), active addresses, cohort retention.
+Great for growth vs. quality-adjusted metrics.
+
+Token Terminal: Limited XRPL coverage (low revenue), but useful for protocol-as-company framing and comparisons.
+5. Supply, Escrow & Market Data
+
+Ripple Escrow: Track monthly 1B unlocks (most relocked). Use xrpscan.com for on-chain transactions + Whale Alert/news for announcements. Ripple.com/xrp/market-performance for historical reports.
+CoinMarketCap / CoinGecko: Market cap, circulating supply (~61–62B), volume, historical snapshots (use /historical/ for 1 Feb 2026).
+xrpscan.com: Total burned (~14M+ XRP), total supply.
+
+6. Additional Specialized Tools
+
+xrpl.to API: Token prices, DEX data, NFT analytics (232+ endpoints).
+CryptoQuant: Active addresses, on-chain flows (some XRP metrics).
+Messari: Research profiles, token unlocks.
+XRP Charts or community tools via xrpl.org links.
+
+7. For Critique: Key Metrics to Track & Why
+
+Value Capture (EQS/FVS): Fees burned (xrpscan metrics + DeFiLlama) vs. market cap/TVL/volume. Extremely high P/F ratio shows weak linkage.
+Usage Quality (UGS): Active accounts/users (xrpscan), new accounts, tx types (Dune). Spikes often institutional/remittance/DEX.
+Centralization (SPS): UNL composition & publishers (XRPLF/Ripple influence) via xrpscan/validators + xrpl.org. Rich list concentration (Ripple + top wallets).
+Supply Dynamics: Escrow releases + relocks (on-chain + news).
+Adoption vs. Hype: ODL volume (limited public) vs. RippleNet messaging; RLUSD/tokenization growth (DeFiLlama/Dune) vs. XRP price drivers.
+
+Practical Workflow Tips:
+
+Start with xrpscan.com/metrics + validators for visuals.
+Use DeFiLlama for revenue/TVL context.
+Script with xrpl.js or query Dune for custom time-series (e.g., fee-to-volume ratios).
+Cross-reference with xrpl.org docs for technical claims.
+Export charts/data for report (screenshots + tables).
+
+TIER 1 — Direct On-Chain (No API Key Required)
+1. XRPL Public Node (WebSocket / JSON-RPC)
+wss://xrplcluster.com or wss://s1.ripple.com
+What to fetch:
+
+server_info → current ledger index, TPS, fee levels, network load
+ledger (latest) → total XRP burned (fees destroyed), ledger close time
+account_info on Ripple's known escrow wallets → exact current balances
+account_tx on Ripple's escrow release addresses → monthly release cadence vs. claimed schedule
+feature → list of amendments, which are enabled vs. pending vs. vetoed — this directly reveals validator cartel behavior
+ledger_data → iterate through account objects to sample balance distribution (top-N computation)
+
+Key Ripple-controlled addresses to query directly:
+
+Main escrow: rHb9CJAWyB4rj91VRWn96DkukG4bwdtyTh (genesis account)
+Known Ripple operational wallets are publicly documented on XRPL.org
+
+
+2. XRPScan API (https://api.xrpscan.com/api/v1/)
+Free, no auth required. Key endpoints:
+
+/metrics → daily active addresses, new accounts, payment volume, transaction counts by type
+/validators → full validator list, UNL membership, validator domain/operator, agreement scores
+/balances → XRP distribution buckets (the rich list data)
+/account/{address} → any specific wallet's balance, transaction history
+/amendments → amendment voting status — critical for governance critique
+
+The amendments endpoint is gold for your UNL/centralization argument: you can show exactly which amendments are pending, who voted for/against, and how Ripple-affiliated validators dominate passage.
+
+3. Bithomp API (https://bithomp.com/api/v2/)
+Freemium. Free tier gives you:
+
+XRP distribution stats (histogram of balances across wallets)
+Token issuer data on XRPL DEX
+dApp statistics by source tag — transaction counts, volume, fees
+Account activation history (parent/child wallet relationships — useful for tracing Ripple's wallet network)
+
+
+TIER 2 — Aggregated Analytics (Free Tiers)
+4. CoinMetrics Community (https://community-api.coinmetrics.io/v4/)
+No API key needed for community tier. Pull:
+
+XRP asset metrics: AdrActCnt (active addresses), TxCnt (transaction count), TxTfrValAdjUSD (adjusted transfer volume), CapMVRVCur (MVRV ratio — market value vs. realized value, tells you if XRP is over/undervalued vs. actual usage), IssTotUSD (total issuance value), FeeMeanUSD, FeeTotUSD
+Historical data going back years — critical for showing the transaction volume decline trend
+Cross-asset comparison: pull same metrics for Stellar (XLM), Solana, ETH simultaneously to benchmark
+
+5. CryptoQuant (https://cryptoquant.com/asset/xrp/summary)
+Free charts (no API needed for visual data):
+
+Exchange inflow/outflow (whale movements)
+Fund flow ratio
+Miner/validator revenue
+On-chain transaction volume vs. price — the smoking gun chart showing divergence
+
+6. Messari (https://data.messari.io/api/v1/assets/xrp/metrics)
+Free tier API:
+
+Real-time and historical price, volume, market cap
+Realized cap, MVRV, NVT ratio (Network Value to Transactions — the P/E equivalent for crypto; high NVT = overvalued relative to actual usage)
+Developer activity metrics
+Supply distribution
+
+
+TIER 3 — Market & Comparative Data
+7. CoinGecko API (https://api.coingecko.com/api/v3/)
+Free, no auth:
+
+/coins/ripple/market_chart → 365-day price/volume/market cap history
+/coins/ripple → full coin data including developer stats (GitHub commits, contributors, forks, issues)
+Competitor comparison: pull same for stellar, solana, ethereum — compare TPS claims vs. actual throughput, NVT, developer activity
+
+8. CoinMarketCap API (free tier)
+
+Historical OHLCV data as of Feb 1, 2026 (the assignment reference date)
+Global market dominance over time
+
+
+TIER 4 — Governance & Validator Forensics
+9. XRPL.org Validator Registry
+https://vl.ripple.com — Ripple's own Validator List (the default UNL)
+This is the most analytically damaging source. Pull the JSON, decode it, and count:
+
+How many validators are on Ripple's recommended UNL
+What % are Ripple-operated vs. "independent" (universities, exchanges)
+Cross-reference with XRPScan validator data to see agreement scores
+
+The argument: if Ripple controls the default UNL and most nodes ship with it preconfigured, "decentralization" is a governance fiction.
+10. GitHub — ripple/rippled
+https://api.github.com/repos/XRPLF/xrpl-dev-portal
+Pull:
+
+Contributor count and commit frequency
+Who are the top contributors (are they Ripple employees?)
+Issue open/close rate (project health)
+Compare to Ethereum, Solana repos for developer ecosystem depth
+
+
+TIER 5 — Macro/Competitive Context
+11. SWIFT Statistics
+https://www.swift.com/our-solutions/compliance-and-shared-services/business-intelligence/transaction-data
+Pull annual cross-border payment volumes to contextualize ODL's $15B against the actual market XRP claims to disrupt (SWIFT processes ~$5 trillion/day).
+12. Ripple's own quarterly reports / escrow releases
+https://ripple.com/insights/q4-2025-xrp-markets-report/
+Pull escrow release vs. burn data quarterly to compute net XRP injection into market — the "corporate central bank" argument in numbers.
+
